@@ -7,12 +7,12 @@
     "windowHours": 24,
     "pagination": {
       "count": 100,
-      "next": 1797158104744,
-      "prev": 1797168267391
+      "next": 1797158295480,
+      "prev": 1797169428703
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-13T13:43:49.659Z",
+  "generatedAt": "2026-12-13T13:45:02.544Z",
   "viewports": [
     {
       "name": "320x568",
@@ -1089,8 +1089,18 @@
         },
         "commit": {
           "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            "ARCHITECTURE.md",
+            "PRODUCTION_AUDIT.md",
+            "TEST_REPORT.md",
+            "backend/app/config.py",
+            "backend/app/main.py",
+            "backend/app/store.py"
+          ],
+          "unreleasedCount": 17,
           "deployedSha": "6a93a1f",
-          "repoSha": "da4f0cc",
+          "repoSha": "3c6d9bc",
           "deployedAt": "2026-12-13T13:08:27.179Z",
           "reason": "deployed build is behind main"
         },
@@ -3539,11 +3549,21 @@
           "total": 8
         },
         "commit": {
-          "status": "match",
+          "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            "frontend/public/robots.txt",
+            "frontend/public/sitemap.xml",
+            "frontend/src/components/DetailPanel.jsx",
+            "frontend/src/components/PredictionReport.jsx",
+            "frontend/src/components/Scene3D.jsx",
+            "frontend/src/styles/base.css"
+          ],
+          "unreleasedCount": 11,
           "deployedSha": "328d949",
-          "repoSha": "328d949",
+          "repoSha": "41eec00",
           "deployedAt": "2026-12-13T13:08:45.355Z",
-          "reason": "deployed commit is the latest commit on main"
+          "reason": "deployed build is behind main"
         },
         "security": {
           "ok": true,
@@ -5702,6 +5722,16 @@
         },
         "commit": {
           "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            "docs/qa/diag-1024.png",
+            "docs/qa/diag-390.png",
+            "docs/qa/ecovision-1024x768.png",
+            "docs/qa/ecovision-1366x768.png",
+            "docs/qa/ecovision-1920x1080.png",
+            "docs/qa/ecovision-390x844.png"
+          ],
+          "unreleasedCount": 15,
           "deployedSha": "1699100",
           "repoSha": "a3038c9",
           "deployedAt": "2026-12-13T13:08:42.707Z",
@@ -6581,6 +6611,16 @@
         },
         "commit": {
           "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            "ARCHITECTURE.md",
+            "DEPLOYMENT_REPORT.md",
+            "PRODUCTION_AUDIT.md",
+            "TEST_REPORT.md",
+            "frontend/scripts/prod-shots-p0.mjs",
+            "frontend/src/App.jsx"
+          ],
+          "unreleasedCount": 22,
           "deployedSha": "8db12da",
           "repoSha": "13e13aa",
           "deployedAt": "2026-12-13T13:07:50.575Z",
@@ -8478,6 +8518,9 @@
         },
         "commit": {
           "status": "match",
+          "docsOnly": false,
+          "unreleasedFiles": [],
+          "unreleasedCount": 0,
           "deployedSha": "333e98f",
           "repoSha": "333e98f",
           "deployedAt": "2026-12-13T13:09:20.098Z",
@@ -9663,6 +9706,16 @@
         },
         "commit": {
           "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            "API_INVENTORY.md",
+            "DEPLOYMENT_REPORT.md",
+            "PRODUCTION_AUDIT.md",
+            "README.md",
+            "RESPONSIVE_TEST_REPORT.md",
+            "TEST_REPORT.md"
+          ],
+          "unreleasedCount": 14,
           "deployedSha": "4572517",
           "repoSha": "02c6518",
           "deployedAt": "2026-12-13T13:08:44.678Z",
@@ -10649,6 +10702,16 @@
         },
         "commit": {
           "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            "backend/app/routes/guard.py",
+            "backend/app/schemas.py",
+            "backend/app/security/api_keys.py",
+            "backend/tests/test_api.py",
+            "frontend/src/App.css",
+            "frontend/src/App.jsx"
+          ],
+          "unreleasedCount": 7,
           "deployedSha": "af393ba",
           "repoSha": "250bb4c",
           "deployedAt": "2026-12-13T13:08:39.966Z",
@@ -12127,11 +12190,18 @@
           "total": 8
         },
         "commit": {
-          "status": "mismatch",
+          "status": "match",
+          "docsOnly": true,
+          "unreleasedFiles": [
+            "DEPLOYMENT_REPORT.md",
+            "RESPONSIVE_TEST_REPORT.md",
+            "TEST_REPORT.md"
+          ],
+          "unreleasedCount": 3,
           "deployedSha": "388b9ec",
           "repoSha": "a29e9fd",
           "deployedAt": "2026-12-13T13:24:27.391Z",
-          "reason": "deployed build is behind main"
+          "reason": "deployed commit is the last code commit; main is ahead by 3 documentation-only file(s)"
         },
         "security": {
           "ok": true,
@@ -14580,8 +14650,18 @@
         },
         "commit": {
           "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            "RESPONSIVE_TEST_REPORT.md",
+            "ROADMAP.md",
+            "TEST_REPORT.md",
+            "backend/app/config.py",
+            "backend/app/db.py",
+            "backend/app/images.py"
+          ],
+          "unreleasedCount": 11,
           "deployedSha": "3bd7db7",
-          "repoSha": "b371774",
+          "repoSha": "67ebd8d",
           "deployedAt": "2026-12-13T13:08:21.716Z",
           "reason": "deployed build is behind main"
         },
@@ -16925,6 +17005,9 @@
         },
         "commit": {
           "status": "match",
+          "docsOnly": false,
+          "unreleasedFiles": [],
+          "unreleasedCount": 0,
           "deployedSha": "e5eeae8",
           "repoSha": "e5eeae8",
           "deployedAt": "2026-12-13T13:43:48.703Z",
@@ -19737,6 +19820,16 @@
         },
         "commit": {
           "status": "mismatch",
+          "docsOnly": false,
+          "unreleasedFiles": [
+            ".gitignore",
+            "API_INVENTORY.md",
+            "DEPLOYMENT_REPORT.md",
+            "DEPLOY_HANDOFF.md",
+            "PRODUCTION_AUDIT.md",
+            "RESPONSIVE_TEST_REPORT.md"
+          ],
+          "unreleasedCount": 43,
           "deployedSha": "74ab51b",
           "repoSha": "067a422",
           "deployedAt": "2026-12-13T13:05:03.538Z",

@@ -73,16 +73,44 @@ export async function checkCommitMatch(project) {
     ]);
     const deployments = deployResponse.ok ? await deployResponse.json() : { deployments: [] };
     const commit = commitResponse.ok ? await commitResponse.json() : null;
-    const latest = deployments.deployments?.[0];
+    // The live build is the newest production deployment that actually reached
+    // READY, not the newest record in the list.
+    const latest = (deployments.deployments ?? []).find((item) => item.readyState === "READY") ?? deployments.deployments?.[0];
     const deployedSha = latest?.meta?.githubCommitSha ?? null;
     const repoSha = commit?.sha ?? null;
     if (!deployedSha || !repoSha) return { status: "not measured", reason: "deployment or repo commit unavailable", deployedSha, repoSha: repoSha };
+    // A commit that only touches reports does not make the live build stale.
+    let docsOnly = false;
+    let unreleasedFiles = [];
+    if (deployedSha !== repoSha) {
+      try {
+        const compareResponse = await fetch(`https://api.github.com/repos/${project.repo}/compare/${deployedSha}...${repoSha}`, {
+          headers: githubHeaders(),
+          signal: AbortSignal.timeout(20000),
+        });
+        if (compareResponse.ok) {
+          const compare = await compareResponse.json();
+          unreleasedFiles = (compare.files ?? []).map((file) => file.filename);
+          docsOnly = unreleasedFiles.length > 0 && unreleasedFiles.every((name) => /\.(md|markdown|txt)$/i.test(name) || /^docs\//i.test(name));
+        }
+      } catch {
+        /* an unavailable compare leaves the plain mismatch standing */
+      }
+    }
     return {
-      status: deployedSha === repoSha ? "match" : "mismatch",
+      status: deployedSha === repoSha || docsOnly ? "match" : "mismatch",
+      docsOnly,
+      unreleasedFiles: unreleasedFiles.slice(0, 6),
+      unreleasedCount: unreleasedFiles.length,
       deployedSha: deployedSha.slice(0, 7),
       repoSha: repoSha.slice(0, 7),
       deployedAt: latest?.createdAt ? new Date(latest.createdAt).toISOString() : null,
-      reason: deployedSha === repoSha ? "deployed commit is the latest commit on main" : "deployed build is behind main",
+      reason:
+        deployedSha === repoSha
+          ? "deployed commit is the latest commit on main"
+          : docsOnly
+            ? `deployed commit is the last code commit; main is ahead by ${unreleasedFiles.length} documentation-only file(s)`
+            : "deployed build is behind main",
     };
   } catch (error) {
     return { status: "not measured", reason: String(error.message).slice(0, 160) };

@@ -401,6 +401,26 @@ export function writeProductReadiness(report, outDir) {
     const measuredUrls = [...new Set((project.viewports ?? []).map((v) => v.measuredUrl).filter(Boolean))];
 
     const reachable = (project.viewports ?? []).some((viewport) => viewport.status === 200);
+    // Separate the reasons a row is not VERIFIED, so "nothing landed" and "landed
+    // and waiting for a build" never read the same.
+    const measuredFaults = [overflowStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
+      (value) => value !== "VERIFIED" && value !== NOT_MEASURED,
+    ).length;
+    const notMeasured = [overflowStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
+      (value) => value === NOT_MEASURED,
+    ).length;
+    const behindMain = deployStatus === "BLOCKED";
+    const blockerClass = !reachable
+      ? "not reachable"
+      : behindMain && measuredFaults
+        ? "behind main + measured faults"
+        : behindMain
+          ? "behind main only"
+          : measuredFaults
+            ? "measured faults"
+            : notMeasured
+              ? "not measured columns"
+              : "none";
     const docsComplete = Boolean(docs?.ok && docs.count === docs.total);
     const status = !reachable
       ? "NOT STARTED"
@@ -415,10 +435,12 @@ export function writeProductReadiness(report, outDir) {
     return {
       project,
       status,
+      blockerClass,
       measuredUrls,
       counts: a,
       cells: {
         Status: status,
+        "Blocker class": blockerClass,
         P0: roadmapPresent ? "declared only" : NOT_MEASURED,
         P1: roadmapPresent ? "declared only" : NOT_MEASURED,
         P2: roadmapPresent ? "declared only" : NOT_MEASURED,
@@ -492,7 +514,7 @@ export function writeProductReadiness(report, outDir) {
     };
   });
 
-  const columns = ["Status", "P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment", "Live build"];
+  const columns = ["Status", "Blocker class", "P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment", "Live build"];
   const lines = [];
   lines.push("# PRODUCT_READINESS");
   lines.push("");
@@ -501,6 +523,8 @@ export function writeProductReadiness(report, outDir) {
   lines.push("Built from measurements taken by the QA harness, not from what each project reports about itself.");
   lines.push("");
   lines.push("Status vocabulary is fixed to six words and each project gets exactly one: NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED. The Status column is the single word. Every other column is a measurement, shown as a count so a change reads as a change.");
+  lines.push("");
+  lines.push("The Blocker class column says why a row is not VERIFIED: \"behind main\" means a build is owed, \"measured faults\" means something this harness measured is wrong, and \"behind main + measured faults\" means both. A deployment whose only newer commits are documentation counts as at head, and the report says so in that row.");
   lines.push("");
   lines.push("A project is VERIFIED only when every one of these holds on the live build: reachable at all twelve viewports with HTTP 200; no horizontal overflow, clipped or overlapping controls; zero console and page errors; no failed or 4xx/5xx requests; every interactive element at least 24x24 px; HTTPS with HSTS and nosniff on the response and no key-shaped string in the served bundles; every configured endpoint returning a real 200; the deployed commit equal to the latest commit on main; and all eight required documents present. Anything short of that is TESTING, and a live build behind main or a failing endpoint is BLOCKED.");
   lines.push("");
@@ -620,6 +644,7 @@ export function writeProductReadiness(report, outDir) {
       lines.push(`- **${column}** (${row.cells[column] ?? NOT_MEASURED}): ${row.evidence[column]}`);
     }
     lines.push(
+      `- **Blocker class**: ${row.blockerClass}${row.claimsVerified ? "; the repository carries a VERIFIED claim of its own" : ""}${row.blockerClass?.startsWith("behind main") && row.project.repoChecks?.commit?.docsOnly ? "; the live build is the last code commit, main only adds documentation" : ""}`,
       `- **Rendering**: ${
         row.render?.ok
           ? `${row.render.mode} — ${row.render.rawTextChars} characters of text in the raw HTML, ${row.render.h1InHtml} h1, ${row.render.scriptBundles} script bundles, root shell ${row.render.hasRootShell ? "empty" : "not an empty root"}; ${row.render.note}`
