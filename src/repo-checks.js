@@ -224,9 +224,17 @@ export async function checkDeploymentCap() {
     });
     if (!response.ok) return { ok: false, reason: `Vercel API ${response.status}` };
     const body = await response.json();
-    const count = body.deployments?.length ?? 0;
+    const deployments = body.deployments ?? [];
+    const count = deployments.length;
     const cap = 100;
-    return { ok: true, count, cap, atCap: count >= cap, windowHours: 24, pagination: body.pagination ?? null };
+    // Vercel counts deployments over a trailing 24 hour window, so the first
+    // slot frees when the oldest deployment inside the window ages out.
+    const oldest = deployments
+      .map((item) => new Date(item.createdAt ?? item.ready ?? 0).getTime())
+      .filter((time) => Number.isFinite(time) && time > 0)
+      .sort((a, b) => a - b)[0] ?? null;
+    const nextSlotAt = oldest ? new Date(oldest + 24 * 60 * 60 * 1000).toISOString() : null;
+    return { ok: true, count, cap, atCap: count >= cap, windowHours: 24, nextSlotAt, pagination: body.pagination ?? null };
   } catch (error) {
     return { ok: false, reason: String(error.message).slice(0, 160) };
   }

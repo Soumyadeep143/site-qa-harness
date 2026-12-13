@@ -5,6 +5,7 @@
     "cap": 100,
     "atCap": true,
     "windowHours": 24,
+    "nextSlotAt": "2026-12-14T10:38:15.480Z",
     "pagination": {
       "count": 100,
       "next": 1797158295480,
@@ -12,7 +13,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-13T13:49:58.628Z",
+  "generatedAt": "2026-12-13T13:52:56.635Z",
   "viewports": [
     {
       "name": "320x568",
@@ -1100,7 +1101,7 @@
           ],
           "unreleasedCount": 17,
           "deployedSha": "6a93a1f",
-          "repoSha": "5e71b16",
+          "repoSha": "638603d",
           "deployedAt": "2026-12-13T13:08:27.179Z",
           "reason": "deployed build is behind main"
         },
@@ -3560,9 +3561,9 @@
             "frontend/src/components/Scene3D.jsx",
             "frontend/src/styles/base.css"
           ],
-          "unreleasedCount": 11,
+          "unreleasedCount": 15,
           "deployedSha": "328d949",
-          "repoSha": "41eec00",
+          "repoSha": "3773375",
           "deployedAt": "2026-12-13T13:08:45.355Z",
           "reason": "deployed build is behind main"
         },
@@ -5708,8 +5709,7 @@
         "docs": {
           "ok": true,
           "repo": "Soumyadeep143/ECO_VISION",
-          "present": [],
-          "missing": [
+          "present": [
             "PRODUCT_REQUIREMENTS.md",
             "ARCHITECTURE.md",
             "API_INVENTORY.md",
@@ -5719,23 +5719,24 @@
             "DEPLOYMENT_REPORT.md",
             "ROADMAP.md"
           ],
-          "count": 0,
+          "missing": [],
+          "count": 8,
           "total": 8
         },
         "commit": {
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
-            "docs/qa/diag-1024.png",
-            "docs/qa/diag-390.png",
-            "docs/qa/ecovision-1024x768.png",
-            "docs/qa/ecovision-1366x768.png",
-            "docs/qa/ecovision-1920x1080.png",
-            "docs/qa/ecovision-390x844.png"
+            "API_INVENTORY.md",
+            "ARCHITECTURE.md",
+            "DEPLOYMENT_REPORT.md",
+            "PRODUCTION_AUDIT.md",
+            "PRODUCT_REQUIREMENTS.md",
+            "README.md"
           ],
-          "unreleasedCount": 15,
+          "unreleasedCount": 40,
           "deployedSha": "1699100",
-          "repoSha": "a3038c9",
+          "repoSha": "b7867a0",
           "deployedAt": "2026-12-13T13:08:42.707Z",
           "reason": "deployed build is behind main"
         },
@@ -5758,8 +5759,13 @@
         },
         "claims": {
           "ok": true,
-          "claimsVerified": false,
-          "files": []
+          "claimsVerified": true,
+          "files": [
+            {
+              "file": "ROADMAP.md",
+              "verifiedMentions": 6
+            }
+          ]
         },
         "render": {
           "ok": true,
@@ -5772,9 +5778,16 @@
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
         },
         "tests": {
-          "ok": false,
-          "reason": "TEST_REPORT.md not readable (HTTP 404)",
-          "source": "Soumyadeep143/ECO_VISION/TEST_REPORT.md"
+          "ok": true,
+          "source": "Soumyadeep143/ECO_VISION/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/ECO_VISION/main/TEST_REPORT.md",
+          "counts": [
+            "18"
+          ],
+          "lines": [
+            "18 passed in 2.07s"
+          ],
+          "chars": 3001
         }
       },
       "verdicts": {
@@ -6625,7 +6638,7 @@
           ],
           "unreleasedCount": 31,
           "deployedSha": "8db12da",
-          "repoSha": "031de3c",
+          "repoSha": "13c0d28",
           "deployedAt": "2026-12-13T13:07:50.575Z",
           "reason": "deployed build is behind main"
         },
