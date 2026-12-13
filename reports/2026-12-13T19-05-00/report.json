@@ -12,7 +12,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-13T13:19:47.126Z",
+  "generatedAt": "2026-12-13T13:21:25.369Z",
   "viewports": [
     {
       "name": "320x568",
@@ -100,19 +100,53 @@
           "label": "frontend",
           "url": "https://prodintel-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 152,
+          "latencyMs": 62,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:11.305Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:11.305Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 62,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api health",
           "url": "https://prodintel-analyst.onrender.com/health",
-          "status": null,
-          "latencyMs": 45002,
-          "ok": false,
-          "error": "The operation was aborted due to timeout"
+          "status": 200,
+          "latencyMs": 1488,
+          "ok": true,
+          "expectJsonKey": null,
+          "jsonKeyFound": null,
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:11.371Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:11.371Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 1488,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/prodintel-analyst",
@@ -1090,13 +1124,32 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/ProdIntel-Analyst/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/ProdIntel-Analyst/main/TEST_REPORT.md",
+          "counts": [
+            "5",
+            "6",
+            "3",
+            "3",
+            "14"
+          ],
+          "lines": [
+            "✓ tests/markdown.test.jsx (5 tests)",
+            "✓ tests/format.test.js (6 tests)",
+            "✓ tests/api.test.js (3 tests)",
+            "Test Files 3 passed (3)"
+          ],
+          "chars": 5715
         }
       },
       "verdicts": {
         "functionality": {
-          "value": "1/2 checks pass",
-          "ok": false,
-          "evidence": "frontend: 200 (152 ms); api health: error (45002 ms)"
+          "value": "2/2 checks pass",
+          "ok": true,
+          "evidence": "frontend: 200 (62 ms); api health: 200 (1488 ms)"
         },
         "responsive": {
           "value": "11/12 viewports clean",
@@ -1114,9 +1167,9 @@
           "evidence": "running animations at 1440x900: 15 default, 1 with prefers-reduced-motion: reduce"
         },
         "backend": {
-          "value": "0/1 API checks pass",
-          "ok": false,
-          "evidence": "https://prodintel-analyst.onrender.com/health -> The operation was aborted due to timeout"
+          "value": "1/1 API checks pass",
+          "ok": true,
+          "evidence": "https://prodintel-analyst.onrender.com/health -> 200"
         },
         "tests": {
           "value": "not measured",
@@ -1134,9 +1187,9 @@
           "evidence": "failing audits (mobile): color-contrast, label-content-name-mismatch"
         },
         "production": {
-          "value": "failed",
-          "ok": false,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 0/1 · internal links: 0/0 dead"
+          "value": "verified",
+          "ok": true,
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
         }
       }
     },
@@ -1151,21 +1204,53 @@
           "label": "frontend",
           "url": "https://asteroid-3d.vercel.app",
           "status": 200,
-          "latencyMs": 41,
+          "latencyMs": 49,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc"
+          "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
+          "at": "2026-12-13T13:21:12.859Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:12.859Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 49,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api health",
           "url": "https://asteroid-3d-api.onrender.com/health",
           "status": 200,
-          "latencyMs": 66,
+          "latencyMs": 68,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:12.910Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:12.910Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 68,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab",
@@ -3495,13 +3580,33 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/asteroid-3d-system/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/asteroid-3d-system/main/TEST_REPORT.md",
+          "counts": [
+            "3",
+            "19",
+            "7",
+            "8",
+            "4",
+            "10"
+          ],
+          "lines": [
+            "Test Suites: 3 passed, 3 total",
+            "Tests: 19 passed, 19 total",
+            "- `kepler.test.js` (7 tests, pre-existing) — Kepler solver, circular orbit radius, perihelion",
+            "- `orbit.test.js` (8 tests, added in this pass) — `orbitShape` derives b, c and both apsides;"
+          ],
+          "chars": 5332
         }
       },
       "verdicts": {
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (41 ms); api health: 200 (66 ms)"
+          "evidence": "frontend: 200 (49 ms); api health: 200 (68 ms)"
         },
         "responsive": {
           "value": "7/12 viewports clean",
@@ -3556,31 +3661,79 @@
           "label": "frontend",
           "url": "https://ecovision-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 49,
+          "latencyMs": 46,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:12.979Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:12.979Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 46,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api health",
           "url": "https://ecovision-api-kur0.onrender.com/api/health",
           "status": 200,
-          "latencyMs": 107,
+          "latencyMs": 212,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:13.027Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:13.027Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 212,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api meta",
           "url": "https://ecovision-api-kur0.onrender.com/api/meta",
           "status": 200,
-          "latencyMs": 111,
+          "latencyMs": 110,
           "ok": true,
           "expectJsonKey": "countries",
           "jsonKeyFound": true,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:13.239Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:13.239Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 110,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/ecovision",
@@ -5584,13 +5737,18 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": false,
+          "reason": "TEST_REPORT.md not readable (HTTP 404)",
+          "source": "Soumyadeep143/ECO_VISION/TEST_REPORT.md"
         }
       },
       "verdicts": {
         "functionality": {
           "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (49 ms); api health: 200 (107 ms); api meta: 200 (111 ms)"
+          "evidence": "frontend: 200 (46 ms); api health: 200 (212 ms); api meta: 200 (110 ms)"
         },
         "responsive": {
           "value": "11/12 viewports clean",
@@ -5645,21 +5803,53 @@
           "label": "frontend",
           "url": "https://langgraph-support.vercel.app",
           "status": 200,
-          "latencyMs": 41,
+          "latencyMs": 45,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:13.351Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:13.351Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 45,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api health",
           "url": "https://langgraph-support-agent.onrender.com/health",
           "status": 200,
-          "latencyMs": 74,
+          "latencyMs": 84,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:13.397Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:13.397Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 84,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/langgraph-support-agent",
@@ -6392,7 +6582,7 @@
         "commit": {
           "status": "mismatch",
           "deployedSha": "8db12da",
-          "repoSha": "bc91d11",
+          "repoSha": "24a70da",
           "deployedAt": "2026-12-13T13:07:50.575Z",
           "reason": "deployed build is behind main"
         },
@@ -6426,13 +6616,31 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/langgraph-support-agent/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/langgraph-support-agent/main/TEST_REPORT.md",
+          "counts": [
+            "135",
+            "135",
+            "13",
+            "13"
+          ],
+          "lines": [
+            "## Backend: 135 passed, 92.05% coverage",
+            "135 passed in 5.10s",
+            "## Browser suite: 13 passed, 1 skipped against production",
+            "13 passed (16.9s)"
+          ],
+          "chars": 4204
         }
       },
       "verdicts": {
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (41 ms); api health: 200 (74 ms)"
+          "evidence": "frontend: 200 (45 ms); api health: 200 (84 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -6487,11 +6695,27 @@
           "label": "frontend",
           "url": "https://staysense-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 73,
+          "latencyMs": 46,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:13.481Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:13.481Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 46,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/staysense-ai",
@@ -8289,13 +8513,32 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/STAY_SENSE_AI/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/STAY_SENSE_AI/main/TEST_REPORT.md",
+          "counts": [
+            "16",
+            "9",
+            "10",
+            "15",
+            "15"
+          ],
+          "lines": [
+            "/ Production browser tests / `STAYSENSE_TEST_URL=https://staysense-ai-wheat.vercel.app npm test` / 16 passed in 22.8s. Includes 12 requested sizes plu",
+            "/ Public adapter plus existing core / `cd backend && python -m pytest -q tests/test_catalog_adapter.py tests/test_api.py tests/test_agents.py tests/te",
+            "/ Full legacy Python suite / `cd backend && HF_HUB_OFFLINE=1 python -m pytest -q tests` (after embedding model had been fetched) / Baseline `b641030`:",
+            "The immediately preceding production baseline (`1a8fa7f`) was re-run before editing: `STAYSENSE_TEST_URL=https://staysense-ai-wheat.vercel.app npm --p"
+          ],
+          "chars": 3890
         }
       },
       "verdicts": {
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (73 ms)"
+          "evidence": "frontend: 200 (46 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -8350,21 +8593,53 @@
           "label": "frontend",
           "url": "https://rag-evidence.vercel.app",
           "status": 200,
-          "latencyMs": 43,
+          "latencyMs": 39,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:13.528Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:13.528Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 39,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api health",
           "url": "https://rag-evidence-api.onrender.com/health",
           "status": 200,
-          "latencyMs": 1724,
+          "latencyMs": 2044,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:13.569Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:13.569Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 2044,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/rag-evidence",
@@ -9423,13 +9698,26 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/rag-evidence-dashboard/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/rag-evidence-dashboard/main/TEST_REPORT.md",
+          "counts": [
+            "19",
+            "16"
+          ],
+          "lines": [
+            "19 passed in 50.74s"
+          ],
+          "chars": 2882
         }
       },
       "verdicts": {
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (43 ms); api health: 200 (1724 ms)"
+          "evidence": "frontend: 200 (39 ms); api health: 200 (2044 ms)"
         },
         "responsive": {
           "value": "6/12 viewports clean",
@@ -9484,21 +9772,53 @@
           "label": "frontend",
           "url": "https://agentguard-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 41,
+          "latencyMs": 55,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc"
+          "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
+          "at": "2026-12-13T13:21:15.613Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:15.613Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 55,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api health",
           "url": "https://agentguard-api-jokv.onrender.com/health",
           "status": 200,
-          "latencyMs": 67,
+          "latencyMs": 80,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:15.669Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:15.669Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 80,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/agentguard",
@@ -10330,7 +10650,7 @@
         "commit": {
           "status": "mismatch",
           "deployedSha": "af393ba",
-          "repoSha": "288014c",
+          "repoSha": "840ccae",
           "deployedAt": "2026-12-13T13:08:39.966Z",
           "reason": "deployed build is behind main"
         },
@@ -10364,13 +10684,27 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/agentguard-guardrails/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/agentguard-guardrails/main/TEST_REPORT.md",
+          "counts": [
+            "24",
+            "19"
+          ],
+          "lines": [
+            "24 passed, 2 warnings in 2.95s",
+            "What the 19 tests assert:"
+          ],
+          "chars": 3865
         }
       },
       "verdicts": {
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (41 ms); api health: 200 (67 ms)"
+          "evidence": "frontend: 200 (55 ms); api health: 200 (80 ms)"
         },
         "responsive": {
           "value": "0/12 viewports clean",
@@ -10425,31 +10759,79 @@
           "label": "frontend",
           "url": "https://skillsnap-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 65,
+          "latencyMs": 46,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:15.749Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:15.749Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 46,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api health",
           "url": "https://skillsnap-api-wgei.onrender.com/api/health",
           "status": 200,
-          "latencyMs": 127,
+          "latencyMs": 112,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:15.796Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:15.796Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 112,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         },
         {
           "label": "api evaluation",
           "url": "https://skillsnap-api-wgei.onrender.com/api/evaluation",
           "status": 200,
-          "latencyMs": 93,
+          "latencyMs": 104,
           "ok": true,
           "expectJsonKey": "overall",
           "jsonKeyFound": true,
-          "bodySnippet": null
+          "bodySnippet": null,
+          "at": "2026-12-13T13:21:15.908Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:15.908Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 104,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/skillsnap",
@@ -11786,13 +12168,29 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/SkillSnap/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/SkillSnap/main/TEST_REPORT.md",
+          "counts": [
+            "39",
+            "39",
+            "26"
+          ],
+          "lines": [
+            "39 passed in 1.00s",
+            "39 tests, up from 21 at the baseline. Nothing was removed or skipped. What the",
+            "26 passed (36.1s)"
+          ],
+          "chars": 5164
         }
       },
       "verdicts": {
         "functionality": {
           "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (65 ms); api health: 200 (127 ms); api evaluation: 200 (93 ms)"
+          "evidence": "frontend: 200 (46 ms); api health: 200 (112 ms); api evaluation: 200 (104 ms)"
         },
         "responsive": {
           "value": "9/12 viewports clean",
@@ -11847,11 +12245,27 @@
           "label": "frontend",
           "url": "https://ai-news-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 74,
+          "latencyMs": 47,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:16.014Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:16.014Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 47,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/ai-news-dashboard",
@@ -14202,13 +14616,27 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/news_ai/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/news_ai/main/TEST_REPORT.md",
+          "counts": [
+            "21",
+            "21"
+          ],
+          "lines": [
+            "21 passed, 3 warnings in 0.25s",
+            "21 passed (31.7s)"
+          ],
+          "chars": 2211
         }
       },
       "verdicts": {
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (74 ms)"
+          "evidence": "frontend: 200 (47 ms)"
         },
         "responsive": {
           "value": "0/12 viewports clean",
@@ -14263,11 +14691,27 @@
           "label": "frontend",
           "url": "https://teamos-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 47,
+          "latencyMs": 39,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w"
+          "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
+          "at": "2026-12-13T13:21:16.062Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:16.062Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 39,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/teamos",
@@ -16504,7 +16948,7 @@
           "files": [
             {
               "file": "ROADMAP.md",
-              "verifiedMentions": 3
+              "verifiedMentions": 4
             }
           ]
         },
@@ -16517,13 +16961,35 @@
           "hasRootShell": true,
           "status": 200,
           "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+        },
+        "tests": {
+          "ok": true,
+          "source": "Soumyadeep143/TeamOS/TEST_REPORT.md",
+          "url": "https://raw.githubusercontent.com/Soumyadeep143/TeamOS/main/TEST_REPORT.md",
+          "counts": [
+            "63",
+            "1",
+            "8",
+            "4",
+            "26",
+            "13/13",
+            "11/11",
+            "6/6"
+          ],
+          "lines": [
+            "63 passed, 14 warnings in 0.89s",
+            "Test Files 1 passed (1)",
+            "Tests 8 passed (8)",
+            "Test Files 4 passed (4)"
+          ],
+          "chars": 8606
         }
       },
       "verdicts": {
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (47 ms)"
+          "evidence": "frontend: 200 (39 ms)"
         },
         "responsive": {
           "value": "0/12 viewports clean",
@@ -16579,11 +17045,27 @@
           "label": "frontend",
           "url": "https://soumyadev-eosin.vercel.app",
           "status": 200,
-          "latencyMs": 53,
+          "latencyMs": 48,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
-          "bodySnippet": "<!DOCTYPE html><html lang=\"en\" class=\"__variable_37e96b __variable_e8acdf\"><head><meta charSet=\"utf-8\"/><meta name=\"view"
+          "bodySnippet": "<!DOCTYPE html><html lang=\"en\" class=\"__variable_37e96b __variable_e8acdf\"><head><meta charSet=\"utf-8\"/><meta name=\"view",
+          "at": "2026-12-13T13:21:16.102Z",
+          "attempts": [
+            {
+              "at": "2026-12-13T13:21:16.102Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 48,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/portfolio",
@@ -19286,13 +19768,18 @@
           "hasRootShell": false,
           "status": 200,
           "note": "the served HTML already contains the page content"
+        },
+        "tests": {
+          "ok": false,
+          "reason": "TEST_REPORT.md not readable (HTTP 404)",
+          "source": "Soumyadeep143/PORTFOLIO/TEST_REPORT.md"
         }
       },
       "verdicts": {
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (53 ms)"
+          "evidence": "frontend: 200 (48 ms)"
         },
         "responsive": {
           "value": "11/12 viewports clean",

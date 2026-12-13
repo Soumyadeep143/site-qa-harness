@@ -139,46 +139,84 @@ export async function sweep(browser, project, viewports, shotsDir) {
   return results;
 }
 
+async function probeEndpoint(check) {
+  const started = Date.now();
+  const at = new Date().toISOString();
+  try {
+    const response = await fetch(check.url, { redirect: "follow", signal: AbortSignal.timeout(45000) });
+    const latency = Date.now() - started;
+    let jsonKeyFound = null;
+    let bodySnippet = null;
+    const type = response.headers.get("content-type") || "";
+    if (check.expectJsonKey) {
+      try {
+        const body = await response.json();
+        jsonKeyFound = Object.prototype.hasOwnProperty.call(body, check.expectJsonKey);
+      } catch {
+        jsonKeyFound = false;
+      }
+    } else if (type.includes("text/html")) {
+      bodySnippet = (await response.text()).slice(0, 120).replace(/\s+/g, " ");
+    }
+    return {
+      label: check.label,
+      url: check.url,
+      status: response.status,
+      latencyMs: latency,
+      ok: response.ok && (check.expectJsonKey ? jsonKeyFound === true : true),
+      expectJsonKey: check.expectJsonKey ?? null,
+      jsonKeyFound,
+      bodySnippet,
+      at,
+    };
+  } catch (error) {
+    return {
+      label: check.label,
+      url: check.url,
+      status: null,
+      latencyMs: Date.now() - started,
+      ok: false,
+      error: String(error.message).slice(0, 200),
+      at,
+    };
+  }
+}
+
+const RETRY_DELAY_MS = 5000;
+const RETRY_ATTEMPTS = 4;
+
+// A single failed probe does not say whether an endpoint is down or flapping on a
+// cold start. Retry it and keep every attempt, so the report can state how many
+// attempts failed in a row and how long recovery took.
 export async function checkEndpoints(project) {
   const results = [];
   for (const check of project.checks ?? []) {
-    const started = Date.now();
-    try {
-      const response = await fetch(check.url, { redirect: "follow", signal: AbortSignal.timeout(45000) });
-      const latency = Date.now() - started;
-      let jsonKeyFound = null;
-      let bodySnippet = null;
-      const type = response.headers.get("content-type") || "";
-      if (check.expectJsonKey) {
-        try {
-          const body = await response.json();
-          jsonKeyFound = Object.prototype.hasOwnProperty.call(body, check.expectJsonKey);
-        } catch {
-          jsonKeyFound = false;
-        }
-      } else if (type.includes("text/html")) {
-        bodySnippet = (await response.text()).slice(0, 120).replace(/\s+/g, " ");
+    const first = await probeEndpoint(check);
+    const attempts = [{ at: first.at, status: first.status, ok: first.ok, latencyMs: first.latencyMs, error: first.error ?? null }];
+    let final = first;
+    let consecutiveFailures = first.ok ? 0 : 1;
+    let recoveredAfterMs = null;
+    while (!final.ok && attempts.length <= RETRY_ATTEMPTS) {
+      await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY_MS));
+      final = await probeEndpoint(check);
+      attempts.push({ at: final.at, status: final.status, ok: final.ok, latencyMs: final.latencyMs, error: final.error ?? null });
+      if (final.ok) {
+        recoveredAfterMs = new Date(final.at).getTime() - new Date(attempts[0].at).getTime();
+        break;
       }
-      results.push({
-        label: check.label,
-        url: check.url,
-        status: response.status,
-        latencyMs: latency,
-        ok: response.ok && (check.expectJsonKey ? jsonKeyFound === true : true),
-        expectJsonKey: check.expectJsonKey ?? null,
-        jsonKeyFound,
-        bodySnippet,
-      });
-    } catch (error) {
-      results.push({
-        label: check.label,
-        url: check.url,
-        status: null,
-        latencyMs: Date.now() - started,
-        ok: false,
-        error: String(error.message).slice(0, 200),
-      });
+      consecutiveFailures += 1;
     }
+    results.push({
+      ...final,
+      ok: attempts.some((attempt) => attempt.ok),
+      attempts,
+      attemptCount: attempts.length,
+      consecutiveFailures,
+      recoveredAfterMs,
+      flapping: recoveredAfterMs !== null && attempts.some((attempt) => !attempt.ok),
+      firstAttemptStatus: first.status,
+      firstAttemptError: first.error ?? null,
+    });
   }
   return results;
 }

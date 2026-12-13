@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-13T13:19:47.117Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-13T13:21:25.360Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -9,12 +9,11 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 | Status | Count |
 | --- | --- |
 | VERIFIED | 2 |
-| TESTING | 8 |
-| BLOCKED | 1 |
+| TESTING | 9 |
 
 | Project | Status | Functionality | API | Responsive | Console | Perf (m/d) | A11y (m/d) | Why |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | **BLOCKED** | fail | fail | 11/12 clean | clean | 81/98 | 95/93 | deployed API failing: api health The operation was aborted due to timeout |
+| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 81/98 | 95/93 | 1/12 viewports with faults (390x844) |
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | **TESTING** | pass | pass | 7/12 clean | clean | 76/96 | 91/100 | 5/12 viewports with faults (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080) |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 81/86 | 96/96 | 1/12 viewports with faults (1024x768) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 96/96 | 100/100 | all gates pass on this run |
@@ -28,13 +27,13 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 
 ## Per-project evidence
 
-### ProdIntel Analyst — BLOCKED
+### ProdIntel Analyst — TESTING
 
 URL https://prodintel-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/prodintel-analyst`
 
-- Reason: deployed API failing: api health The operation was aborted due to timeout
-- Endpoint frontend: https://prodintel-soumyadeep.vercel.app -> 200 in 152 ms
-- Endpoint api health: https://prodintel-analyst.onrender.com/health -> The operation was aborted due to timeout in 45002 ms
+- Reason: 1/12 viewports with faults (390x844)
+- Endpoint frontend: https://prodintel-soumyadeep.vercel.app -> 200 in 62 ms
+- Endpoint api health: https://prodintel-analyst.onrender.com/health -> 200 in 1488 ms
 - 390x844: 1 overlap(s) (prodintel-analyst/prodintel-analyst__390x844.png)
 - Internal links: 0 checked, 0 dead
 
@@ -43,8 +42,8 @@ URL https://prodintel-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 URL https://asteroid-3d.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab`
 
 - Reason: 5/12 viewports with faults (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- Endpoint frontend: https://asteroid-3d.vercel.app -> 200 in 41 ms
-- Endpoint api health: https://asteroid-3d-api.onrender.com/health -> 200 in 66 ms
+- Endpoint frontend: https://asteroid-3d.vercel.app -> 200 in 49 ms
+- Endpoint api health: https://asteroid-3d-api.onrender.com/health -> 200 in 68 ms
 - 1024x768: 5 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1024x768.png)
 - 1280x800: 3 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1280x800.png)
 - 1366x768: 3 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1366x768.png)
@@ -57,9 +56,9 @@ URL https://asteroid-3d.vercel.app · screenshots `reports/2026-12-13T19-05-00/s
 URL https://ecovision-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/ecovision`
 
 - Reason: 1/12 viewports with faults (1024x768)
-- Endpoint frontend: https://ecovision-soumyadeep.vercel.app -> 200 in 49 ms
-- Endpoint api health: https://ecovision-api-kur0.onrender.com/api/health -> 200 in 107 ms
-- Endpoint api meta: https://ecovision-api-kur0.onrender.com/api/meta -> 200 in 111 ms
+- Endpoint frontend: https://ecovision-soumyadeep.vercel.app -> 200 in 46 ms
+- Endpoint api health: https://ecovision-api-kur0.onrender.com/api/health -> 200 in 212 ms
+- Endpoint api meta: https://ecovision-api-kur0.onrender.com/api/meta -> 200 in 110 ms
 - 1024x768: 1 overlap(s) (ecovision/ecovision__1024x768.png)
 - Internal links: 1 checked, 1 dead
 
@@ -68,8 +67,8 @@ URL https://ecovision-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 URL https://langgraph-support.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/langgraph-support-agent`
 
 - Reason: all gates pass on this run
-- Endpoint frontend: https://langgraph-support.vercel.app -> 200 in 41 ms
-- Endpoint api health: https://langgraph-support-agent.onrender.com/health -> 200 in 74 ms
+- Endpoint frontend: https://langgraph-support.vercel.app -> 200 in 45 ms
+- Endpoint api health: https://langgraph-support-agent.onrender.com/health -> 200 in 84 ms
 - Internal links: 0 checked, 0 dead
 
 ### StaySense — VERIFIED
@@ -77,7 +76,7 @@ URL https://langgraph-support.vercel.app · screenshots `reports/2026-12-13T19-0
 URL https://staysense-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/staysense-ai`
 
 - Reason: all gates pass on this run
-- Endpoint frontend: https://staysense-soumyadeep.vercel.app -> 200 in 73 ms
+- Endpoint frontend: https://staysense-soumyadeep.vercel.app -> 200 in 46 ms
 - Internal links: 0 checked, 0 dead
 
 ### RAG Evidence Dashboard — TESTING
@@ -85,8 +84,8 @@ URL https://staysense-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 URL https://rag-evidence.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/rag-evidence`
 
 - Reason: 6/12 viewports with faults (360x800, 600x960, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport
-- Endpoint frontend: https://rag-evidence.vercel.app -> 200 in 43 ms
-- Endpoint api health: https://rag-evidence-api.onrender.com/health -> 200 in 1724 ms
+- Endpoint frontend: https://rag-evidence.vercel.app -> 200 in 39 ms
+- Endpoint api health: https://rag-evidence-api.onrender.com/health -> 200 in 2044 ms
 - 360x800: 2 console error(s) (rag-evidence/rag-evidence__360x800.png)
 - 600x960: 2 console error(s) (rag-evidence/rag-evidence__600x960.png)
 - 1280x800: 1 console error(s) (rag-evidence/rag-evidence__1280x800.png)
@@ -100,8 +99,8 @@ URL https://rag-evidence.vercel.app · screenshots `reports/2026-12-13T19-05-00/
 URL https://agentguard-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/agentguard`
 
 - Reason: 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport
-- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 41 ms
-- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 67 ms
+- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 55 ms
+- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 80 ms
 - 320x568: 1 console error(s) (agentguard/agentguard__320x568.png)
 - 360x800: 1 console error(s) (agentguard/agentguard__360x800.png)
 - 375x812: 1 console error(s) (agentguard/agentguard__375x812.png)
@@ -121,9 +120,9 @@ URL https://agentguard-soumyadeep.vercel.app · screenshots `reports/2026-12-13T
 URL https://skillsnap-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/skillsnap`
 
 - Reason: 3/12 viewports with faults (320x568, 360x800, 375x812)
-- Endpoint frontend: https://skillsnap-soumyadeep.vercel.app -> 200 in 65 ms
-- Endpoint api health: https://skillsnap-api-wgei.onrender.com/api/health -> 200 in 127 ms
-- Endpoint api evaluation: https://skillsnap-api-wgei.onrender.com/api/evaluation -> 200 in 93 ms
+- Endpoint frontend: https://skillsnap-soumyadeep.vercel.app -> 200 in 46 ms
+- Endpoint api health: https://skillsnap-api-wgei.onrender.com/api/health -> 200 in 112 ms
+- Endpoint api evaluation: https://skillsnap-api-wgei.onrender.com/api/evaluation -> 200 in 104 ms
 - 320x568: overflow 377px (skillsnap/skillsnap__320x568.png)
 - 360x800: overflow 377px (skillsnap/skillsnap__360x800.png)
 - 375x812: overflow 377px (skillsnap/skillsnap__375x812.png)
@@ -134,7 +133,7 @@ URL https://skillsnap-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 URL https://ai-news-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/ai-news-dashboard`
 
 - Reason: 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport; oversized images
-- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 74 ms
+- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 47 ms
 - 320x568: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__320x568.png)
 - 360x800: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__360x800.png)
 - 375x812: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__375x812.png)
@@ -154,7 +153,7 @@ URL https://ai-news-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-
 URL https://teamos-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/teamos`
 
 - Reason: 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- Endpoint frontend: https://teamos-soumyadeep.vercel.app -> 200 in 47 ms
+- Endpoint frontend: https://teamos-soumyadeep.vercel.app -> 200 in 39 ms
 - 320x568: 1 clipped control(s) (teamos/teamos__320x568.png)
 - 360x800: 1 clipped control(s) (teamos/teamos__360x800.png)
 - 375x812: 1 clipped control(s) (teamos/teamos__375x812.png)
@@ -174,6 +173,6 @@ URL https://teamos-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-0
 URL https://soumyadev-eosin.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/portfolio`
 
 - Reason: 1/12 viewports with faults (768x1024); oversized images
-- Endpoint frontend: https://soumyadev-eosin.vercel.app -> 200 in 53 ms
+- Endpoint frontend: https://soumyadev-eosin.vercel.app -> 200 in 48 ms
 - 768x1024: 2 clipped control(s) (portfolio/portfolio__768x1024.png)
 - Internal links: 1 checked, 0 dead

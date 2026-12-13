@@ -411,15 +411,29 @@ export function writeProductReadiness(report, outDir) {
         API: apiStatus,
         Security: securityStatus,
         Overflow: cell(`${a.overflow}/${a.total}`, overflowStatus),
-        Console: cell(`${a.console}/${a.total}`, consoleStatus),
-        Requests: cell(`${a.requests}/${a.total}`, requestsStatus),
+        Console: cell(`${a.console}/${a.total} · ${a.consoleTotal} errors`, consoleStatus),
+        Requests: cell(`${a.requests}/${a.total} · ${a.failedRequestTotal + a.badResponseTotal} failed`, requestsStatus),
         Targets: a.targetsMeasured === a.total && a.total ? cell(`${a.targets}/${a.total}`, targetsStatus) : NOT_MEASURED,
         Responsive: responsiveStatus,
         Tests: NOT_MEASURED,
+        "Tests (claimed)": repoChecks.tests?.ok
+          ? `CLAIMED${repoChecks.tests.counts.length ? ` ${repoChecks.tests.counts.slice(0, 2).join(", ")}` : " (no number parsed)"}`
+          : NOT_MEASURED,
         Deployment: deployStatus,
       },
       evidence: {
-        API: apiChecks.length ? apiChecks.map((c) => `${c.label} ${c.status ?? c.error ?? "error"}`).join(", ") : "no API endpoint configured",
+        API: apiChecks.length
+          ? apiChecks
+              .map((c) => {
+                const base = `${c.label} ${c.status ?? c.error ?? "error"}`;
+                if (c.attemptCount > 1) {
+                  const sequence = c.attempts.map((attempt) => attempt.status ?? "error").join(" -> ");
+                  return `${base} (${c.attemptCount} attempts, ${sequence}${c.recoveredAfterMs !== null ? `, recovered after ${Math.round(c.recoveredAfterMs / 1000)}s` : ", no recovery"})`;
+                }
+                return base;
+              })
+              .join(", ")
+          : "no API endpoint configured",
         Security: sec?.ok
           ? `https: ${sec.https}; hsts: ${sec.headers.hsts ? "yes" : "no"}; csp: ${sec.headers.csp ? "yes" : "no"}; nosniff: ${sec.headers.contentTypeOptions ? "yes" : "no"}; referrer: ${sec.headers.referrerPolicy ? "yes" : "no"}; secrets in bundle: ${sec.secrets.length ? sec.secrets.join(", ") : "none"} (${sec.bundlesScanned ?? 0} bundles scanned)`
           : sec?.error ?? "page not reachable",
@@ -439,6 +453,9 @@ export function writeProductReadiness(report, outDir) {
           : "touch-target measurement has not run for this project yet",
         Responsive: `${a.overflow}/${a.total} overflow-clean, ${a.console}/${a.total} console-clean, ${a.requests}/${a.total} request-clean`,
         Tests: "this harness runs outside the repository and cannot read a project's test suite",
+        "Tests (claimed)": repoChecks.tests?.ok
+          ? `read from ${repoChecks.tests.source}${repoChecks.tests.lines.length ? `: ${repoChecks.tests.lines.join(" / ")}` : "; the file states no numeric count"}`
+          : repoChecks.tests?.reason ?? "TEST_REPORT.md not read",
         Deployment: !deploy
           ? "no deployment comparison has run for this project yet"
           : deploy.status === "not measured"
@@ -460,7 +477,7 @@ export function writeProductReadiness(report, outDir) {
     };
   });
 
-  const columns = ["P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Deployment"];
+  const columns = ["P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment"];
   const lines = [];
   lines.push("# PRODUCT_READINESS");
   lines.push("");
@@ -473,12 +490,13 @@ export function writeProductReadiness(report, outDir) {
   lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail.");
   lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy on the live response, plus a scan of the served JavaScript for key-shaped strings. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
   lines.push("- **Overflow** — viewports with no horizontal overflow and no clipped or overlapping interactive elements, out of 12.");
-  lines.push("- **Console** — viewports with zero console and page errors, out of 12.");
+  lines.push("- **Console** — viewports with zero console and page errors, out of 12, followed by the total number of errors seen across all twelve. A count moves when a project fixes one dead image; a pass/fail does not.");
   lines.push("- **Requests** — viewports with no failed requests and no HTTP 4xx/5xx responses, out of 12.");
   lines.push("- **Targets** — viewports where every interactive element is at least 24x24 px, out of 12. A viewport is only unclean here for touch-target size; it says nothing about overflow or console.");
   lines.push("- **Responsive** — VERIFIED only when overflow, console and requests are all clean at all 12 viewports.");
   lines.push("- **Deployment** — the commit the host is serving compared with the latest commit on `main` in the repository.");
   lines.push("- **Tests** — not measurable from outside. Reported as not measured rather than inferred from a README.");
+  lines.push("- **Tests (claimed)** — the counts a project states in its own TEST_REPORT.md, with the file path they came from. Marked CLAIMED and never merged with anything this harness measured.");
   lines.push("- **P0 / P1 / P2** — the harness cannot judge requirement completion. Where a ROADMAP.md exists it is marked \"declared only\"; it is never marked verified on the strength of a document.");
   lines.push("");
   lines.push("Every viewport is judged once per assertion, so a project can be clean on overflow and dirty on console at the same time. Both are true and both are reported.");
@@ -577,7 +595,7 @@ export function writeProductReadiness(report, outDir) {
     lines.push("");
     lines.push(`URL ${row.project.url} · repo ${row.project.repo ?? "not mapped"} · screenshots \`${row.project.shotsDir}\``);
     lines.push("");
-    for (const column of ["API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Deployment", "Docs"]) {
+    for (const column of ["API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment", "Docs"]) {
       lines.push(`- **${column}** (${row.cells[column] ?? NOT_MEASURED}): ${row.evidence[column]}`);
     }
     lines.push(

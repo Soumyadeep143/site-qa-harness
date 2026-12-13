@@ -194,13 +194,38 @@ export async function checkDeploymentCap() {
   }
 }
 
+// Numbers a project claims about its own test suite. Recorded as claimed, with
+// the file they came from, and never mixed into a measured column.
+export async function readTestClaims(repo) {
+  if (!repo) return { ok: false, reason: "no repository mapped" };
+  const source = `https://raw.githubusercontent.com/${repo}/main/TEST_REPORT.md`;
+  try {
+    const response = await fetch(source, { signal: AbortSignal.timeout(15000) });
+    if (!response.ok) return { ok: false, reason: `TEST_REPORT.md not readable (HTTP ${response.status})`, source: `${repo}/TEST_REPORT.md` };
+    const text = await response.text();
+    const lines = text
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter((line) => /\b\d+\s*(?:\/\s*\d+\s*)?(?:tests?|passed|passing|failed|checks?|assertions?)\b/i.test(line))
+      .slice(0, 4)
+      .map((line) => line.replace(/\|/g, "/").replace(/\s+/g, " ").slice(0, 150));
+    const counts = [...text.matchAll(/(\d+)\s*(?:\/\s*(\d+)\s*)?(?:tests?|checks?|passed|passing)\b/gi)]
+      .map((match) => (match[2] ? `${match[1]}/${match[2]}` : match[1]))
+      .slice(0, 8);
+    return { ok: true, source: `${repo}/TEST_REPORT.md`, url: source, counts, lines, chars: text.length };
+  } catch (error) {
+    return { ok: false, reason: String(error.message).slice(0, 160), source: `${repo}/TEST_REPORT.md` };
+  }
+}
+
 export async function runRepoChecks(project) {
-  const [docs, commit, security, claims, render] = await Promise.all([
+  const [docs, commit, security, claims, render, tests] = await Promise.all([
     checkRepoDocs(project.repo),
     checkCommitMatch(project),
     checkSecuritySurface(project.url),
     readDeclaredClaims(project.repo),
     checkRenderMode(project.url),
+    readTestClaims(project.repo),
   ]);
-  return { docs, commit, security, claims, render };
+  return { docs, commit, security, claims, render, tests };
 }

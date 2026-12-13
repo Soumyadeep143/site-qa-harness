@@ -22,6 +22,7 @@ function parseArgs(argv) {
     else if (arg === "--lighthouse-only") args.lighthouseOnly = true;
     else if (arg === "--checks-only") args.checksOnly = true;
     else if (arg === "--responsive-only") args.responsiveOnly = true;
+    else if (arg === "--endpoints-only") args.endpointsOnly = true;
     else if (arg === "--variants") args.variants = (argv[++i] ?? "").split(",").map((value) => value.trim()).filter(Boolean);
   }
   return args;
@@ -57,7 +58,7 @@ async function main() {
   const previousPath = path.join(outDir, "report.json");
   const previous = args.resume && fs.existsSync(previousPath) ? JSON.parse(fs.readFileSync(previousPath, "utf8")) : null;
   const doneIds = new Set((previous?.projects ?? []).filter((item) => item.viewports?.length).map((item) => item.id));
-  const pending = args.lighthouseOnly || args.checksOnly
+  const pending = args.lighthouseOnly || args.checksOnly || args.endpointsOnly
     ? []
     : args.responsiveOnly
       ? projects
@@ -147,6 +148,18 @@ async function main() {
     .filter((item) => config.projects.some((project) => project.id === item.id))
     .sort((a, b) => config.projects.findIndex((project) => project.id === a.id) - config.projects.findIndex((project) => project.id === b.id));
 
+  if (args.endpointsOnly) {
+    for (const project of results.filter((item) => !args.only || args.only.includes(item.id))) {
+      console.log(`[qa] ${project.id}: endpoint re-probe`);
+      project.checks = await checkEndpoints(project);
+      const failed = project.checks.filter((check) => !check.ok || check.flapping);
+      if (failed.length) {
+        console.log(`[qa] ${project.id}: ${failed.map((check) => `${check.label} ${check.attemptCount} attempts, ${check.consecutiveFailures} consecutive failures`).join("; ")}`);
+      }
+    }
+    persist(results);
+  }
+
   if (args.checksOnly) {
     const targets = (previous?.projects ?? [])
       .filter((project) => !args.only || args.only.includes(project.id))
@@ -172,7 +185,7 @@ async function main() {
     persist(targets);
   }
 
-  if (!args.skipLighthouse && !args.checksOnly && !args.responsiveOnly) {
+  if (!args.skipLighthouse && !args.checksOnly && !args.responsiveOnly && !args.endpointsOnly) {
     const chrome = await chromeLauncher.launch({
       chromePath: process.env.CHROME_PATH || "/usr/bin/google-chrome",
       chromeFlags: ["--headless=new", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage", "--log-level=3"],
