@@ -12,7 +12,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-13T13:45:02.544Z",
+  "generatedAt": "2026-12-13T13:49:58.628Z",
   "viewports": [
     {
       "name": "320x568",
@@ -1100,7 +1100,7 @@
           ],
           "unreleasedCount": 17,
           "deployedSha": "6a93a1f",
-          "repoSha": "3c6d9bc",
+          "repoSha": "5e71b16",
           "deployedAt": "2026-12-13T13:08:27.179Z",
           "reason": "deployed build is behind main"
         },
@@ -1117,6 +1117,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -3578,6 +3579,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -3681,18 +3683,18 @@
           "label": "frontend",
           "url": "https://ecovision-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 46,
+          "latencyMs": 125,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-13T13:21:12.979Z",
+          "at": "2026-12-13T13:49:47.824Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:12.979Z",
+              "at": "2026-12-13T13:49:47.824Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 46,
+              "latencyMs": 125,
               "error": null
             }
           ],
@@ -3707,18 +3709,18 @@
           "label": "api health",
           "url": "https://ecovision-api-kur0.onrender.com/api/health",
           "status": 200,
-          "latencyMs": 212,
+          "latencyMs": 108,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-13T13:21:13.027Z",
+          "at": "2026-12-13T13:49:47.952Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:13.027Z",
+              "at": "2026-12-13T13:49:47.952Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 212,
+              "latencyMs": 108,
               "error": null
             }
           ],
@@ -3733,18 +3735,18 @@
           "label": "api meta",
           "url": "https://ecovision-api-kur0.onrender.com/api/meta",
           "status": 200,
-          "latencyMs": 110,
+          "latencyMs": 112,
           "ok": true,
           "expectJsonKey": "countries",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-13T13:21:13.239Z",
+          "at": "2026-12-13T13:49:48.060Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:13.239Z",
+              "at": "2026-12-13T13:49:48.060Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 110,
+              "latencyMs": 112,
               "error": null
             }
           ],
@@ -3757,7 +3759,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/ecovision",
-      "durationMs": 46177,
+      "durationMs": 40570,
       "viewports": [
         {
           "viewport": {
@@ -3769,7 +3771,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3016,
+          "durationMs": 2860,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__320x568.png",
           "screenshotOk": true,
@@ -3912,7 +3914,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2799,
+          "durationMs": 2632,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__360x800.png",
           "screenshotOk": true,
@@ -4043,7 +4045,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3038,
+          "durationMs": 2498,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__375x812.png",
           "screenshotOk": true,
@@ -4186,7 +4188,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3243,
+          "durationMs": 2183,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__390x844.png",
           "screenshotOk": true,
@@ -4329,7 +4331,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2979,
+          "durationMs": 2342,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__430x932.png",
           "screenshotOk": true,
@@ -4472,7 +4474,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3264,
+          "durationMs": 2633,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__600x960.png",
           "screenshotOk": true,
@@ -4615,7 +4617,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3835,
+          "durationMs": 3175,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__768x1024.png",
           "screenshotOk": true,
@@ -4758,7 +4760,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3772,
+          "durationMs": 3322,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__1024x768.png",
           "screenshotOk": true,
@@ -4795,7 +4797,7 @@
               "overlapPct": 81
             }
           ],
-          "interactiveCount": 66,
+          "interactiveCount": 62,
           "smallTargetCount": 8,
           "smallTargets": [
             {
@@ -4817,7 +4819,7 @@
               "rect": {
                 "left": 277,
                 "right": 350,
-                "top": 5142,
+                "top": 5309,
                 "width": 73,
                 "height": 14
               }
@@ -4829,7 +4831,7 @@
               "rect": {
                 "left": 498,
                 "right": 615,
-                "top": 4853,
+                "top": 5020,
                 "width": 117,
                 "height": 14
               }
@@ -4841,7 +4843,7 @@
               "rect": {
                 "left": 760,
                 "right": 869,
-                "top": 4856,
+                "top": 5023,
                 "width": 109,
                 "height": 14
               }
@@ -4853,7 +4855,7 @@
               "rect": {
                 "left": 498,
                 "right": 572,
-                "top": 5177,
+                "top": 5344,
                 "width": 74,
                 "height": 14
               }
@@ -4865,7 +4867,7 @@
               "rect": {
                 "left": 760,
                 "right": 834,
-                "top": 5177,
+                "top": 5344,
                 "width": 74,
                 "height": 14
               }
@@ -4877,7 +4879,7 @@
               "rect": {
                 "left": 521,
                 "right": 584,
-                "top": 6274,
+                "top": 6440,
                 "width": 63,
                 "height": 15
               }
@@ -4889,13 +4891,13 @@
               "rect": {
                 "left": 591,
                 "right": 650,
-                "top": 6274,
+                "top": 6440,
                 "width": 59,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 6350,
+          "documentHeight": 6517,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
@@ -4914,8 +4916,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 9,
-            "animatedElements": 262,
+            "running": 10,
+            "animatedElements": 86,
             "reducedMotion": null
           }
         },
@@ -4929,7 +4931,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3953,
+          "durationMs": 4288,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__1280x800.png",
           "screenshotOk": true,
@@ -5072,7 +5074,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3698,
+          "durationMs": 3135,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__1366x768.png",
           "screenshotOk": true,
@@ -5215,7 +5217,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 5538,
+          "durationMs": 4264,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__1440x900.png",
           "screenshotOk": true,
@@ -5362,7 +5364,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3581,
+          "durationMs": 3716,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
           "screenshot": "ecovision/ecovision__1920x1080.png",
           "screenshotOk": true,
@@ -5750,6 +5752,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -5778,7 +5781,7 @@
         "functionality": {
           "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (46 ms); api health: 200 (212 ms); api meta: 200 (110 ms)"
+          "evidence": "frontend: 200 (125 ms); api health: 200 (108 ms); api meta: 200 (112 ms)"
         },
         "responsive": {
           "value": "11/12 viewports clean",
@@ -6617,12 +6620,12 @@
             "DEPLOYMENT_REPORT.md",
             "PRODUCTION_AUDIT.md",
             "TEST_REPORT.md",
-            "frontend/scripts/prod-shots-p0.mjs",
-            "frontend/src/App.jsx"
+            "frontend/scripts/cls-check.mjs",
+            "frontend/scripts/prod-shots-p0.mjs"
           ],
-          "unreleasedCount": 22,
+          "unreleasedCount": 31,
           "deployedSha": "8db12da",
-          "repoSha": "13e13aa",
+          "repoSha": "031de3c",
           "deployedAt": "2026-12-13T13:07:50.575Z",
           "reason": "deployed build is behind main"
         },
@@ -6639,6 +6642,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -8539,6 +8543,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -8636,18 +8641,18 @@
           "label": "frontend",
           "url": "https://rag-evidence.vercel.app",
           "status": 200,
-          "latencyMs": 39,
+          "latencyMs": 86,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-13T13:21:13.528Z",
+          "at": "2026-12-13T13:49:43.896Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:13.528Z",
+              "at": "2026-12-13T13:49:43.896Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 39,
+              "latencyMs": 86,
               "error": null
             }
           ],
@@ -8662,18 +8667,18 @@
           "label": "api health",
           "url": "https://rag-evidence-api.onrender.com/health",
           "status": 200,
-          "latencyMs": 2044,
+          "latencyMs": 1776,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-13T13:21:13.569Z",
+          "at": "2026-12-13T13:49:43.984Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:13.569Z",
+              "at": "2026-12-13T13:49:43.984Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 2044,
+              "latencyMs": 1776,
               "error": null
             }
           ],
@@ -8686,7 +8691,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/rag-evidence",
-      "durationMs": 28039,
+      "durationMs": 38972,
       "viewports": [
         {
           "viewport": {
@@ -8698,7 +8703,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2248,
+          "durationMs": 2213,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__320x568.png",
           "screenshotOk": true,
@@ -8767,7 +8772,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2097,
+          "durationMs": 2261,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__360x800.png",
           "screenshotOk": true,
@@ -8809,22 +8814,10 @@
             "Retrieval evidence dashboard"
           ],
           "title": "Retrieval evidence dashboard",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 503 ()",
-            "Failed to load resource: the server responded with a status of 503 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://rag-evidence.vercel.app/api/corpus",
-              "status": 503
-            },
-            {
-              "url": "https://rag-evidence.vercel.app/api/documents",
-              "status": 503
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -8848,7 +8841,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1864,
+          "durationMs": 1947,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__375x812.png",
           "screenshotOk": true,
@@ -8917,7 +8910,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1825,
+          "durationMs": 2480,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__390x844.png",
           "screenshotOk": true,
@@ -8986,7 +8979,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1818,
+          "durationMs": 2360,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__430x932.png",
           "screenshotOk": true,
@@ -9055,7 +9048,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2001,
+          "durationMs": 2960,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__600x960.png",
           "screenshotOk": true,
@@ -9097,22 +9090,10 @@
             "Retrieval evidence dashboard"
           ],
           "title": "Retrieval evidence dashboard",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 503 ()",
-            "Failed to load resource: the server responded with a status of 503 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://rag-evidence.vercel.app/api/documents",
-              "status": 503
-            },
-            {
-              "url": "https://rag-evidence.vercel.app/api/corpus",
-              "status": 503
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -9136,7 +9117,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1901,
+          "durationMs": 3419,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__768x1024.png",
           "screenshotOk": true,
@@ -9205,7 +9186,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1799,
+          "durationMs": 3299,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1024x768.png",
           "screenshotOk": true,
@@ -9274,7 +9255,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1965,
+          "durationMs": 3326,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1280x800.png",
           "screenshotOk": true,
@@ -9316,17 +9297,10 @@
             "Retrieval evidence dashboard"
           ],
           "title": "Retrieval evidence dashboard",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 503 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://rag-evidence.vercel.app/api/corpus",
-              "status": 503
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -9350,7 +9324,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1927,
+          "durationMs": 2702,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1366x768.png",
           "screenshotOk": true,
@@ -9392,17 +9366,10 @@
             "Retrieval evidence dashboard"
           ],
           "title": "Retrieval evidence dashboard",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 503 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://rag-evidence.vercel.app/api/documents",
-              "status": 503
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -9426,7 +9393,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2779,
+          "durationMs": 3922,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1440x900.png",
           "screenshotOk": true,
@@ -9468,22 +9435,10 @@
             "Retrieval evidence dashboard"
           ],
           "title": "Retrieval evidence dashboard",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 503 ()",
-            "Failed to load resource: the server responded with a status of 503 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://rag-evidence.vercel.app/api/corpus",
-              "status": 503
-            },
-            {
-              "url": "https://rag-evidence.vercel.app/api/documents",
-              "status": 503
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -9511,7 +9466,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1944,
+          "durationMs": 2412,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1920x1080.png",
           "screenshotOk": true,
@@ -9553,22 +9508,10 @@
             "Retrieval evidence dashboard"
           ],
           "title": "Retrieval evidence dashboard",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 503 ()",
-            "Failed to load resource: the server responded with a status of 503 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://rag-evidence.vercel.app/api/documents",
-              "status": 503
-            },
-            {
-              "url": "https://rag-evidence.vercel.app/api/corpus",
-              "status": 503
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -9715,9 +9658,9 @@
             "RESPONSIVE_TEST_REPORT.md",
             "TEST_REPORT.md"
           ],
-          "unreleasedCount": 14,
+          "unreleasedCount": 15,
           "deployedSha": "4572517",
-          "repoSha": "02c6518",
+          "repoSha": "60b4b14",
           "deployedAt": "2026-12-13T13:08:44.678Z",
           "reason": "deployed build is behind main"
         },
@@ -9734,6 +9677,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -9770,12 +9714,12 @@
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (39 ms); api health: 200 (2044 ms)"
+          "evidence": "frontend: 200 (86 ms); api health: 200 (1776 ms)"
         },
         "responsive": {
-          "value": "6/12 viewports clean",
-          "ok": false,
-          "evidence": "360x800: 2 console error(s); 600x960: 2 console error(s); 1280x800: 1 console error(s); 1366x768: 1 console error(s); 1440x900: 2 console error(s); 1920x1080: 2 console error(s)"
+          "value": "12/12 viewports clean",
+          "ok": true,
+          "evidence": "no overflow, clipped controls, overlaps or console errors at any configured viewport"
         },
         "images": {
           "value": "no images",
@@ -9808,9 +9752,9 @@
           "evidence": "failing audits (mobile): color-contrast, td-has-header"
         },
         "production": {
-          "value": "failed",
-          "ok": false,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 2 · API: 1/1 · internal links: 0/0 dead"
+          "value": "verified",
+          "ok": true,
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
         }
       }
     },
@@ -9825,18 +9769,18 @@
           "label": "frontend",
           "url": "https://agentguard-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 55,
+          "latencyMs": 68,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
-          "at": "2026-12-13T13:21:15.613Z",
+          "at": "2026-12-13T13:48:59.876Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:15.613Z",
+              "at": "2026-12-13T13:48:59.876Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 55,
+              "latencyMs": 68,
               "error": null
             }
           ],
@@ -9851,18 +9795,18 @@
           "label": "api health",
           "url": "https://agentguard-api-jokv.onrender.com/health",
           "status": 200,
-          "latencyMs": 80,
+          "latencyMs": 81,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-13T13:21:15.669Z",
+          "at": "2026-12-13T13:48:59.946Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:15.669Z",
+              "at": "2026-12-13T13:48:59.946Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 80,
+              "latencyMs": 81,
               "error": null
             }
           ],
@@ -9875,7 +9819,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/agentguard",
-      "durationMs": 25583,
+      "durationMs": 23098,
       "viewports": [
         {
           "viewport": {
@@ -9887,7 +9831,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1948,
+          "durationMs": 1731,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__320x568.png",
           "screenshotOk": true,
@@ -9904,17 +9848,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -9938,7 +9875,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1939,
+          "durationMs": 1756,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__360x800.png",
           "screenshotOk": true,
@@ -9955,17 +9892,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -9989,7 +9919,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1940,
+          "durationMs": 1679,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__375x812.png",
           "screenshotOk": true,
@@ -10006,17 +9936,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10040,7 +9963,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1822,
+          "durationMs": 1696,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__390x844.png",
           "screenshotOk": true,
@@ -10057,17 +9980,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10091,7 +10007,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1727,
+          "durationMs": 1706,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__430x932.png",
           "screenshotOk": true,
@@ -10108,17 +10024,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10142,7 +10051,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1845,
+          "durationMs": 1689,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__600x960.png",
           "screenshotOk": true,
@@ -10161,7 +10070,7 @@
               "rect": {
                 "left": 537,
                 "right": 586,
-                "top": 113,
+                "top": 42,
                 "width": 49,
                 "height": 17
               }
@@ -10172,17 +10081,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10206,7 +10108,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1852,
+          "durationMs": 1681,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__768x1024.png",
           "screenshotOk": true,
@@ -10225,7 +10127,7 @@
               "rect": {
                 "left": 705,
                 "right": 754,
-                "top": 105,
+                "top": 51,
                 "width": 49,
                 "height": 17
               }
@@ -10236,17 +10138,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10270,7 +10165,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1837,
+          "durationMs": 1737,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1024x768.png",
           "screenshotOk": true,
@@ -10289,7 +10184,7 @@
               "rect": {
                 "left": 961,
                 "right": 1010,
-                "top": 105,
+                "top": 51,
                 "width": 49,
                 "height": 17
               }
@@ -10300,17 +10195,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10334,7 +10222,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1875,
+          "durationMs": 1731,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1280x800.png",
           "screenshotOk": true,
@@ -10353,7 +10241,7 @@
               "rect": {
                 "left": 1217,
                 "right": 1266,
-                "top": 105,
+                "top": 51,
                 "width": 49,
                 "height": 17
               }
@@ -10364,17 +10252,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10398,7 +10279,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1913,
+          "durationMs": 1707,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1366x768.png",
           "screenshotOk": true,
@@ -10417,7 +10298,7 @@
               "rect": {
                 "left": 1303,
                 "right": 1352,
-                "top": 88,
+                "top": 51,
                 "width": 49,
                 "height": 17
               }
@@ -10428,17 +10309,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10462,7 +10336,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2293,
+          "durationMs": 2112,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1440x900.png",
           "screenshotOk": true,
@@ -10481,7 +10355,7 @@
               "rect": {
                 "left": 1377,
                 "right": 1426,
-                "top": 88,
+                "top": 51,
                 "width": 49,
                 "height": 17
               }
@@ -10492,17 +10366,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10530,7 +10397,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2086,
+          "durationMs": 1716,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1920x1080.png",
           "screenshotOk": true,
@@ -10549,7 +10416,7 @@
               "rect": {
                 "left": 1857,
                 "right": 1906,
-                "top": 88,
+                "top": 51,
                 "width": 49,
                 "height": 17
               }
@@ -10560,17 +10427,10 @@
             "AgentGuard"
           ],
           "title": "AgentGuard · prompt-injection detection console",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 403 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://agentguard-api-jokv.onrender.com/api/meta",
-              "status": 403
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
@@ -10704,16 +10564,16 @@
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
+            "backend/app/main.py",
+            "backend/app/middleware/headers.py",
             "backend/app/routes/guard.py",
             "backend/app/schemas.py",
             "backend/app/security/api_keys.py",
-            "backend/tests/test_api.py",
-            "frontend/src/App.css",
-            "frontend/src/App.jsx"
+            "backend/tests/test_api.py"
           ],
-          "unreleasedCount": 7,
+          "unreleasedCount": 9,
           "deployedSha": "af393ba",
-          "repoSha": "250bb4c",
+          "repoSha": "db2f82f",
           "deployedAt": "2026-12-13T13:08:39.966Z",
           "reason": "deployed build is behind main"
         },
@@ -10730,6 +10590,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -10767,12 +10628,12 @@
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (55 ms); api health: 200 (80 ms)"
+          "evidence": "frontend: 200 (68 ms); api health: 200 (81 ms)"
         },
         "responsive": {
-          "value": "0/12 viewports clean",
-          "ok": false,
-          "evidence": "320x568: 1 console error(s); 360x800: 1 console error(s); 375x812: 1 console error(s); 390x844: 1 console error(s); 430x932: 1 console error(s); 600x960: 1 console error(s); 768x1024: 1 console error(s); 1024x768: 1 console error(s); 1280x800: 1 console error(s); 1366x768: 1 console error(s); 1440x900: 1 console error(s); 1920x1080: 1 console error(s)"
+          "value": "12/12 viewports clean",
+          "ok": true,
+          "evidence": "no overflow, clipped controls, overlaps or console errors at any configured viewport"
         },
         "images": {
           "value": "no images",
@@ -10805,9 +10666,9 @@
           "evidence": "failing audits (mobile): color-contrast"
         },
         "production": {
-          "value": "failed",
-          "ok": false,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 1 · API: 1/1 · internal links: 0/0 dead"
+          "value": "verified",
+          "ok": true,
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
         }
       }
     },
@@ -12216,6 +12077,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -12319,18 +12181,18 @@
           "label": "frontend",
           "url": "https://ai-news-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 47,
+          "latencyMs": 106,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-13T13:21:16.014Z",
+          "at": "2026-12-13T13:49:47.853Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:16.014Z",
+              "at": "2026-12-13T13:49:47.853Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 47,
+              "latencyMs": 106,
               "error": null
             }
           ],
@@ -12343,7 +12205,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/ai-news-dashboard",
-      "durationMs": 50952,
+      "durationMs": 41006,
       "viewports": [
         {
           "viewport": {
@@ -12355,7 +12217,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3278,
+          "durationMs": 2814,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__320x568.png",
           "screenshotOk": true,
@@ -12374,7 +12236,7 @@
               "rect": {
                 "left": 48,
                 "right": 304,
-                "top": 10050,
+                "top": 10263,
                 "width": 256,
                 "height": 19
               }
@@ -12386,7 +12248,7 @@
               "rect": {
                 "left": 16,
                 "right": 194,
-                "top": 10761,
+                "top": 10973,
                 "width": 178,
                 "height": 15
               }
@@ -12398,7 +12260,7 @@
               "rect": {
                 "left": 16,
                 "right": 121,
-                "top": 10894,
+                "top": 11107,
                 "width": 105,
                 "height": 15
               }
@@ -12410,7 +12272,7 @@
               "rect": {
                 "left": 16,
                 "right": 97,
-                "top": 11551,
+                "top": 11764,
                 "width": 81,
                 "height": 15
               }
@@ -12422,7 +12284,7 @@
               "rect": {
                 "left": 16,
                 "right": 100,
-                "top": 11577,
+                "top": 11789,
                 "width": 84,
                 "height": 15
               }
@@ -12434,7 +12296,7 @@
               "rect": {
                 "left": 16,
                 "right": 156,
-                "top": 11602,
+                "top": 11815,
                 "width": 140,
                 "height": 15
               }
@@ -12446,28 +12308,21 @@
               "rect": {
                 "left": 16,
                 "right": 126,
-                "top": 11732,
+                "top": 11944,
                 "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 11798,
+          "documentHeight": 12010,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 404 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
-              "status": 404
-            }
-          ],
+          "badResponses": [],
           "images": {
-            "count": 23,
+            "count": 24,
             "oversized": 2,
             "oversizedSample": [
               {
@@ -12480,7 +12335,7 @@
                   288,
                   162
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -12492,18 +12347,18 @@
                   288,
                   162
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 310485
+            "bytes": 233581
           },
           "animations": {
             "running": 0,
-            "animatedElements": 32,
+            "animatedElements": 33,
             "reducedMotion": null
           }
         },
@@ -12517,7 +12372,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3069,
+          "durationMs": 2663,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__360x800.png",
           "screenshotOk": true,
@@ -12527,8 +12382,20 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 73,
-          "smallTargetCount": 6,
+          "smallTargetCount": 7,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Slotkin’s AI committee push hits a wall",
+              "rect": {
+                "left": 16,
+                "right": 305,
+                "top": 1323,
+                "width": 289,
+                "height": 19
+              }
+            },
             {
               "tag": "a",
               "cls": "ranked__title",
@@ -12536,7 +12403,7 @@
               "rect": {
                 "left": 48,
                 "right": 344,
-                "top": 10428,
+                "top": 10594,
                 "width": 296,
                 "height": 19
               }
@@ -12548,7 +12415,7 @@
               "rect": {
                 "left": 16,
                 "right": 194,
-                "top": 11138,
+                "top": 11304,
                 "width": 178,
                 "height": 15
               }
@@ -12560,7 +12427,7 @@
               "rect": {
                 "left": 16,
                 "right": 97,
-                "top": 11929,
+                "top": 12095,
                 "width": 81,
                 "height": 15
               }
@@ -12572,7 +12439,7 @@
               "rect": {
                 "left": 16,
                 "right": 100,
-                "top": 11954,
+                "top": 12120,
                 "width": 84,
                 "height": 15
               }
@@ -12584,7 +12451,7 @@
               "rect": {
                 "left": 16,
                 "right": 156,
-                "top": 11980,
+                "top": 12146,
                 "width": 140,
                 "height": 15
               }
@@ -12596,28 +12463,21 @@
               "rect": {
                 "left": 16,
                 "right": 126,
-                "top": 12109,
+                "top": 12275,
                 "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 12175,
+          "documentHeight": 12341,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 404 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
-              "status": 404
-            }
-          ],
+          "badResponses": [],
           "images": {
-            "count": 23,
+            "count": 24,
             "oversized": 2,
             "oversizedSample": [
               {
@@ -12630,7 +12490,7 @@
                   328,
                   185
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -12642,18 +12502,18 @@
                   328,
                   185
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 310485
+            "bytes": 233581
           },
           "animations": {
             "running": 0,
-            "animatedElements": 32,
+            "animatedElements": 33,
             "reducedMotion": null
           }
         },
@@ -12667,7 +12527,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3336,
+          "durationMs": 2495,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__375x812.png",
           "screenshotOk": true,
@@ -12677,8 +12537,20 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 73,
-          "smallTargetCount": 6,
+          "smallTargetCount": 7,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Slotkin’s AI committee push hits a wall",
+              "rect": {
+                "left": 16,
+                "right": 305,
+                "top": 1308,
+                "width": 289,
+                "height": 19
+              }
+            },
             {
               "tag": "a",
               "cls": "ranked__title",
@@ -12686,7 +12558,7 @@
               "rect": {
                 "left": 48,
                 "right": 359,
-                "top": 10609,
+                "top": 10743,
                 "width": 311,
                 "height": 19
               }
@@ -12698,7 +12570,7 @@
               "rect": {
                 "left": 16,
                 "right": 194,
-                "top": 11319,
+                "top": 11454,
                 "width": 178,
                 "height": 15
               }
@@ -12710,7 +12582,7 @@
               "rect": {
                 "left": 16,
                 "right": 97,
-                "top": 12110,
+                "top": 12244,
                 "width": 81,
                 "height": 15
               }
@@ -12722,7 +12594,7 @@
               "rect": {
                 "left": 16,
                 "right": 100,
-                "top": 12135,
+                "top": 12270,
                 "width": 84,
                 "height": 15
               }
@@ -12734,7 +12606,7 @@
               "rect": {
                 "left": 16,
                 "right": 156,
-                "top": 12161,
+                "top": 12295,
                 "width": 140,
                 "height": 15
               }
@@ -12746,13 +12618,13 @@
               "rect": {
                 "left": 16,
                 "right": 126,
-                "top": 12290,
+                "top": 12425,
                 "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 12356,
+          "documentHeight": 12490,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
           "consoleErrors": [
@@ -12780,7 +12652,7 @@
                   343,
                   193
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -12792,14 +12664,14 @@
                   343,
                   193
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 310485
+            "bytes": 233581
           },
           "animations": {
             "running": 0,
@@ -12817,7 +12689,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3358,
+          "durationMs": 2547,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__390x844.png",
           "screenshotOk": true,
@@ -12827,8 +12699,20 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 73,
-          "smallTargetCount": 7,
+          "smallTargetCount": 8,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Slotkin’s AI committee push hits a wall",
+              "rect": {
+                "left": 16,
+                "right": 305,
+                "top": 1325,
+                "width": 289,
+                "height": 19
+              }
+            },
             {
               "tag": "a",
               "cls": "ranked__title",
@@ -12836,7 +12720,7 @@
               "rect": {
                 "left": 48,
                 "right": 374,
-                "top": 10743,
+                "top": 10902,
                 "width": 326,
                 "height": 19
               }
@@ -12848,7 +12732,7 @@
               "rect": {
                 "left": 48,
                 "right": 374,
-                "top": 10963,
+                "top": 11122,
                 "width": 326,
                 "height": 19
               }
@@ -12860,7 +12744,7 @@
               "rect": {
                 "left": 16,
                 "right": 194,
-                "top": 11435,
+                "top": 11594,
                 "width": 178,
                 "height": 15
               }
@@ -12872,7 +12756,7 @@
               "rect": {
                 "left": 16,
                 "right": 97,
-                "top": 12225,
+                "top": 12384,
                 "width": 81,
                 "height": 15
               }
@@ -12884,7 +12768,7 @@
               "rect": {
                 "left": 16,
                 "right": 100,
-                "top": 12251,
+                "top": 12410,
                 "width": 84,
                 "height": 15
               }
@@ -12896,7 +12780,7 @@
               "rect": {
                 "left": 16,
                 "right": 156,
-                "top": 12276,
+                "top": 12435,
                 "width": 140,
                 "height": 15
               }
@@ -12908,28 +12792,21 @@
               "rect": {
                 "left": 16,
                 "right": 126,
-                "top": 12406,
+                "top": 12565,
                 "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 12471,
+          "documentHeight": 12631,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 404 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
-              "status": 404
-            }
-          ],
+          "badResponses": [],
           "images": {
-            "count": 23,
+            "count": 24,
             "oversized": 2,
             "oversizedSample": [
               {
@@ -12942,7 +12819,7 @@
                   358,
                   201
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -12954,18 +12831,18 @@
                   358,
                   201
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 310485
+            "bytes": 233581
           },
           "animations": {
             "running": 0,
-            "animatedElements": 32,
+            "animatedElements": 33,
             "reducedMotion": null
           }
         },
@@ -12979,7 +12856,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3332,
+          "durationMs": 2824,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__430x932.png",
           "screenshotOk": true,
@@ -12994,24 +12871,24 @@
             {
               "tag": "a",
               "cls": "",
-              "text": "Who is Time Person of The Year Dario Amodei?",
+              "text": "Slotkin’s AI committee push hits a wall",
               "rect": {
                 "left": 17,
-                "right": 380,
-                "top": 1916,
-                "width": 363,
+                "right": 307,
+                "top": 1272,
+                "width": 289,
                 "height": 19
               }
             },
             {
               "tag": "a",
               "cls": "",
-              "text": "Hawley introduces AI data center moratorium bill",
+              "text": "Who is Time Person of The Year Dario Amodei?",
               "rect": {
                 "left": 17,
-                "right": 397,
-                "top": 10376,
-                "width": 379,
+                "right": 380,
+                "top": 3390,
+                "width": 363,
                 "height": 19
               }
             },
@@ -13022,7 +12899,7 @@
               "rect": {
                 "left": 49,
                 "right": 413,
-                "top": 11168,
+                "top": 11293,
                 "width": 364,
                 "height": 19
               }
@@ -13034,7 +12911,7 @@
               "rect": {
                 "left": 49,
                 "right": 413,
-                "top": 11388,
+                "top": 11513,
                 "width": 364,
                 "height": 19
               }
@@ -13046,7 +12923,7 @@
               "rect": {
                 "left": 17,
                 "right": 195,
-                "top": 11840,
+                "top": 11964,
                 "width": 178,
                 "height": 15
               }
@@ -13058,7 +12935,7 @@
               "rect": {
                 "left": 303,
                 "right": 409,
-                "top": 11954,
+                "top": 12079,
                 "width": 105,
                 "height": 15
               }
@@ -13070,7 +12947,7 @@
               "rect": {
                 "left": 17,
                 "right": 98,
-                "top": 12611,
+                "top": 12736,
                 "width": 81,
                 "height": 15
               }
@@ -13082,26 +12959,19 @@
               "rect": {
                 "left": 17,
                 "right": 101,
-                "top": 12636,
+                "top": 12761,
                 "width": 84,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 12857,
+          "documentHeight": 12982,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 404 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
-              "status": 404
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 24,
             "oversized": 2,
@@ -13116,7 +12986,7 @@
                   396,
                   223
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -13128,14 +12998,14 @@
                   396,
                   223
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
-              "image/avif",
-              "image/webp"
+              "image/webp",
+              "image/avif"
             ],
-            "bytes": 310485
+            "bytes": 233581
           },
           "animations": {
             "running": 0,
@@ -13153,7 +13023,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3444,
+          "durationMs": 3000,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__600x960.png",
           "screenshotOk": true,
@@ -13163,8 +13033,44 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 73,
-          "smallTargetCount": 18,
+          "smallTargetCount": 20,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Slotkin’s AI committee push hits a wall",
+              "rect": {
+                "left": 24,
+                "right": 313,
+                "top": 1344,
+                "width": 289,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "The left wants AI to reshape America's national security age",
+              "rect": {
+                "left": 24,
+                "right": 499,
+                "top": 1853,
+                "width": 475,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "How Amazon's Quick AI tool took off so quickly inside the co",
+              "rect": {
+                "left": 24,
+                "right": 541,
+                "top": 2362,
+                "width": 517,
+                "height": 19
+              }
+            },
             {
               "tag": "a",
               "cls": "",
@@ -13172,7 +13078,7 @@
               "rect": {
                 "left": 24,
                 "right": 460,
-                "top": 1191,
+                "top": 2850,
                 "width": 436,
                 "height": 19
               }
@@ -13184,7 +13090,7 @@
               "rect": {
                 "left": 24,
                 "right": 530,
-                "top": 1700,
+                "top": 3359,
                 "width": 506,
                 "height": 19
               }
@@ -13196,7 +13102,7 @@
               "rect": {
                 "left": 24,
                 "right": 387,
-                "top": 2135,
+                "top": 3794,
                 "width": 363,
                 "height": 19
               }
@@ -13208,7 +13114,7 @@
               "rect": {
                 "left": 24,
                 "right": 558,
-                "top": 3196,
+                "top": 4856,
                 "width": 534,
                 "height": 19
               }
@@ -13220,64 +13126,21 @@
               "rect": {
                 "left": 24,
                 "right": 570,
-                "top": 4162,
+                "top": 5822,
                 "width": 546,
                 "height": 19
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Gen Z real estate agents are crashing into a harsh reality",
-              "rect": {
-                "left": 24,
-                "right": 445,
-                "top": 5181,
-                "width": 421,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Hawley introduces AI data center moratorium bill",
-              "rect": {
-                "left": 24,
-                "right": 403,
-                "top": 12095,
-                "width": 379,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "ranked__title",
-              "text": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-              "rect": {
-                "left": 56,
-                "right": 576,
-                "top": 12875,
-                "width": 520,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 14587,
+          "documentHeight": 14653,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 404 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=800&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
-              "status": 404
-            }
-          ],
+          "badResponses": [],
           "images": {
-            "count": 23,
+            "count": 24,
             "oversized": 2,
             "oversizedSample": [
               {
@@ -13290,7 +13153,7 @@
                   552,
                   311
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=800&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -13302,18 +13165,18 @@
                   552,
                   311
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 344895
+            "bytes": 283903
           },
           "animations": {
             "running": 0,
-            "animatedElements": 32,
+            "animatedElements": 33,
             "reducedMotion": null
           }
         },
@@ -13327,7 +13190,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 4342,
+          "durationMs": 2997,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__768x1024.png",
           "screenshotOk": true,
@@ -13337,8 +13200,20 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 74,
-          "smallTargetCount": 11,
+          "smallTargetCount": 12,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Slotkin’s AI committee push hits a wall",
+              "rect": {
+                "left": 31,
+                "right": 323,
+                "top": 1369,
+                "width": 292,
+                "height": 19
+              }
+            },
             {
               "tag": "a",
               "cls": "ranked__title",
@@ -13346,7 +13221,7 @@
               "rect": {
                 "left": 63,
                 "right": 737,
-                "top": 6257,
+                "top": 6374,
                 "width": 675,
                 "height": 19
               }
@@ -13358,7 +13233,7 @@
               "rect": {
                 "left": 63,
                 "right": 737,
-                "top": 6317,
+                "top": 6434,
                 "width": 675,
                 "height": 19
               }
@@ -13370,7 +13245,7 @@
               "rect": {
                 "left": 63,
                 "right": 737,
-                "top": 6378,
+                "top": 6495,
                 "width": 675,
                 "height": 19
               }
@@ -13382,7 +13257,7 @@
               "rect": {
                 "left": 63,
                 "right": 737,
-                "top": 6439,
+                "top": 6556,
                 "width": 675,
                 "height": 19
               }
@@ -13394,7 +13269,7 @@
               "rect": {
                 "left": 63,
                 "right": 737,
-                "top": 6499,
+                "top": 6617,
                 "width": 675,
                 "height": 19
               }
@@ -13406,7 +13281,7 @@
               "rect": {
                 "left": 31,
                 "right": 209,
-                "top": 6951,
+                "top": 7068,
                 "width": 178,
                 "height": 15
               }
@@ -13418,25 +13293,13 @@
               "rect": {
                 "left": 317,
                 "right": 422,
-                "top": 7065,
+                "top": 7183,
                 "width": 105,
-                "height": 15
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Latest stories",
-              "rect": {
-                "left": 384,
-                "right": 465,
-                "top": 7582,
-                "width": 81,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 7718,
+          "documentHeight": 7835,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
           "consoleErrors": [
@@ -13464,7 +13327,7 @@
                   344,
                   194
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -13476,14 +13339,14 @@
                   344,
                   194
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
-              "image/avif",
-              "image/webp"
+              "image/webp",
+              "image/avif"
             ],
-            "bytes": 404933
+            "bytes": 348101
           },
           "animations": {
             "running": 0,
@@ -13501,7 +13364,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3726,
+          "durationMs": 3258,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__1024x768.png",
           "screenshotOk": true,
@@ -13528,24 +13391,24 @@
             {
               "tag": "a",
               "cls": "",
-              "text": "Who is Time Person of The Year Dario Amodei?",
+              "text": "Slotkin’s AI committee push hits a wall",
               "rect": {
                 "left": 41,
-                "right": 456,
-                "top": 1600,
-                "width": 415,
+                "right": 378,
+                "top": 1576,
+                "width": 337,
                 "height": 22
               }
             },
             {
               "tag": "a",
               "cls": "",
-              "text": "Hawley introduces AI data center moratorium bill",
+              "text": "Who is Time Person of The Year Dario Amodei?",
               "rect": {
                 "left": 524,
-                "right": 964,
-                "top": 6199,
-                "width": 440,
+                "right": 939,
+                "top": 2560,
+                "width": 415,
                 "height": 22
               }
             },
@@ -13556,7 +13419,7 @@
               "rect": {
                 "left": 73,
                 "right": 983,
-                "top": 7017,
+                "top": 7410,
                 "width": 910,
                 "height": 19
               }
@@ -13568,7 +13431,7 @@
               "rect": {
                 "left": 73,
                 "right": 983,
-                "top": 7077,
+                "top": 7471,
                 "width": 910,
                 "height": 19
               }
@@ -13580,7 +13443,7 @@
               "rect": {
                 "left": 73,
                 "right": 983,
-                "top": 7138,
+                "top": 7532,
                 "width": 910,
                 "height": 19
               }
@@ -13592,7 +13455,7 @@
               "rect": {
                 "left": 73,
                 "right": 983,
-                "top": 7199,
+                "top": 7593,
                 "width": 910,
                 "height": 19
               }
@@ -13604,13 +13467,13 @@
               "rect": {
                 "left": 73,
                 "right": 983,
-                "top": 7260,
+                "top": 7653,
                 "width": 910,
                 "height": 19
               }
             }
           ],
-          "documentHeight": 8470,
+          "documentHeight": 8863,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
           "consoleErrors": [
@@ -13638,7 +13501,7 @@
                   459,
                   258
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=800&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -13650,14 +13513,14 @@
                   459,
                   258
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
-              "image/avif",
-              "image/webp"
+              "image/webp",
+              "image/avif"
             ],
-            "bytes": 578611
+            "bytes": 553581
           },
           "animations": {
             "running": 0,
@@ -13675,7 +13538,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 4067,
+          "durationMs": 3047,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__1280x800.png",
           "screenshotOk": true,
@@ -13742,7 +13605,7 @@
               "rect": {
                 "left": 640,
                 "right": 721,
-                "top": 4278,
+                "top": 5006,
                 "width": 81,
                 "height": 15
               }
@@ -13754,7 +13617,7 @@
               "rect": {
                 "left": 640,
                 "right": 724,
-                "top": 4304,
+                "top": 5031,
                 "width": 84,
                 "height": 15
               }
@@ -13766,7 +13629,7 @@
               "rect": {
                 "left": 640,
                 "right": 780,
-                "top": 4329,
+                "top": 5056,
                 "width": 140,
                 "height": 15
               }
@@ -13778,26 +13641,21 @@
               "rect": {
                 "left": 946,
                 "right": 1056,
-                "top": 4329,
+                "top": 5056,
                 "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 4406,
+          "documentHeight": 5133,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
           "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 404 ()",
             "Failed to load resource: the server responded with a status of 404 ()"
           ],
           "pageErrors": [],
           "failedRequests": [],
           "badResponses": [
-            {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=http%3A%2F%2Fwww.techmeme.com%2Fimg%2Fpml.png",
-              "status": 404
-            },
             {
               "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
               "status": 404
@@ -13817,7 +13675,7 @@
                   258,
                   145
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -13829,14 +13687,14 @@
                   258,
                   145
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 415511
+            "bytes": 406071
           },
           "animations": {
             "running": 0,
@@ -13854,7 +13712,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 4748,
+          "durationMs": 3125,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__1366x768.png",
           "screenshotOk": true,
@@ -13921,7 +13779,7 @@
               "rect": {
                 "left": 683,
                 "right": 764,
-                "top": 4368,
+                "top": 4955,
                 "width": 81,
                 "height": 15
               }
@@ -13933,7 +13791,7 @@
               "rect": {
                 "left": 683,
                 "right": 767,
-                "top": 4393,
+                "top": 4981,
                 "width": 84,
                 "height": 15
               }
@@ -13945,7 +13803,7 @@
               "rect": {
                 "left": 683,
                 "right": 823,
-                "top": 4418,
+                "top": 5006,
                 "width": 140,
                 "height": 15
               }
@@ -13957,26 +13815,21 @@
               "rect": {
                 "left": 1009,
                 "right": 1119,
-                "top": 4418,
+                "top": 5006,
                 "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 4495,
+          "documentHeight": 5083,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
           "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 404 ()",
             "Failed to load resource: the server responded with a status of 404 ()"
           ],
           "pageErrors": [],
           "failedRequests": [],
           "badResponses": [
-            {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=http%3A%2F%2Fwww.techmeme.com%2Fimg%2Fpml.png",
-              "status": 404
-            },
             {
               "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
               "status": 404
@@ -13996,7 +13849,7 @@
                   284,
                   160
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -14008,14 +13861,14 @@
                   284,
                   160
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 412405
+            "bytes": 406071
           },
           "animations": {
             "running": 0,
@@ -14033,7 +13886,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 5250,
+          "durationMs": 4244,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__1440x900.png",
           "screenshotOk": true,
@@ -14050,10 +13903,10 @@
               "cls": "",
               "text": "REFRESH FEEDS",
               "rect": {
-                "left": 1288,
+                "left": 1282,
                 "right": 1384,
                 "top": 6,
-                "width": 96,
+                "width": 102,
                 "height": 17
               }
             },
@@ -14075,9 +13928,9 @@
               "text": "How the merge rule works →",
               "rect": {
                 "left": 1109,
-                "right": 1274,
+                "right": 1287,
                 "top": 937,
-                "width": 165,
+                "width": 178,
                 "height": 15
               }
             },
@@ -14086,11 +13939,11 @@
               "cls": "",
               "text": "Per-feed detail →",
               "rect": {
-                "left": 1109,
-                "right": 1206,
+                "left": 1139,
+                "right": 1244,
                 "top": 1071,
-                "width": 97,
-                "height": 14
+                "width": 105,
+                "height": 15
               }
             },
             {
@@ -14099,9 +13952,9 @@
               "text": "Latest stories",
               "rect": {
                 "left": 720,
-                "right": 796,
-                "top": 4443,
-                "width": 76,
+                "right": 801,
+                "top": 4838,
+                "width": 81,
                 "height": 15
               }
             },
@@ -14111,9 +13964,9 @@
               "text": "Most covered",
               "rect": {
                 "left": 720,
-                "right": 797,
-                "top": 4469,
-                "width": 77,
+                "right": 804,
+                "top": 4863,
+                "width": 84,
                 "height": 15
               }
             },
@@ -14123,9 +13976,9 @@
               "text": "Method and evaluation",
               "rect": {
                 "left": 720,
-                "right": 850,
-                "top": 4494,
-                "width": 130,
+                "right": 860,
+                "top": 4889,
+                "width": 140,
                 "height": 15
               }
             },
@@ -14135,17 +13988,18 @@
               "text": "Source on GitHub",
               "rect": {
                 "left": 1064,
-                "right": 1166,
-                "top": 4494,
-                "width": 102,
+                "right": 1174,
+                "top": 4889,
+                "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 4571,
+          "documentHeight": 4966,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
           "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 404 ()",
             "Failed to load resource: the server responded with a status of 404 ()",
             "Failed to load resource: the server responded with a status of 404 ()"
           ],
@@ -14159,10 +14013,14 @@
             {
               "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
               "status": 404
+            },
+            {
+              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fwww.zdnet.com%2Fwp-content%2Fuploads%2Fsites%2F3%2FGettyImages-2264430514.jpg",
+              "status": 404
             }
           ],
           "images": {
-            "count": 22,
+            "count": 23,
             "oversized": 2,
             "oversizedSample": [
               {
@@ -14175,7 +14033,7 @@
                   307,
                   173
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=480&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -14187,18 +14045,18 @@
                   307,
                   173
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 435623
+            "bytes": 408249
           },
           "animations": {
             "running": 0,
-            "animatedElements": 31,
+            "animatedElements": 32,
             "reducedMotion": {
               "animationsDefault": 0,
               "animationsReduced": 0,
@@ -14216,7 +14074,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 4715,
+          "durationMs": 3733,
           "measuredUrl": "https://ai-news-soumyadeep.vercel.app/",
           "screenshot": "ai-news-dashboard/ai-news-dashboard__1920x1080.png",
           "screenshotOk": true,
@@ -14226,7 +14084,7 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 81,
-          "smallTargetCount": 8,
+          "smallTargetCount": 9,
           "smallTargets": [
             {
               "tag": "button",
@@ -14243,11 +14101,23 @@
             {
               "tag": "a",
               "cls": "",
+              "text": "Slotkin’s AI committee push hits a wall",
+              "rect": {
+                "left": 96,
+                "right": 433,
+                "top": 1479,
+                "width": 337,
+                "height": 22
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
               "text": "Who is Time Person of The Year Dario Amodei?",
               "rect": {
                 "left": 1007,
                 "right": 1422,
-                "top": 1113,
+                "top": 1961,
                 "width": 415,
                 "height": 22
               }
@@ -14283,7 +14153,7 @@
               "rect": {
                 "left": 960,
                 "right": 1041,
-                "top": 4988,
+                "top": 5328,
                 "width": 81,
                 "height": 15
               }
@@ -14295,7 +14165,7 @@
               "rect": {
                 "left": 960,
                 "right": 1044,
-                "top": 5013,
+                "top": 5354,
                 "width": 84,
                 "height": 15
               }
@@ -14307,25 +14177,13 @@
               "rect": {
                 "left": 960,
                 "right": 1100,
-                "top": 5039,
+                "top": 5379,
                 "width": 140,
-                "height": 15
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Source on GitHub",
-              "rect": {
-                "left": 1404,
-                "right": 1514,
-                "top": 5039,
-                "width": 110,
                 "height": 15
               }
             }
           ],
-          "documentHeight": 5116,
+          "documentHeight": 5456,
           "h1": [],
           "title": "Signal — AI news, clustered by story",
           "consoleErrors": [
@@ -14335,7 +14193,7 @@
           "failedRequests": [],
           "badResponses": [
             {
-              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=800&url=http%3A%2F%2Fwww.techmeme.com%2Fimg%2Fpml.png",
+              "url": "https://ai-news-soumyadeep.vercel.app/api/image?w=800&url=https%3A%2F%2Fmedia.wired.com%2Fclips%2F6b1bfdf0faf9889495c55e3f%2Fmaster%2Fpass%2Fnano-banana____live-text-editing__silver-soda-can-text-3840",
               "status": 404
             }
           ],
@@ -14353,7 +14211,7 @@
                   417,
                   235
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               },
               {
                 "src": "https://ai-news-soumyadeep.vercel.app/api/image?w=800&url=https%3A%2F%2Fmedia.thenextweb.com%2F2026%2F12%2Fhuawei-pura-x-max-folded-and-open.avif",
@@ -14365,14 +14223,14 @@
                   417,
                   235
                 ],
-                "loading": "eager"
+                "loading": "lazy"
               }
             ],
             "formats": [
               "image/webp",
               "image/avif"
             ],
-            "bytes": 679783
+            "bytes": 677867
           },
           "animations": {
             "running": 0,
@@ -14383,7 +14241,7 @@
       ],
       "links": {
         "ok": true,
-        "discovered": 36,
+        "discovered": 37,
         "checked": 30,
         "dead": 0,
         "deadLinks": [],
@@ -14420,6 +14278,21 @@
           },
           {
             "url": "https://ai-news-soumyadeep.vercel.app/method",
+            "status": 200,
+            "ok": true
+          },
+          {
+            "url": "https://ai-news-soumyadeep.vercel.app/story/st-88e0b3cfc812",
+            "status": 200,
+            "ok": true
+          },
+          {
+            "url": "https://ai-news-soumyadeep.vercel.app/story/st-1497c9212db7",
+            "status": 200,
+            "ok": true
+          },
+          {
+            "url": "https://ai-news-soumyadeep.vercel.app/story/st-4c437c103611",
             "status": 200,
             "ok": true
           },
@@ -14520,21 +14393,6 @@
           },
           {
             "url": "https://ai-news-soumyadeep.vercel.app/story/st-64ff937cd971",
-            "status": 200,
-            "ok": true
-          },
-          {
-            "url": "https://ai-news-soumyadeep.vercel.app/story/st-ead183ef1594",
-            "status": 200,
-            "ok": true
-          },
-          {
-            "url": "https://ai-news-soumyadeep.vercel.app/story/st-529b7b1f325f",
-            "status": 200,
-            "ok": true
-          },
-          {
-            "url": "https://ai-news-soumyadeep.vercel.app/story/st-cb3cdd53f4b4",
             "status": 200,
             "ok": true
           }
@@ -14652,16 +14510,16 @@
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
+            "DEPLOYMENT_REPORT.md",
             "RESPONSIVE_TEST_REPORT.md",
             "ROADMAP.md",
             "TEST_REPORT.md",
             "backend/app/config.py",
-            "backend/app/db.py",
-            "backend/app/images.py"
+            "backend/app/db.py"
           ],
-          "unreleasedCount": 11,
+          "unreleasedCount": 13,
           "deployedSha": "3bd7db7",
-          "repoSha": "67ebd8d",
+          "repoSha": "2ff0169",
           "deployedAt": "2026-12-13T13:08:21.716Z",
           "reason": "deployed build is behind main"
         },
@@ -14678,6 +14536,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -14720,12 +14579,12 @@
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (47 ms)"
+          "evidence": "frontend: 200 (106 ms)"
         },
         "responsive": {
-          "value": "0/12 viewports clean",
+          "value": "5/12 viewports clean",
           "ok": false,
-          "evidence": "320x568: 1 console error(s); 360x800: 1 console error(s); 375x812: 1 console error(s); 390x844: 1 console error(s); 430x932: 1 console error(s); 600x960: 1 console error(s); 768x1024: 1 console error(s); 1024x768: 1 console error(s); 1280x800: 2 console error(s); 1366x768: 2 console error(s); 1440x900: 2 console error(s); 1920x1080: 1 console error(s)"
+          "evidence": "375x812: 1 console error(s); 768x1024: 1 console error(s); 1024x768: 1 console error(s); 1280x800: 1 console error(s); 1366x768: 1 console error(s); 1440x900: 3 console error(s); 1920x1080: 1 console error(s)"
         },
         "images": {
           "value": "24 images, 2 oversized",
@@ -14733,7 +14592,7 @@
           "evidence": "formats: image/webp, image/avif; oversized = natural width more than 2.2x displayed width"
         },
         "animations": {
-          "value": "31 animated elements, reduced-motion respected",
+          "value": "32 animated elements, reduced-motion respected",
           "ok": true,
           "evidence": "running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce"
         },
@@ -14760,7 +14619,7 @@
         "production": {
           "value": "failed",
           "ok": false,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 2 · no API configured · internal links: 0/30 dead"
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 3 · no API configured · internal links: 0/30 dead"
         }
       }
     },
@@ -17004,14 +16863,21 @@
           "total": 8
         },
         "commit": {
-          "status": "match",
+          "status": "mismatch",
           "docsOnly": false,
-          "unreleasedFiles": [],
-          "unreleasedCount": 0,
+          "unreleasedFiles": [
+            "DEPLOYMENT_REPORT.md",
+            "RESPONSIVE_TEST_REPORT.md",
+            "ROADMAP.md",
+            "apps/backend/migrations/versions/0002_row_level_security.py",
+            "apps/backend/tests/test_rls.py",
+            "landing/src/components/DemoWorkspace.tsx"
+          ],
+          "unreleasedCount": 7,
           "deployedSha": "e5eeae8",
-          "repoSha": "e5eeae8",
+          "repoSha": "d69b362",
           "deployedAt": "2026-12-13T13:43:48.703Z",
-          "reason": "deployed commit is the latest commit on main"
+          "reason": "deployed build is behind main"
         },
         "security": {
           "ok": true,
@@ -17026,6 +16892,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 2
         },
@@ -19831,7 +19698,7 @@
           ],
           "unreleasedCount": 43,
           "deployedSha": "74ab51b",
-          "repoSha": "067a422",
+          "repoSha": "93e305b",
           "deployedAt": "2026-12-13T13:05:03.538Z",
           "reason": "deployed build is behind main"
         },
@@ -19848,6 +19715,7 @@
           "secrets": [],
           "notes": [],
           "status": 200,
+          "documentStatus": 200,
           "https": true,
           "bundlesScanned": 7
         },

@@ -122,8 +122,18 @@ export async function checkSecuritySurface(url) {
   try {
     const response = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(25000) });
     const header = (name) => response.headers.get(name);
-    result.ok = true;
     result.status = response.status;
+    // Headers only mean something when they come from the real page. If the
+    // document itself is an error, refuse to score security rather than
+    // reporting a false header fault.
+    if (response.status !== 200) {
+      result.ok = false;
+      result.documentStatus = response.status;
+      result.error = `the document returned HTTP ${response.status}; headers not scored`;
+      return result;
+    }
+    result.ok = true;
+    result.documentStatus = response.status;
     result.https = response.url.startsWith("https://");
     result.headers = {
       hsts: header("strict-transport-security"),

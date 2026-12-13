@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-13T13:45:02.533Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-13T13:49:58.617Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -8,8 +8,8 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 
 | Status | Count |
 | --- | --- |
-| VERIFIED | 2 |
-| TESTING | 9 |
+| VERIFIED | 4 |
+| TESTING | 7 |
 
 | Project | Status | Functionality | API | Responsive | Console | Perf (m/d) | A11y (m/d) | Why |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18,10 +18,10 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 81/86 | 96/96 | 1/12 viewports with faults (1024x768) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 96/96 | 100/100 | all gates pass on this run |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | **VERIFIED** | pass | not measured | 12/12 clean | clean | 99/100 | 100/100 | all gates pass on this run |
-| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | **TESTING** | pass | pass | 6/12 clean | errors | 86/– | 94/– | 6/12 viewports with faults (360x800, 600x960, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport |
-| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | **TESTING** | pass | pass | 0/12 clean | errors | 92/– | 96/– | 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport |
+| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 86/– | 94/– | all gates pass on this run |
+| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 92/– | 96/– | all gates pass on this run |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | **TESTING** | pass | pass | 9/12 clean | clean | 91/– | 96/– | 3/12 viewports with faults (320x568, 360x800, 375x812) |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 0/12 clean | errors | 80/– | 96/– | 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport; oversized images |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 5/12 clean | errors | 80/– | 96/– | 7/12 viewports with faults (375x812, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport; oversized images |
 | [TeamOS](https://teamos-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 0/12 clean | clean | 95/– | 100/– | 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080) |
 | [Portfolio](https://soumyadev-eosin.vercel.app) | **TESTING** | pass | not measured | 11/12 clean | clean | 71/– | 97/– | 1/12 viewports with faults (768x1024); oversized images |
 
@@ -56,9 +56,9 @@ URL https://asteroid-3d.vercel.app · screenshots `reports/2026-12-13T19-05-00/s
 URL https://ecovision-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/ecovision`
 
 - Reason: 1/12 viewports with faults (1024x768)
-- Endpoint frontend: https://ecovision-soumyadeep.vercel.app -> 200 in 46 ms
-- Endpoint api health: https://ecovision-api-kur0.onrender.com/api/health -> 200 in 212 ms
-- Endpoint api meta: https://ecovision-api-kur0.onrender.com/api/meta -> 200 in 110 ms
+- Endpoint frontend: https://ecovision-soumyadeep.vercel.app -> 200 in 125 ms
+- Endpoint api health: https://ecovision-api-kur0.onrender.com/api/health -> 200 in 108 ms
+- Endpoint api meta: https://ecovision-api-kur0.onrender.com/api/meta -> 200 in 112 ms
 - 1024x768: 1 overlap(s) (ecovision/ecovision__1024x768.png)
 - Internal links: 1 checked, 1 dead
 
@@ -79,40 +79,22 @@ URL https://staysense-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 - Endpoint frontend: https://staysense-soumyadeep.vercel.app -> 200 in 46 ms
 - Internal links: 0 checked, 0 dead
 
-### RAG Evidence Dashboard — TESTING
+### RAG Evidence Dashboard — VERIFIED
 
 URL https://rag-evidence.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/rag-evidence`
 
-- Reason: 6/12 viewports with faults (360x800, 600x960, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport
-- Endpoint frontend: https://rag-evidence.vercel.app -> 200 in 39 ms
-- Endpoint api health: https://rag-evidence-api.onrender.com/health -> 200 in 2044 ms
-- 360x800: 2 console error(s) (rag-evidence/rag-evidence__360x800.png)
-- 600x960: 2 console error(s) (rag-evidence/rag-evidence__600x960.png)
-- 1280x800: 1 console error(s) (rag-evidence/rag-evidence__1280x800.png)
-- 1366x768: 1 console error(s) (rag-evidence/rag-evidence__1366x768.png)
-- 1440x900: 2 console error(s) (rag-evidence/rag-evidence__1440x900.png)
-- 1920x1080: 2 console error(s) (rag-evidence/rag-evidence__1920x1080.png)
+- Reason: all gates pass on this run
+- Endpoint frontend: https://rag-evidence.vercel.app -> 200 in 86 ms
+- Endpoint api health: https://rag-evidence-api.onrender.com/health -> 200 in 1776 ms
 - Internal links: 0 checked, 0 dead
 
-### AgentGuard — TESTING
+### AgentGuard — VERIFIED
 
 URL https://agentguard-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/agentguard`
 
-- Reason: 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport
-- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 55 ms
-- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 80 ms
-- 320x568: 1 console error(s) (agentguard/agentguard__320x568.png)
-- 360x800: 1 console error(s) (agentguard/agentguard__360x800.png)
-- 375x812: 1 console error(s) (agentguard/agentguard__375x812.png)
-- 390x844: 1 console error(s) (agentguard/agentguard__390x844.png)
-- 430x932: 1 console error(s) (agentguard/agentguard__430x932.png)
-- 600x960: 1 console error(s) (agentguard/agentguard__600x960.png)
-- 768x1024: 1 console error(s) (agentguard/agentguard__768x1024.png)
-- 1024x768: 1 console error(s) (agentguard/agentguard__1024x768.png)
-- 1280x800: 1 console error(s) (agentguard/agentguard__1280x800.png)
-- 1366x768: 1 console error(s) (agentguard/agentguard__1366x768.png)
-- 1440x900: 1 console error(s) (agentguard/agentguard__1440x900.png)
-- 1920x1080: 1 console error(s) (agentguard/agentguard__1920x1080.png)
+- Reason: all gates pass on this run
+- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 68 ms
+- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 81 ms
 - Internal links: 0 checked, 0 dead
 
 ### SkillSnap — TESTING
@@ -132,19 +114,14 @@ URL https://skillsnap-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 
 URL https://ai-news-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/ai-news-dashboard`
 
-- Reason: 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport; oversized images
-- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 47 ms
-- 320x568: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__320x568.png)
-- 360x800: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__360x800.png)
+- Reason: 7/12 viewports with faults (375x812, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport; oversized images
+- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 106 ms
 - 375x812: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__375x812.png)
-- 390x844: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__390x844.png)
-- 430x932: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__430x932.png)
-- 600x960: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__600x960.png)
 - 768x1024: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__768x1024.png)
 - 1024x768: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1024x768.png)
-- 1280x800: 2 console error(s) (ai-news-dashboard/ai-news-dashboard__1280x800.png)
-- 1366x768: 2 console error(s) (ai-news-dashboard/ai-news-dashboard__1366x768.png)
-- 1440x900: 2 console error(s) (ai-news-dashboard/ai-news-dashboard__1440x900.png)
+- 1280x800: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1280x800.png)
+- 1366x768: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1366x768.png)
+- 1440x900: 3 console error(s) (ai-news-dashboard/ai-news-dashboard__1440x900.png)
 - 1920x1080: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1920x1080.png)
 - Internal links: 30 checked, 0 dead
 

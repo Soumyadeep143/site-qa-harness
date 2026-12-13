@@ -335,13 +335,16 @@ export function assertionCounts(project) {
   return {
     total: viewports.length,
     overflow: viewports.filter((v) => v.overflow === false && (v.clipped?.length ?? 1) === 0 && (v.overlaps?.length ?? 1) === 0).length,
-    console: viewports.filter((v) => v.consoleErrors.length + v.pageErrors.length === 0).length,
-    requests: viewports.filter((v) => (v.failedRequests?.length ?? 0) + (v.badResponses?.length ?? 0) === 0).length,
+    // Only viewports whose document was a real 200 count for or against a
+    // project; an error document is reported separately, never scored here.
+    console: viewports.filter((v) => v.status === 200 && v.consoleErrors.length + v.pageErrors.length === 0).length,
+    requests: viewports.filter((v) => v.status === 200 && (v.failedRequests?.length ?? 0) + (v.badResponses?.length ?? 0) === 0).length,
+    documentsOk: viewports.filter((v) => v.status === 200).length,
     targets: viewports.filter((v) => v.smallTargetCount === 0).length,
     targetsMeasured,
-    failedRequestTotal: viewports.reduce((sum, v) => sum + (v.failedRequests?.length ?? 0), 0),
-    badResponseTotal: viewports.reduce((sum, v) => sum + (v.badResponses?.length ?? 0), 0),
-    consoleTotal: viewports.reduce((sum, v) => sum + v.consoleErrors.length + v.pageErrors.length, 0),
+    failedRequestTotal: viewports.filter((v) => v.status === 200).reduce((sum, v) => sum + (v.failedRequests?.length ?? 0), 0),
+    badResponseTotal: viewports.filter((v) => v.status === 200).reduce((sum, v) => sum + (v.badResponses?.length ?? 0), 0),
+    consoleTotal: viewports.filter((v) => v.status === 200).reduce((sum, v) => sum + v.consoleErrors.length + v.pageErrors.length, 0),
     smallTargetTotal: viewports.reduce((sum, v) => sum + (v.smallTargetCount ?? 0), 0),
     overflowViewports: viewports.filter((v) => v.overflow || (v.clipped?.length ?? 0) || (v.overlaps?.length ?? 0)).map((v) => v.viewport.name),
     consoleViewports: viewports.filter((v) => v.consoleErrors.length + v.pageErrors.length).map((v) => v.viewport.name),
@@ -472,8 +475,8 @@ export function writeProductReadiness(report, outDir) {
               .join(", ")
           : "no API endpoint configured",
         Security: sec?.ok
-          ? `https: ${sec.https}; hsts: ${sec.headers.hsts ? "yes" : "no"}; csp: ${sec.headers.csp ? "yes" : "no"}; nosniff: ${sec.headers.contentTypeOptions ? "yes" : "no"}; referrer: ${sec.headers.referrerPolicy ? "yes" : "no"}; secrets in bundle: ${sec.secrets.length ? sec.secrets.join(", ") : "none"} (${sec.bundlesScanned ?? 0} bundles scanned)`
-          : sec?.error ?? "page not reachable",
+          ? `document HTTP ${sec.documentStatus ?? 200}; https: ${sec.https}; hsts: ${sec.headers.hsts ? "yes" : "no"}; csp: ${sec.headers.csp ? "yes" : "no"}; nosniff: ${sec.headers.contentTypeOptions ? "yes" : "no"}; referrer: ${sec.headers.referrerPolicy ? "yes" : "no"}; secrets in bundle: ${sec.secrets.length ? sec.secrets.join(", ") : "none"} (${sec.bundlesScanned ?? 0} bundles scanned)`
+          : `${sec?.error ?? "page not reachable"}${sec?.documentStatus ? ` (document HTTP ${sec.documentStatus})` : ""}`,
         Overflow: a.overflowViewports.length
           ? `horizontal overflow, clipped or overlapping controls at ${a.overflowViewports.join(", ")}`
           : `no horizontal overflow, clipped controls or overlapping interactive elements at any of the ${a.total} viewports`,
@@ -533,7 +536,7 @@ export function writeProductReadiness(report, outDir) {
   lines.push("What is measurable from outside a project, and what is not:");
   lines.push("");
   lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail.");
-  lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy on the live response, plus a scan of the served JavaScript for key-shaped strings. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
+  lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy read from the live response, plus a scan of the served JavaScript for key-shaped strings. Headers are only scored when the document itself returned HTTP 200; an error document is recorded as not measured, never as a header fault. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
   lines.push("- **Overflow** — viewports with no horizontal overflow and no clipped or overlapping interactive elements, out of 12.");
   lines.push("- **Console** — viewports with zero console and page errors, out of 12, followed by the total number of errors seen across all twelve. A count moves when a project fixes one dead image; a pass/fail does not.");
   lines.push("- **Requests** — viewports with no failed requests and no HTTP 4xx/5xx responses, out of 12.");
