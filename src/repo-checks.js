@@ -233,8 +233,9 @@ export async function checkDeploymentCap() {
       .map((item) => new Date(item.createdAt ?? item.ready ?? 0).getTime())
       .filter((time) => Number.isFinite(time) && time > 0)
       .sort((a, b) => a - b)[0] ?? null;
+    const oldestAt = oldest ? new Date(oldest).toISOString() : null;
     const nextSlotAt = oldest ? new Date(oldest + 24 * 60 * 60 * 1000).toISOString() : null;
-    return { ok: true, count, cap, atCap: count >= cap, windowHours: 24, nextSlotAt, pagination: body.pagination ?? null };
+    return { ok: true, count, cap, atCap: count >= cap, windowHours: 24, oldestAt, nextSlotAt, pagination: body.pagination ?? null };
   } catch (error) {
     return { ok: false, reason: String(error.message).slice(0, 160) };
   }

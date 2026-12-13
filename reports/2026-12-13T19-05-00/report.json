@@ -5,6 +5,7 @@
     "cap": 100,
     "atCap": true,
     "windowHours": 24,
+    "oldestAt": "2026-12-13T10:38:15.480Z",
     "nextSlotAt": "2026-12-14T10:38:15.480Z",
     "pagination": {
       "count": 100,
@@ -13,7 +14,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-13T13:52:56.635Z",
+  "generatedAt": "2026-12-13T13:53:12.503Z",
   "viewports": [
     {
       "name": "320x568",
@@ -6638,7 +6639,7 @@
           ],
           "unreleasedCount": 31,
           "deployedSha": "8db12da",
-          "repoSha": "13c0d28",
+          "repoSha": "7221f83",
           "deployedAt": "2026-12-13T13:07:50.575Z",
           "reason": "deployed build is behind main"
         },
@@ -19711,7 +19712,7 @@
           ],
           "unreleasedCount": 43,
           "deployedSha": "74ab51b",
-          "repoSha": "93e305b",
+          "repoSha": "86779dc",
           "deployedAt": "2026-12-13T13:05:03.538Z",
           "reason": "deployed build is behind main"
         },
