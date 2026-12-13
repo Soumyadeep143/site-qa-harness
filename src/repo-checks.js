@@ -235,7 +235,9 @@ export async function checkDeploymentCap() {
       .sort((a, b) => a - b)[0] ?? null;
     const oldestAt = oldest ? new Date(oldest).toISOString() : null;
     const nextSlotAt = oldest ? new Date(oldest + 24 * 60 * 60 * 1000).toISOString() : null;
-    return { ok: true, count, cap, atCap: count >= cap, windowHours: 24, oldestAt, nextSlotAt, pagination: body.pagination ?? null };
+    // The list comes back as a page, so an exactly-full page is a floor, not a count.
+    const countIsLowerBound = Boolean(body.pagination?.next) || count >= cap;
+    return { ok: true, count, cap, atCap: count >= cap, countIsLowerBound, windowHours: 24, oldestAt, nextSlotAt, pagination: body.pagination ?? null };
   } catch (error) {
     return { ok: false, reason: String(error.message).slice(0, 160) };
   }

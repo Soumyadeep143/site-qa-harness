@@ -583,7 +583,7 @@ export function writeProductReadiness(report, outDir) {
   lines.push("");
   if (cap?.ok) {
     lines.push(
-      `- **Vercel deployment cap** — the free plan allows ${cap.cap} deployments per account per day. Measured in the last ${cap.windowHours ?? 24} hours: **${cap.count} of ${cap.cap}**${cap.atCap ? ", so the cap is used up" : ""}${cap.nextSlotAt ? `. The oldest deployment still inside the window was created at ${cap.oldestAt}, so the first slot frees 24 hours after that, at ${cap.nextSlotAt}` : ""}. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.`,
+      `- **Vercel deployment cap** — the free plan allows ${cap.cap} deployments per account per day. Measured in the last ${cap.windowHours ?? 24} hours: **${cap.count} of ${cap.cap}**${cap.countIsLowerBound ? " (the API returns a page of 100, so this is a floor rather than an exact count)" : ""}${cap.atCap ? ", so the cap is used up" : ""}${cap.nextSlotAt ? `. The oldest deployment still inside the window was created at ${cap.oldestAt}, so the first slot frees 24 hours after that, at ${cap.nextSlotAt}` : ""}. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.`,
     );
   } else {
     lines.push(`- **Vercel deployment cap** — not measured this run (${cap?.reason ?? "no Vercel token"}). The free plan allows 100 deployments per account per day; whether that limit was hit is therefore unknown for this run.`);

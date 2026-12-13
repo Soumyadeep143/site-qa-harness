@@ -1,6 +1,6 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-13T14:27:20.550Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-13T14:27:39.170Z · 11 projects · 12 viewports
 
 Built from measurements taken by the QA harness, not from what each project reports about itself.
 
@@ -51,7 +51,7 @@ Not one of the ten tracked projects, measured with the same harness and the same
 
 ## Account-level blockers
 
-- **Vercel deployment cap** — the free plan allows 100 deployments per account per day. Measured in the last 24 hours: **100 of 100**, so the cap is used up. The oldest deployment still inside the window was created at 2026-12-13T11:10:49.355Z, so the first slot frees 24 hours after that, at 2026-12-14T11:10:49.355Z. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.
+- **Vercel deployment cap** — the free plan allows 100 deployments per account per day. Measured in the last 24 hours: **100 of 100** (the API returns a page of 100, so this is a floor rather than an exact count), so the cap is used up. The oldest deployment still inside the window was created at 2026-12-13T11:10:49.355Z, so the first slot frees 24 hours after that, at 2026-12-14T11:10:49.355Z. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.
 
 ## Prerender standard
 
