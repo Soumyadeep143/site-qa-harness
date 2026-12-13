@@ -15,7 +15,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-13T14:27:39.178Z",
+  "generatedAt": "2026-12-13T14:28:06.514Z",
   "viewports": [
     {
       "name": "320x568",
@@ -6976,16 +6976,16 @@
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
+            "API_INVENTORY.md",
             "ARCHITECTURE.md",
             "DEPLOYMENT_REPORT.md",
             "PRODUCTION_AUDIT.md",
             "RESPONSIVE_TEST_REPORT.md",
-            "TEST_REPORT.md",
-            "frontend/scripts/cls-check.mjs"
+            "TEST_REPORT.md"
           ],
-          "unreleasedCount": 36,
+          "unreleasedCount": 38,
           "deployedSha": "8db12da",
-          "repoSha": "0c5dfd4",
+          "repoSha": "87f836c",
           "deployedAt": "2026-12-13T13:07:50.575Z",
           "reason": "deployed build is behind main"
         },

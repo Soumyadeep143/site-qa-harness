@@ -334,7 +334,9 @@ export function assertionCounts(project) {
   const targetsMeasured = viewports.filter((viewport) => typeof viewport.smallTargetCount === "number").length;
   return {
     total: viewports.length,
-    overflow: viewports.filter((v) => v.overflow === false && (v.clipped?.length ?? 1) === 0 && (v.overlaps?.length ?? 1) === 0).length,
+    overflow: viewports.filter((v) => v.overflow === false).length,
+    clipped: viewports.filter((v) => (v.clipped?.length ?? 1) === 0).length,
+    overlaps: viewports.filter((v) => (v.overlaps?.length ?? 1) === 0).length,
     // Only viewports whose document was a real 200 count for or against a
     // project; an error document is reported separately, never scored here.
     console: viewports.filter((v) => v.status === 200 && v.consoleErrors.length + v.pageErrors.length === 0).length,
@@ -346,7 +348,9 @@ export function assertionCounts(project) {
     badResponseTotal: viewports.filter((v) => v.status === 200).reduce((sum, v) => sum + (v.badResponses?.length ?? 0), 0),
     consoleTotal: viewports.filter((v) => v.status === 200).reduce((sum, v) => sum + v.consoleErrors.length + v.pageErrors.length, 0),
     smallTargetTotal: viewports.reduce((sum, v) => sum + (v.smallTargetCount ?? 0), 0),
-    overflowViewports: viewports.filter((v) => v.overflow || (v.clipped?.length ?? 0) || (v.overlaps?.length ?? 0)).map((v) => v.viewport.name),
+    overflowViewports: viewports.filter((v) => v.overflow).map((v) => v.viewport.name),
+    clippedViewports: viewports.filter((v) => (v.clipped?.length ?? 0) > 0).map((v) => v.viewport.name),
+    overlapViewports: viewports.filter((v) => (v.overlaps?.length ?? 0) > 0).map((v) => v.viewport.name),
     consoleViewports: viewports.filter((v) => v.consoleErrors.length + v.pageErrors.length).map((v) => v.viewport.name),
     requestViewports: viewports.filter((v) => (v.failedRequests?.length ?? 0) + (v.badResponses?.length ?? 0)).map((v) => v.viewport.name),
     targetViewports: viewports.filter((v) => (v.smallTargetCount ?? 0) > 0).map((v) => v.viewport.name),
@@ -372,10 +376,12 @@ export function writeProductReadiness(report, outDir) {
 
     const apiStatus = !apiChecks.length ? NOT_MEASURED : apiChecks.every((c) => c.ok) ? "VERIFIED" : "BLOCKED";
     const overflowStatus = statusFromCount(a.overflow, a.total);
+    const clippedStatus = statusFromCount(a.clipped, a.total);
+    const overlapsStatus = statusFromCount(a.overlaps, a.total);
     const consoleStatus = statusFromCount(a.console, a.total);
     const requestsStatus = statusFromCount(a.requests, a.total);
     const targetsStatus = a.targetsMeasured === a.total && a.total ? statusFromCount(a.targets, a.total) : NOT_MEASURED;
-    const responsiveStatus = [overflowStatus, consoleStatus, requestsStatus].every((status) => status === "VERIFIED") ? "VERIFIED" : "TESTING";
+    const responsiveStatus = [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus].every((status) => status === "VERIFIED") ? "VERIFIED" : "TESTING";
 
     const sec = repoChecks.security;
     const securityStatus = !sec || !sec.ok
@@ -406,10 +412,10 @@ export function writeProductReadiness(report, outDir) {
     const reachable = (project.viewports ?? []).some((viewport) => viewport.status === 200);
     // Separate the reasons a row is not VERIFIED, so "nothing landed" and "landed
     // and waiting for a build" never read the same.
-    const measuredFaults = [overflowStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
+    const measuredFaults = [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
       (value) => value !== "VERIFIED" && value !== NOT_MEASURED,
     ).length;
-    const notMeasured = [overflowStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
+    const notMeasured = [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
       (value) => value === NOT_MEASURED,
     ).length;
     const behindMain = deployStatus === "BLOCKED";
@@ -431,7 +437,7 @@ export function writeProductReadiness(report, outDir) {
         ? "BLOCKED"
         : deployStatus !== "VERIFIED"
           ? "TESTING"
-          : [overflowStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].every((value) => value === "VERIFIED") && docsComplete
+          : [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].every((value) => value === "VERIFIED") && docsComplete
             ? "VERIFIED"
             : "TESTING";
 
@@ -450,6 +456,8 @@ export function writeProductReadiness(report, outDir) {
         API: apiStatus,
         Security: securityStatus,
         Overflow: `${a.overflow}/${a.total}`,
+        Clipped: `${a.clipped}/${a.total}`,
+        Overlaps: `${a.overlaps}/${a.total}`,
         Console: `${a.console}/${a.total} (${a.consoleTotal} errors)`,
         Requests: `${a.requests}/${a.total} (${a.failedRequestTotal + a.badResponseTotal} failed)`,
         Targets: a.targetsMeasured === a.total && a.total ? `${a.targets}/${a.total}` : NOT_MEASURED,
@@ -478,8 +486,14 @@ export function writeProductReadiness(report, outDir) {
           ? `document HTTP ${sec.documentStatus ?? 200}; https: ${sec.https}; hsts: ${sec.headers.hsts ? "yes" : "no"}; csp: ${sec.headers.csp ? "yes" : "no"}; nosniff: ${sec.headers.contentTypeOptions ? "yes" : "no"}; referrer: ${sec.headers.referrerPolicy ? "yes" : "no"}; secrets in bundle: ${sec.secrets.length ? sec.secrets.join(", ") : "none"} (${sec.bundlesScanned ?? 0} bundles scanned)`
           : `${sec?.error ?? "page not reachable"}${sec?.documentStatus ? ` (document HTTP ${sec.documentStatus})` : ""}`,
         Overflow: a.overflowViewports.length
-          ? `horizontal overflow, clipped or overlapping controls at ${a.overflowViewports.join(", ")}`
-          : `no horizontal overflow, clipped controls or overlapping interactive elements at any of the ${a.total} viewports`,
+          ? `document scrollWidth wider than the viewport at ${a.overflowViewports.join(", ")}`
+          : `document scrollWidth equals the viewport width at all ${a.total} viewports`,
+        Clipped: a.clippedViewports.length
+          ? `interactive controls crossing the viewport edge at ${a.clippedViewports.join(", ")}`
+          : `no interactive control crosses the viewport edge at any of the ${a.total} viewports`,
+        Overlaps: a.overlapViewports.length
+          ? `interactive controls overlapping each other at ${a.overlapViewports.join(", ")}`
+          : `no two interactive controls overlap at any of the ${a.total} viewports`,
         Console: a.consoleViewports.length
           ? `${a.consoleTotal} console and page errors across ${a.consoleViewports.length} viewports (${a.consoleViewports.join(", ")})`
           : `zero console and page errors at all ${a.total} viewports`,
@@ -517,7 +531,7 @@ export function writeProductReadiness(report, outDir) {
     };
   });
 
-  const columns = ["Status", "Blocker class", "P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment", "Live build"];
+  const columns = ["Status", "Blocker class", "P0", "P1", "P2", "API", "Security", "Overflow", "Clipped", "Overlaps", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment", "Live build"];
   const lines = [];
   lines.push("# PRODUCT_READINESS");
   lines.push("");
@@ -537,10 +551,12 @@ export function writeProductReadiness(report, outDir) {
   lines.push("");
   lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail.");
   lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy read from the live response, plus a scan of the served JavaScript for key-shaped strings. Headers are only scored when the document itself returned HTTP 200; an error document is recorded as not measured, never as a header fault. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
-  lines.push("- **Overflow** — viewports with no horizontal overflow and no clipped or overlapping interactive elements, out of 12.");
+  lines.push("- **Overflow** — viewports where the document's scrollWidth is not wider than the viewport, out of 12. This is horizontal overflow only; vertical content taller than the viewport is normal on a scrolling page and is never counted as a fault.");
+  lines.push("- **Clipped** — viewports where no interactive control crosses the viewport's left or right edge, out of 12.");
+  lines.push("- **Overlaps** — viewports where no two interactive controls overlap by more than 35% of the smaller one, out of 12.");
   lines.push("- **Console** — viewports with zero console and page errors, out of 12, followed by the total number of errors seen across all twelve. A count moves when a project fixes one dead image; a pass/fail does not.");
   lines.push("- **Requests** — viewports with no failed requests and no HTTP 4xx/5xx responses, out of 12.");
-  lines.push("- **Targets** — viewports where every interactive element is at least 24x24 px, out of 12. A viewport is only unclean here for touch-target size; it says nothing about overflow or console.");
+  lines.push("- **Targets** — viewports where every interactive element is at least 24x24 CSS px (WCAG 2.2 AA 2.5.8), out of 12. A viewport is only unclean here for touch-target size; it says nothing about overflow or console.");
   lines.push("- **Responsive** — VERIFIED only when overflow, console and requests are all clean at all 12 viewports.");
   lines.push("- **Deployment** — the commit the host is serving compared with the latest commit on `main` in the repository.");
   lines.push("- **Tests** — not measurable from outside. Reported as not measured rather than inferred from a README.");
@@ -608,6 +624,49 @@ export function writeProductReadiness(report, outDir) {
     lines.push(`| ${row.project.name} | ${row.project.url} | ${row.measuredUrls.length ? row.measuredUrls.join(", ") : "not measured"} |`);
   }
   lines.push("");
+  lines.push("## Itemised faults");
+  lines.push("");
+  lines.push("The measurement behind each failing cell, so a claim can be checked rather than taken on trust: document width against viewport width, every control that crosses the viewport edge, the size of every control under 24x24 px, and the exact requests that failed.");
+  lines.push("");
+  for (const row of rows) {
+    const project = row.project;
+    const viewports = project.viewports ?? [];
+    const layoutBad = viewports.filter((v) => v.overflow || (v.clipped?.length ?? 0) > 0 || (v.overlaps?.length ?? 0) > 0);
+    const targetBad = viewports.filter((v) => (v.smallTargetCount ?? 0) > 0);
+    const requestBad = viewports.filter((v) => v.status === 200 && ((v.badResponses?.length ?? 0) + (v.failedRequests?.length ?? 0)) > 0);
+    if (!layoutBad.length && !targetBad.length && !requestBad.length) continue;
+    lines.push(`### ${project.name}`);
+    lines.push("");
+    for (const v of layoutBad) {
+      const parts = [`document scrollWidth ${v.scrollWidth} vs viewport ${v.viewport.width}${v.overflow ? " (horizontal overflow)" : " (no horizontal overflow)"}`];
+      if (v.clipped?.length) {
+        parts.push(
+          `crossing the edge: ${v.clipped
+            .map((item) => `${item.tag}${item.cls ? `.${item.cls.split(" ")[0]}` : ""} at left ${item.rect.left} right ${item.rect.right}`)
+            .join("; ")}`,
+        );
+      }
+      if (v.overlaps?.length) {
+        parts.push(`overlapping: ${v.overlaps.map((item) => `${item.a.tag}${item.a.cls ? `.${item.a.cls.split(" ")[0]}` : ""} over ${item.b.tag} by ${item.overlapPct}%`).join("; ")}`);
+      }
+      lines.push(`- ${v.viewport.name}: ${parts.join("; ")}`);
+    }
+    for (const v of targetBad) {
+      const sample = (v.smallTargets ?? [])
+        .slice(0, 4)
+        .map((item) => `${item.tag}${item.cls ? `.${item.cls.split(" ")[0]}` : ""} ${item.rect.width}x${item.rect.height}${item.text ? ` "${item.text.slice(0, 24)}"` : ""}`)
+        .join(", ");
+      lines.push(`- ${v.viewport.name}: ${v.smallTargetCount} control(s) under 24x24 px${sample ? `, e.g. ${sample}` : ""}`);
+    }
+    if (requestBad.length) {
+      const first = requestBad[0];
+      const requests = [...(first.badResponses ?? []), ...(first.failedRequests ?? [])]
+        .slice(0, 3)
+        .map((item) => `${item.status ?? item.error} ${item.url}`);
+      lines.push(`- failed requests, seen at ${requestBad.map((v) => v.viewport.name).join(", ")}: ${requests.join(" | ")}`);
+    }
+    lines.push("");
+  }
   lines.push("## Rendering mode, mobile Lighthouse and LCP");
   lines.push("");
   lines.push("Rendering mode is read from the raw HTML the server returns, before any JavaScript runs: prerendered/static means the markup already contains the page, client-rendered SPA means the response is a shell. Every score below was measured by this run against the live URL in the URL table above, on a mobile Lighthouse profile, and copied out of the raw Lighthouse JSON saved in this run. The path to that file is the last column, so no score here is accepted without the report it came from.");
