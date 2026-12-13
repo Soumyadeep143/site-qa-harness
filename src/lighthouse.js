@@ -18,7 +18,7 @@ function pickAudits(lhr, ids) {
     .map((id) => {
       const audit = lhr.audits?.[id];
       if (!audit) return null;
-      return { id, score: audit.score, display: audit.displayValue ?? null, title: audit.title };
+      return { id, score: audit.score, display: audit.displayValue ?? null, numericValue: audit.numericValue ?? null, title: audit.title };
     })
     .filter(Boolean);
 }

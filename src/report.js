@@ -235,7 +235,7 @@ export function statusFor(project) {
   if (!g.responsiveClean || !g.consoleClean || g.oversized) {
     const dirty = project.viewports.filter((viewport) => !clean(viewport));
     return {
-      status: "FIXING",
+      status: "TESTING",
       gates: g,
       reason: [
         dirty.length ? `${dirty.length}/${project.viewports.length} viewports with faults (${dirty.map((viewport) => viewport.viewport.name).join(", ")})` : null,
@@ -269,14 +269,14 @@ export function statusFor(project) {
 export function writeReadiness(report, outDir) {
   const rows = report.projects.map((project) => ({ project, verdict: statusFor(project) }));
   const counts = rows.reduce((acc, row) => ({ ...acc, [row.verdict.status]: (acc[row.verdict.status] ?? 0) + 1 }), {});
-  const order = ["VERIFIED", "TESTING", "FIXING", "BLOCKED", "NOT STARTED"];
+  const order = ["VERIFIED", "TESTING", "AUDITING", "IMPLEMENTING", "BLOCKED", "NOT STARTED"];
 
   const lines = [];
   lines.push("# Production readiness");
   lines.push("");
   lines.push(`Run ${report.runId} · generated ${report.generatedAt} · ${report.projects.length} projects · ${report.viewports.length} viewports`);
   lines.push("");
-  lines.push("Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, FIXING, TESTING, BLOCKED, VERIFIED.");
+  lines.push("Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.");
   lines.push("");
   lines.push("Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports; zero console and page errors; every configured endpoint check passing; no oversized images; Lighthouse performance at least 50 and accessibility at least 80 on both mobile and desktop.");
   lines.push("");
@@ -327,14 +327,53 @@ export function writeReadiness(report, outDir) {
 
 const NOT_MEASURED = "not measured";
 
+// One counter per assertion the parent asked to see separately. A viewport only
+// counts as clean for the reason named here, so "0/12" always says which fault.
+export function assertionCounts(project) {
+  const viewports = project.viewports ?? [];
+  const targetsMeasured = viewports.filter((viewport) => typeof viewport.smallTargetCount === "number").length;
+  return {
+    total: viewports.length,
+    overflow: viewports.filter((v) => v.overflow === false && (v.clipped?.length ?? 1) === 0 && (v.overlaps?.length ?? 1) === 0).length,
+    console: viewports.filter((v) => v.consoleErrors.length + v.pageErrors.length === 0).length,
+    requests: viewports.filter((v) => (v.failedRequests?.length ?? 0) + (v.badResponses?.length ?? 0) === 0).length,
+    targets: viewports.filter((v) => v.smallTargetCount === 0).length,
+    targetsMeasured,
+    failedRequestTotal: viewports.reduce((sum, v) => sum + (v.failedRequests?.length ?? 0), 0),
+    badResponseTotal: viewports.reduce((sum, v) => sum + (v.badResponses?.length ?? 0), 0),
+    consoleTotal: viewports.reduce((sum, v) => sum + v.consoleErrors.length + v.pageErrors.length, 0),
+    smallTargetTotal: viewports.reduce((sum, v) => sum + (v.smallTargetCount ?? 0), 0),
+    overflowViewports: viewports.filter((v) => v.overflow || (v.clipped?.length ?? 0) || (v.overlaps?.length ?? 0)).map((v) => v.viewport.name),
+    consoleViewports: viewports.filter((v) => v.consoleErrors.length + v.pageErrors.length).map((v) => v.viewport.name),
+    requestViewports: viewports.filter((v) => (v.failedRequests?.length ?? 0) + (v.badResponses?.length ?? 0)).map((v) => v.viewport.name),
+    targetViewports: viewports.filter((v) => (v.smallTargetCount ?? 0) > 0).map((v) => v.viewport.name),
+  };
+}
+
+function statusFromCount(clean, total) {
+  if (!total) return NOT_MEASURED;
+  if (clean === total) return "VERIFIED";
+  return "TESTING";
+}
+
+function cell(value, status) {
+  return status === NOT_MEASURED ? NOT_MEASURED : `${status} ${value}`;
+}
+
 export function writeProductReadiness(report, outDir) {
   const rows = report.projects.map((project) => {
     const g = gateRows(project);
     const repoChecks = project.repoChecks ?? {};
     const apiChecks = (project.checks ?? []).filter((check) => /api|service/i.test(check.label));
+    const a = assertionCounts(project);
 
     const apiStatus = !apiChecks.length ? NOT_MEASURED : apiChecks.every((c) => c.ok) ? "VERIFIED" : "BLOCKED";
-    const responsiveStatus = project.viewports.every(clean) && g.consoleClean ? "VERIFIED" : "FIXING";
+    const overflowStatus = statusFromCount(a.overflow, a.total);
+    const consoleStatus = statusFromCount(a.console, a.total);
+    const requestsStatus = statusFromCount(a.requests, a.total);
+    const targetsStatus = a.targetsMeasured === a.total && a.total ? statusFromCount(a.targets, a.total) : NOT_MEASURED;
+    const responsiveStatus = [overflowStatus, consoleStatus, requestsStatus].every((status) => status === "VERIFIED") ? "VERIFIED" : "TESTING";
+
     const sec = repoChecks.security;
     const securityStatus = !sec || !sec.ok
       ? "BLOCKED"
@@ -344,18 +383,37 @@ export function writeProductReadiness(report, outDir) {
           ? "VERIFIED"
           : "TESTING";
     const deploy = repoChecks.commit;
-    const deployStatus = !deploy || deploy.status === "not measured" ? NOT_MEASURED : deploy.status === "match" ? "VERIFIED" : "FIXING";
+    const capAtLimit = Boolean(report.deploymentCap?.ok && report.deploymentCap.atCap);
+    const deployStatus = !deploy || deploy.status === "not measured"
+      ? NOT_MEASURED
+      : deploy.status === "match"
+        ? "VERIFIED"
+        : capAtLimit
+          ? "BLOCKED"
+          : "TESTING";
+    const render = repoChecks.render;
+    const mobileLh = (project.lighthouse ?? []).find((run) => run.variant === "mobile");
+    const lcpMetric = (mobileLh?.metrics ?? []).find((metric) => metric.id === "largest-contentful-paint");
+    const clsMetric = (mobileLh?.metrics ?? []).find((metric) => metric.id === "cumulative-layout-shift");
     const docs = repoChecks.docs;
     const roadmapPresent = Boolean(docs?.ok && docs.present?.includes("ROADMAP.md"));
 
+    const measuredUrls = [...new Set((project.viewports ?? []).map((v) => v.measuredUrl).filter(Boolean))];
+
     return {
       project,
+      measuredUrls,
+      counts: a,
       cells: {
         P0: roadmapPresent ? "declared only" : NOT_MEASURED,
         P1: roadmapPresent ? "declared only" : NOT_MEASURED,
         P2: roadmapPresent ? "declared only" : NOT_MEASURED,
         API: apiStatus,
         Security: securityStatus,
+        Overflow: cell(`${a.overflow}/${a.total}`, overflowStatus),
+        Console: cell(`${a.console}/${a.total}`, consoleStatus),
+        Requests: cell(`${a.requests}/${a.total}`, requestsStatus),
+        Targets: a.targetsMeasured === a.total && a.total ? cell(`${a.targets}/${a.total}`, targetsStatus) : NOT_MEASURED,
         Responsive: responsiveStatus,
         Tests: NOT_MEASURED,
         Deployment: deployStatus,
@@ -365,16 +423,44 @@ export function writeProductReadiness(report, outDir) {
         Security: sec?.ok
           ? `https: ${sec.https}; hsts: ${sec.headers.hsts ? "yes" : "no"}; csp: ${sec.headers.csp ? "yes" : "no"}; nosniff: ${sec.headers.contentTypeOptions ? "yes" : "no"}; referrer: ${sec.headers.referrerPolicy ? "yes" : "no"}; secrets in bundle: ${sec.secrets.length ? sec.secrets.join(", ") : "none"} (${sec.bundlesScanned ?? 0} bundles scanned)`
           : sec?.error ?? "page not reachable",
-        Responsive: `${project.viewports.filter(clean).length}/${project.viewports.length} viewports clean; console errors: ${project.viewports.reduce((sum, v) => sum + v.consoleErrors.length + v.pageErrors.length, 0)}`,
+        Overflow: a.overflowViewports.length
+          ? `horizontal overflow, clipped or overlapping controls at ${a.overflowViewports.join(", ")}`
+          : `no horizontal overflow, clipped controls or overlapping interactive elements at any of the ${a.total} viewports`,
+        Console: a.consoleViewports.length
+          ? `${a.consoleTotal} console and page errors across ${a.consoleViewports.length} viewports (${a.consoleViewports.join(", ")})`
+          : `zero console and page errors at all ${a.total} viewports`,
+        Requests: a.requestViewports.length
+          ? `${a.failedRequestTotal} failed requests and ${a.badResponseTotal} HTTP 4xx/5xx responses across ${a.requestViewports.length} viewports (${a.requestViewports.join(", ")})`
+          : `no failed requests and no 4xx/5xx responses at any of the ${a.total} viewports`,
+        Targets: a.targetsMeasured === a.total && a.total
+          ? a.smallTargetTotal
+            ? `${a.smallTargetTotal} interactive elements under 24x24 px across ${a.targetViewports.length} viewports (${a.targetViewports.join(", ")})`
+            : `every interactive element at least 24x24 px at all ${a.total} viewports`
+          : "touch-target measurement has not run for this project yet",
+        Responsive: `${a.overflow}/${a.total} overflow-clean, ${a.console}/${a.total} console-clean, ${a.requests}/${a.total} request-clean`,
         Tests: "this harness runs outside the repository and cannot read a project's test suite",
-        Deployment: deploy?.status === "not measured" ? deploy.reason : `${deploy.reason} (deployed ${deploy.deployedSha}, main ${deploy.repoSha})`,
+        Deployment: !deploy
+          ? "no deployment comparison has run for this project yet"
+          : deploy.status === "not measured"
+            ? deploy.reason
+            : deploy.status === "match"
+              ? `${deploy.reason} (deployed ${deploy.deployedSha}, main ${deploy.repoSha})`
+              : `${deploy.reason} (deployed ${deploy.deployedSha}, main ${deploy.repoSha})${capAtLimit ? `; Vercel is at the daily deployment cap (${report.deploymentCap.count}/${report.deploymentCap.cap} in 24h), so the fix cannot be deployed until the window resets` : ""}`,
         Docs: docs?.ok ? `${docs.count}/${docs.total} required documents present${docs.missing.length ? `; missing ${docs.missing.join(", ")}` : ""}` : docs?.reason ?? "repository not readable",
       },
       claimsVerified: repoChecks.claims?.claimsVerified ?? null,
+      render,
+      mobilePerf: mobileLh?.ok ? mobileLh.scores?.performance ?? null : null,
+      mobileLhError: mobileLh?.ok ? null : mobileLh?.error ?? "Lighthouse has not run for this project",
+      lcpMs: lcpMetric?.numericValue ?? null,
+      lcpDisplay: lcpMetric?.display ?? null,
+      cls: clsMetric?.numericValue ?? null,
+      lhReport: mobileLh?.reportPath ?? null,
+      liveBuildBehind: deploy?.status === "mismatch",
     };
   });
 
-  const columns = ["P0", "P1", "P2", "API", "Security", "Responsive", "Tests", "Deployment"];
+  const columns = ["P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Deployment"];
   const lines = [];
   lines.push("# PRODUCT_READINESS");
   lines.push("");
@@ -386,24 +472,104 @@ export function writeProductReadiness(report, outDir) {
   lines.push("");
   lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail.");
   lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy on the live response, plus a scan of the served JavaScript for key-shaped strings. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
-  lines.push("- **Responsive** — 12 viewports, overflow, clipped and overlapping controls, console and page errors. Any fault is FIXING.");
+  lines.push("- **Overflow** — viewports with no horizontal overflow and no clipped or overlapping interactive elements, out of 12.");
+  lines.push("- **Console** — viewports with zero console and page errors, out of 12.");
+  lines.push("- **Requests** — viewports with no failed requests and no HTTP 4xx/5xx responses, out of 12.");
+  lines.push("- **Targets** — viewports where every interactive element is at least 24x24 px, out of 12. A viewport is only unclean here for touch-target size; it says nothing about overflow or console.");
+  lines.push("- **Responsive** — VERIFIED only when overflow, console and requests are all clean at all 12 viewports.");
   lines.push("- **Deployment** — the commit the host is serving compared with the latest commit on `main` in the repository.");
   lines.push("- **Tests** — not measurable from outside. Reported as not measured rather than inferred from a README.");
   lines.push("- **P0 / P1 / P2** — the harness cannot judge requirement completion. Where a ROADMAP.md exists it is marked \"declared only\"; it is never marked verified on the strength of a document.");
   lines.push("");
-  lines.push(`| Project | ${columns.join(" | ")} | Docs | Self-report vs measurement |`);
-  lines.push(`| --- | ${columns.map(() => "---").join(" | ")} | --- | --- |`);
-  for (const row of rows) {
-    const docs = row.project.repoChecks?.docs;
-    const disagreement =
-      row.claimsVerified && (row.cells.Responsive !== "VERIFIED" || row.cells.API === "BLOCKED" || row.cells.Security !== "VERIFIED")
-        ? "repo claims VERIFIED; harness disagrees"
-        : row.claimsVerified
-          ? "repo claims VERIFIED; harness agrees on the measured columns"
-          : "no verification claim found";
-    lines.push(`| [${row.project.name}](${row.project.url}) | ${columns.map((c) => row.cells[c]).join(" | ")} | ${docs?.ok ? `${docs.count}/${docs.total}` : "n/a"} | ${disagreement} |`);
+  lines.push("Every viewport is judged once per assertion, so a project can be clean on overflow and dirty on console at the same time. Both are true and both are reported.");
+  lines.push("");
+  const tableHeader = () => {
+    lines.push(`| Project | ${columns.join(" | ")} | Docs | Self-report vs measurement |`);
+    lines.push(`| --- | ${columns.map(() => "---").join(" | ")} | --- | --- |`);
+  };
+  const emit = (subset) => {
+    for (const row of subset) {
+      const docs = row.project.repoChecks?.docs;
+      const disagreement =
+        row.claimsVerified && (row.cells.Responsive !== "VERIFIED" || row.cells.API === "BLOCKED" || row.cells.Security !== "VERIFIED")
+          ? "repo claims VERIFIED; harness disagrees"
+          : row.claimsVerified
+            ? "repo claims VERIFIED; harness agrees on the measured columns"
+            : "no verification claim found";
+      lines.push(`| [${row.project.name}](${row.project.url}) | ${columns.map((c) => row.cells[c]).join(" | ")} | ${docs?.ok ? `${docs.count}/${docs.total}` : "n/a"} | ${disagreement} |`);
+    }
+    lines.push("");
+  };
+  const main = rows.filter((row) => !row.project.separate);
+  const separate = rows.filter((row) => row.project.separate);
+  tableHeader();
+  emit(main);
+  if (separate.length) {
+    lines.push("## Measured separately");
+    lines.push("");
+    lines.push("Not one of the ten tracked projects, measured with the same harness and the same viewports.");
+    lines.push("");
+    tableHeader();
+    emit(separate);
+  }
+  const cap = report.deploymentCap;
+  lines.push("## Account-level blockers");
+  lines.push("");
+  if (cap?.ok) {
+    lines.push(
+      `- **Vercel deployment cap** — the free plan allows ${cap.cap} deployments per account per day. Measured in the last ${cap.windowHours ?? 24} hours: **${cap.count} of ${cap.cap}**${cap.atCap ? ", so the cap is used up" : ""}. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.`,
+    );
+  } else {
+    lines.push(`- **Vercel deployment cap** — not measured this run (${cap?.reason ?? "no Vercel token"}). The free plan allows 100 deployments per account per day; whether that limit was hit is therefore unknown for this run.`);
   }
   lines.push("");
+  lines.push("## Prerender standard");
+  lines.push("");
+  lines.push("Settled 13 Dec, recorded here so every SPA row is measured against the same fix rather than each project inventing one:");
+  lines.push("");
+  lines.push("Build-time static prerender using the project's own Vite SSR build, with the rendered markup injected into `dist/index.html` and `hydrateRoot` for the static frame only. No framework migration, no SSR runtime, no third-party prerender service. ProdIntel is the reference implementation.");
+  lines.push("");
+  lines.push("Second rule, from the same reference implementation: a prerendered frame mirrors the layout and never invents a value. Where live data has not arrived it renders a placeholder that reserves the same height, so there is no reflow and nothing looks like a real number. A prerender that shows fabricated metrics, stale counts, or a spinner that shifts the page is a defect, not a shortcut.");
+  lines.push("");
+  lines.push("What this harness can measure of that rule: layout shift, in the CLS column below, which is what a shifting spinner produces. Whether a prerendered placeholder shows a fabricated number cannot be judged from outside; that stays with each project's own review, and this report does not claim to have checked it.");
+  lines.push("## URL measured for each project");
+  lines.push("");
+  lines.push("The URL the harness actually loaded in the browser, after redirects, at every viewport. If a project has more than one live alias, this is the one the numbers above describe.");
+  lines.push("");
+  lines.push("| Project | URL configured | URL loaded |");
+  lines.push("| --- | --- | --- |");
+  for (const row of rows) {
+    lines.push(`| ${row.project.name} | ${row.project.url} | ${row.measuredUrls.length ? row.measuredUrls.join(", ") : "not measured"} |`);
+  }
+  lines.push("");
+  lines.push("## Rendering mode, mobile Lighthouse and LCP");
+  lines.push("");
+  lines.push("Rendering mode is read from the raw HTML the server returns, before any JavaScript runs: prerendered/static means the markup already contains the page, client-rendered SPA means the response is a shell. Every score below was measured by this run against the live URL in the URL table above, on a mobile Lighthouse profile, and copied out of the raw Lighthouse JSON saved in this run. The path to that file is the last column, so no score here is accepted without the report it came from.");
+  lines.push("");
+  lines.push("A number measured against a local static server is a local floor, not a production score, and is not recorded in this table. Where a project reports a figure like that (ProdIntel's 4.8 s LCP is the known case), it belongs in that project's own report as a floor.");
+  lines.push("");
+  lines.push("| Project | Rendering | Mobile performance | LCP | CLS | Raw Lighthouse report |");
+  lines.push("| --- | --- | --- | --- | --- | --- |");
+  for (const row of rows) {
+    const mode = row.render?.ok ? row.render.mode : "not measured";
+    const perf = row.mobilePerf === null ? "not measured" : String(row.mobilePerf);
+    const lcp = row.lcpMs === null ? "not measured" : `${(row.lcpMs / 1000).toFixed(2)} s`;
+    const cls = row.cls === null ? "not measured" : row.cls.toFixed(3);
+    lines.push(`| ${row.project.name} | ${mode} | ${perf} | ${lcp} | ${cls} | ${row.lhReport ? `\`${row.lhReport}\`` : "not measured"} |`);
+  }
+  lines.push("");
+  const spaRows = rows.filter((row) => row.render?.mode === "client-rendered SPA");
+  if (spaRows.length) {
+    lines.push(
+      `**Same likely cause across the SPA bucket:** ${spaRows.map((row) => row.project.name).join(", ")} ${spaRows.length === 1 ? "serves" : "serve"} an empty HTML shell, so the largest element cannot paint until the JavaScript bundle loads and React mounts. CSS and asset tweaks do not move that number; the fix is the prerender standard above, applied once per project and measured the same way.`,
+    );
+    lines.push("");
+  }
+  const hybridRows = rows.filter((row) => row.render?.mode === "hybrid");
+  if (hybridRows.length) {
+    lines.push(`Partial markup, no h1 in the raw HTML: ${hybridRows.map((row) => row.project.name).join(", ")}.`);
+    lines.push("");
+  }
   lines.push("## Evidence per project");
   lines.push("");
   for (const row of rows) {
@@ -411,9 +577,23 @@ export function writeProductReadiness(report, outDir) {
     lines.push("");
     lines.push(`URL ${row.project.url} · repo ${row.project.repo ?? "not mapped"} · screenshots \`${row.project.shotsDir}\``);
     lines.push("");
-    for (const column of ["API", "Security", "Responsive", "Tests", "Deployment", "Docs"]) {
+    for (const column of ["API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Deployment", "Docs"]) {
       lines.push(`- **${column}** (${row.cells[column] ?? NOT_MEASURED}): ${row.evidence[column]}`);
     }
+    lines.push(
+      `- **Rendering**: ${
+        row.render?.ok
+          ? `${row.render.mode} — ${row.render.rawTextChars} characters of text in the raw HTML, ${row.render.h1InHtml} h1, ${row.render.scriptBundles} script bundles, root shell ${row.render.hasRootShell ? "empty" : "not an empty root"}; ${row.render.note}`
+          : row.render?.error ?? "not measured"
+      }`,
+    );
+    lines.push(
+      `- **Mobile Lighthouse**: ${
+        row.mobilePerf === null
+          ? row.mobileLhError ?? "not measured"
+          : `performance ${row.mobilePerf}, LCP ${row.lcpDisplay ?? `${row.lcpMs} ms`}; raw report \`${row.lhReport}\``
+      }`,
+    );
     if (row.project.links?.ok) lines.push(`- **Links**: ${row.project.links.checked} checked, ${row.project.links.dead} dead`);
     lines.push("");
   }

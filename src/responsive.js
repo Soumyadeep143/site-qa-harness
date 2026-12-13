@@ -64,6 +64,7 @@ export async function sweep(browser, project, viewports, shotsDir) {
       probeError = String(error.message).slice(0, 200);
     }
 
+    const measuredUrl = page.url();
     const screenshot = path.join(shotsDir, `${project.id}__${viewport.name}.png`);
     let screenshotOk = true;
     try {
@@ -100,6 +101,7 @@ export async function sweep(browser, project, viewports, shotsDir) {
       navigationError,
       probeError,
       durationMs: Date.now() - started,
+      measuredUrl,
       screenshot: path.relative(path.dirname(shotsDir), screenshot),
       screenshotOk,
       scrollWidth: metrics?.scrollWidth ?? null,
@@ -108,6 +110,8 @@ export async function sweep(browser, project, viewports, shotsDir) {
       clipped: metrics?.clipped ?? [],
       overlaps: metrics?.overlaps ?? [],
       interactiveCount: metrics?.interactiveCount ?? null,
+      smallTargetCount: metrics?.smallTargetCount ?? null,
+      smallTargets: metrics?.smallTargets ?? [],
       documentHeight: metrics?.documentHeight ?? null,
       h1: metrics?.h1 ?? [],
       title: metrics?.title ?? null,

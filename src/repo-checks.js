@@ -129,12 +129,78 @@ export async function checkSecuritySurface(url) {
   return result;
 }
 
+// Whether the HTML the server returns already contains the page, or only a shell
+// that needs JavaScript. Measured from the raw response, before any script runs.
+export async function checkRenderMode(url) {
+  try {
+    const response = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(25000) });
+    const html = await response.text();
+    const withoutScripts = html
+      .replace(/<script[\s\S]*?<\/script>/gi, " ")
+      .replace(/<style[\s\S]*?<\/style>/gi, " ")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    const h1InHtml = (html.match(/<h1[\s>]/gi) ?? []).length;
+    const scriptBundles = (html.match(/<script[^>]+src=/gi) ?? []).length;
+    const hasRootShell = /<div[^>]+id="(root|app)"[^>]*>\s*<\/div>/i.test(html);
+    const rawTextChars = withoutScripts.length;
+    const mode =
+      rawTextChars >= 400 && h1InHtml > 0
+        ? "prerendered/static"
+        : rawTextChars < 400
+          ? "client-rendered SPA"
+          : "hybrid";
+    return {
+      ok: true,
+      mode,
+      rawTextChars,
+      h1InHtml,
+      scriptBundles,
+      hasRootShell,
+      status: response.status,
+      note:
+        mode === "client-rendered SPA"
+          ? "the served HTML is an empty shell; the page only appears after JavaScript runs"
+          : mode === "prerendered/static"
+            ? "the served HTML already contains the page content"
+            : "the served HTML carries some content but no h1",
+    };
+  } catch (error) {
+    return { ok: false, mode: "unknown", error: String(error.message).slice(0, 160) };
+  }
+}
+
+// Vercel counts deployments per account per day; a project whose fix is pushed
+// but not deployed is blocked on the cap, not on its own work.
+export async function checkDeploymentCap() {
+  const token = process.env.VERCEL_TOKEN;
+  const team = process.env.VERCEL_TEAM || "team_bzeDCv7VV3kHcfhuU9gq8yKQ";
+  if (!token) return { ok: false, reason: "no Vercel token in this run" };
+  try {
+    const headers = { Authorization: `Bearer ${token}` };
+    const since = Date.now() - 24 * 60 * 60 * 1000;
+    const response = await fetch(`https://api.vercel.com/v6/deployments?limit=100&since=${since}&teamId=${team}`, {
+      headers,
+      signal: AbortSignal.timeout(25000),
+    });
+    if (!response.ok) return { ok: false, reason: `Vercel API ${response.status}` };
+    const body = await response.json();
+    const count = body.deployments?.length ?? 0;
+    const cap = 100;
+    return { ok: true, count, cap, atCap: count >= cap, windowHours: 24, pagination: body.pagination ?? null };
+  } catch (error) {
+    return { ok: false, reason: String(error.message).slice(0, 160) };
+  }
+}
+
 export async function runRepoChecks(project) {
-  const [docs, commit, security, claims] = await Promise.all([
+  const [docs, commit, security, claims, render] = await Promise.all([
     checkRepoDocs(project.repo),
     checkCommitMatch(project),
     checkSecuritySurface(project.url),
     readDeclaredClaims(project.repo),
+    checkRenderMode(project.url),
   ]);
-  return { docs, commit, security, claims };
+  return { docs, commit, security, claims, render };
 }

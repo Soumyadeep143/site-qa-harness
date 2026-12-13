@@ -77,45 +77,47 @@
     {
       "id": "prodintel-analyst",
       "name": "ProdIntel Analyst",
-      "url": "https://prodintel-analyst.vercel.app",
+      "url": "https://prodintel-soumyadeep.vercel.app",
+      "repo": "Soumyadeep143/ProdIntel-Analyst",
+      "vercelProject": "prodintel-analyst",
       "checks": [
         {
           "label": "frontend",
-          "url": "https://prodintel-analyst.vercel.app"
+          "url": "https://prodintel-soumyadeep.vercel.app"
         },
         {
           "label": "api health",
           "url": "https://prodintel-analyst.onrender.com/health"
         }
-      ],
-      "repo": "Soumyadeep143/ProdIntel-Analyst",
-      "vercelProject": "prodintel-analyst"
+      ]
     },
     {
       "id": "asteroid-orbit-lab",
-      "name": "Asteroid Orbit Lab",
-      "url": "https://asteroid-orbit-lab.vercel.app",
+      "name": "Asteroid 3D",
+      "url": "https://asteroid-3d.vercel.app",
+      "repo": "Soumyadeep143/asteroid-3d-system",
+      "vercelProject": "asteroid-orbit-lab",
       "checks": [
         {
           "label": "frontend",
-          "url": "https://asteroid-orbit-lab.vercel.app"
+          "url": "https://asteroid-3d.vercel.app"
         },
         {
           "label": "api health",
           "url": "https://asteroid-3d-api.onrender.com/health"
         }
-      ],
-      "repo": "Soumyadeep143/asteroid-3d-system",
-      "vercelProject": "asteroid-orbit-lab"
+      ]
     },
     {
       "id": "ecovision",
       "name": "EcoVision",
-      "url": "https://ecovision-soumyadeep143s-projects.vercel.app",
+      "url": "https://ecovision-soumyadeep.vercel.app",
+      "repo": "Soumyadeep143/ECO_VISION",
+      "vercelProject": "ecovision",
       "checks": [
         {
           "label": "frontend",
-          "url": "https://ecovision-soumyadeep143s-projects.vercel.app"
+          "url": "https://ecovision-soumyadeep.vercel.app"
         },
         {
           "label": "api health",
@@ -126,48 +128,82 @@
           "url": "https://ecovision-api-kur0.onrender.com/api/meta",
           "expectJsonKey": "countries"
         }
-      ],
-      "repo": "Soumyadeep143/ECO_VISION",
-      "vercelProject": "ecovision"
+      ]
     },
     {
       "id": "langgraph-support-agent",
-      "name": "LangGraph Support Agent",
-      "url": "https://langgraph-support-agent.vercel.app",
+      "name": "LangGraph Console",
+      "url": "https://langgraph-support.vercel.app",
+      "repo": "Soumyadeep143/langgraph-support-agent",
+      "vercelProject": "langgraph-support-agent",
       "checks": [
         {
           "label": "frontend",
-          "url": "https://langgraph-support-agent.vercel.app"
+          "url": "https://langgraph-support.vercel.app"
         },
         {
           "label": "api health",
           "url": "https://langgraph-support-agent.onrender.com/health"
         }
-      ],
-      "repo": "Soumyadeep143/langgraph-support-agent",
-      "vercelProject": null
+      ]
     },
     {
       "id": "staysense-ai",
-      "name": "StaySense AI",
-      "url": "https://staysense-ai-wheat.vercel.app",
+      "name": "StaySense",
+      "url": "https://staysense-soumyadeep.vercel.app",
+      "repo": "Soumyadeep143/STAY_SENSE_AI",
+      "vercelProject": "staysense-ai",
       "checks": [
         {
           "label": "frontend",
-          "url": "https://staysense-ai-wheat.vercel.app"
+          "url": "https://staysense-soumyadeep.vercel.app"
         }
-      ],
-      "repo": "Soumyadeep143/STAY_SENSE_AI",
-      "vercelProject": "staysense-ai"
+      ]
+    },
+    {
+      "id": "rag-evidence",
+      "name": "RAG Evidence Dashboard",
+      "url": "https://rag-evidence.vercel.app",
+      "repo": "Soumyadeep143/rag-evidence-dashboard",
+      "vercelProject": "rag-evidence",
+      "checks": [
+        {
+          "label": "frontend",
+          "url": "https://rag-evidence.vercel.app"
+        },
+        {
+          "label": "api health",
+          "url": "https://rag-evidence-api.onrender.com/health"
+        }
+      ]
+    },
+    {
+      "id": "agentguard",
+      "name": "AgentGuard",
+      "url": "https://agentguard-soumyadeep.vercel.app",
+      "repo": "Soumyadeep143/agentguard-guardrails",
+      "vercelProject": "agentguard-console",
+      "checks": [
+        {
+          "label": "frontend",
+          "url": "https://agentguard-soumyadeep.vercel.app"
+        },
+        {
+          "label": "api health",
+          "url": "https://agentguard-api-jokv.onrender.com/health"
+        }
+      ]
     },
     {
       "id": "skillsnap",
       "name": "SkillSnap",
-      "url": "https://skillsnap-soumyadeep143s-projects.vercel.app",
+      "url": "https://skillsnap-soumyadeep.vercel.app",
+      "repo": "Soumyadeep143/SkillSnap",
+      "vercelProject": "skillsnap",
       "checks": [
         {
           "label": "frontend",
-          "url": "https://skillsnap-soumyadeep143s-projects.vercel.app"
+          "url": "https://skillsnap-soumyadeep.vercel.app"
         },
         {
           "label": "api health",
@@ -178,65 +214,47 @@
           "url": "https://skillsnap-api-wgei.onrender.com/api/evaluation",
           "expectJsonKey": "overall"
         }
-      ],
-      "repo": "Soumyadeep143/SkillSnap",
-      "vercelProject": "skillsnap"
+      ]
     },
     {
-      "id": "voice-booking-agent",
-      "name": "Voice Booking Agent",
-      "url": "https://voice-booking-agent-1ibe.onrender.com",
+      "id": "ai-news-dashboard",
+      "name": "AI News Dashboard",
+      "url": "https://ai-news-soumyadeep.vercel.app",
+      "repo": "Soumyadeep143/news_ai",
+      "vercelProject": "ai-news-dashboard",
       "checks": [
         {
-          "label": "service health",
-          "url": "https://voice-booking-agent-1ibe.onrender.com/health"
+          "label": "frontend",
+          "url": "https://ai-news-soumyadeep.vercel.app"
         }
-      ],
-      "repo": "Soumyadeep143/voice-booking-agent",
-      "vercelProject": null
+      ]
+    },
+    {
+      "id": "teamos",
+      "name": "TeamOS",
+      "url": "https://teamos-soumyadeep.vercel.app",
+      "repo": "Soumyadeep143/TeamOS",
+      "vercelProject": "teamos-landing",
+      "checks": [
+        {
+          "label": "frontend",
+          "url": "https://teamos-soumyadeep.vercel.app"
+        }
+      ]
     },
     {
       "id": "portfolio",
-      "name": "Portfolio (soumyadev)",
+      "name": "Portfolio",
       "url": "https://soumyadev-eosin.vercel.app",
+      "repo": "Soumyadeep143/PORTFOLIO",
+      "vercelProject": "soumyadev",
+      "separate": true,
       "checks": [
         {
           "label": "frontend",
           "url": "https://soumyadev-eosin.vercel.app"
         }
-      ],
-      "repo": "Soumyadeep143/PORTFOLIO",
-      "vercelProject": "soumyadev"
-    },
-    {
-      "id": "ai-news-dashboard",
-      "name": "AI News Dashboard",
-      "url": "https://ai-news-dashboard.vercel.app",
-      "checks": [
-        {
-          "label": "frontend",
-          "url": "https://ai-news-dashboard.vercel.app"
-        }
-      ],
-      "repo": "Soumyadeep143/news_ai",
-      "vercelProject": "ai-news-dashboard"
-    },
-    {
-      "id": "hustleos",
-      "name": "TeamOS (hustleos)",
-      "url": "https://hustleos.vercel.app",
-      "checks": [
-        {
-          "label": "frontend",
-          "url": "https://hustleos.vercel.app"
-        },
-        {
-          "label": "api health",
-          "url": "https://hustleos-api.onrender.com/health"
-        }
-      ],
-      "repo": "Soumyadeep143/Hustle_OS",
-      "vercelProject": "hustleos"
+      ]
     }
   ]
 }

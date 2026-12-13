@@ -5,7 +5,7 @@ import * as chromeLauncher from "chrome-launcher";
 import { sweep, checkEndpoints } from "./responsive.js";
 import { runLighthouse } from "./lighthouse.js";
 import { crawlLinks } from "./links.js";
-import { runRepoChecks } from "./repo-checks.js";
+import { runRepoChecks, checkDeploymentCap } from "./repo-checks.js";
 import { buildReport, writeTracker, writeReadiness, writeProductReadiness } from "./report.js";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -21,6 +21,8 @@ function parseArgs(argv) {
     else if (arg === "--resume") args.resume = argv[++i] ?? null;
     else if (arg === "--lighthouse-only") args.lighthouseOnly = true;
     else if (arg === "--checks-only") args.checksOnly = true;
+    else if (arg === "--responsive-only") args.responsiveOnly = true;
+    else if (arg === "--variants") args.variants = (argv[++i] ?? "").split(",").map((value) => value.trim()).filter(Boolean);
   }
   return args;
 }
@@ -55,7 +57,11 @@ async function main() {
   const previousPath = path.join(outDir, "report.json");
   const previous = args.resume && fs.existsSync(previousPath) ? JSON.parse(fs.readFileSync(previousPath, "utf8")) : null;
   const doneIds = new Set((previous?.projects ?? []).filter((item) => item.viewports?.length).map((item) => item.id));
-  const pending = args.lighthouseOnly || args.checksOnly ? [] : projects.filter((project) => !doneIds.has(project.id));
+  const pending = args.lighthouseOnly || args.checksOnly
+    ? []
+    : args.responsiveOnly
+      ? projects
+      : projects.filter((project) => !doneIds.has(project.id));
   for (const project of projects) fs.mkdirSync(path.join(shotsRoot, project.id), { recursive: true });
 
   console.log(`[qa] run ${runId}: ${projects.length} projects x ${viewports.length} viewports (${pending.length} pending)`);
@@ -71,6 +77,7 @@ async function main() {
       (a, b) => config.projects.findIndex((project) => project.id === a.id) - config.projects.findIndex((project) => project.id === b.id),
     );
     const partial = buildReport({
+      deploymentCap,
       runId,
       generatedAt: new Date().toISOString(),
       viewports,
@@ -85,6 +92,7 @@ async function main() {
     return partial;
   };
 
+  let deploymentCap = previous?.deploymentCap ?? null;
   const completed = [];
   const fresh = await mapWithLimit(pending, args.concurrency, async (project) => {
     const result = await (async () => {
@@ -116,7 +124,9 @@ async function main() {
       viewports: viewportResults,
       checks,
       links,
-      lighthouse: [],
+      // A re-sweep must not throw away work another pass already produced.
+      lighthouse: previous?.projects?.find((item) => item.id === project.id)?.lighthouse ?? [],
+      repoChecks: previous?.projects?.find((item) => item.id === project.id)?.repoChecks ?? null,
     };
     })();
     completed.push(result);
@@ -127,10 +137,15 @@ async function main() {
 
   await browser.close();
 
-  const merged = [...(previous?.projects ?? []).filter((item) => doneIds.has(item.id)), ...fresh].sort(
-    (a, b) => config.projects.findIndex((project) => project.id === a.id) - config.projects.findIndex((project) => project.id === b.id),
-  );
-  const results = merged;
+  // One row per project: a re-sweep replaces the stored row rather than adding
+  // a second one beside it.
+  const mergedById = new Map();
+  for (const item of [...(previous?.projects ?? []).filter((entry) => doneIds.has(entry.id)), ...fresh]) {
+    mergedById.set(item.id, item);
+  }
+  let results = [...mergedById.values()]
+    .filter((item) => config.projects.some((project) => project.id === item.id))
+    .sort((a, b) => config.projects.findIndex((project) => project.id === a.id) - config.projects.findIndex((project) => project.id === b.id));
 
   if (args.checksOnly) {
     const targets = (previous?.projects ?? [])
@@ -141,25 +156,36 @@ async function main() {
         const current = config.projects.find((entry) => entry.id === project.id) ?? {};
         return { ...project, repo: current.repo ?? project.repo, vercelProject: current.vercelProject ?? project.vercelProject };
       });
+    deploymentCap = await checkDeploymentCap();
+    console.log(`[qa] deployment cap: ${deploymentCap.ok ? `${deploymentCap.count}/${deploymentCap.cap} in the last 24h` : deploymentCap.reason}`);
     for (const project of targets) {
-      console.log(`[qa] ${project.id}: repo + security checks`);
+      console.log(`[qa] ${project.id}: repo + security + render checks`);
       project.repoChecks = await runRepoChecks(project);
+    }
+    // The final report is built from `results`, so the freshly checked rows must
+    // replace their stale counterparts there too, not only in report.json.
+    for (const target of targets) {
+      const index = results.findIndex((item) => item.id === target.id);
+      if (index >= 0) results[index] = target;
+      else results.push(target);
     }
     persist(targets);
   }
 
-  if (!args.skipLighthouse && !args.checksOnly) {
+  if (!args.skipLighthouse && !args.checksOnly && !args.responsiveOnly) {
     const chrome = await chromeLauncher.launch({
       chromePath: process.env.CHROME_PATH || "/usr/bin/google-chrome",
       chromeFlags: ["--headless=new", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage", "--log-level=3"],
       logLevel: "silent",
     });
     try {
+      const variants = args.variants ?? ["mobile", "desktop"];
       const lighthouseTargets = (args.lighthouseOnly ? results : fresh)
-        .filter((project) => (project.lighthouse ?? []).length < 2)
+        .filter((project) => variants.some((variant) => !(project.lighthouse ?? []).some((run) => run.variant === variant)))
         .filter((project) => !args.only || args.only.includes(project.id));
       for (const project of lighthouseTargets) {
-        for (const variant of ["mobile", "desktop"]) {
+        for (const variant of variants) {
+          if ((project.lighthouse ?? []).some((run) => run.variant === variant && run.ok)) continue;
           console.log(`[qa] ${project.id}: lighthouse ${variant}`);
           const lhDir = path.join(outDir, "lighthouse", project.id);
           fs.mkdirSync(lhDir, { recursive: true });
@@ -174,6 +200,7 @@ async function main() {
   }
 
   const report = buildReport({
+    deploymentCap,
     runId,
     generatedAt: new Date().toISOString(),
     viewports,

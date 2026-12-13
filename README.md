@@ -53,3 +53,11 @@ always the one at the top level.
   security audit and does not prove the absence of a leak.
 - Render free instances sleep, so a cold start can fail an endpoint check; the
   latency in the report makes that visible.
+
+## Visual review of the worst screenshots
+
+Run `2026-12-13T19-05-00`. These notes come from looking at the PNGs, not from the probe, and the probe output does not produce them.
+
+- **AI News at 320x568** (`shots/ai-news-dashboard/ai-news-dashboard__320x568.png`, 320x11798 px): the page is a single column 11,798 px tall, so one feed is about twenty phone screens of scrolling. Images in the list come from the site's own `/api/image` proxy, which returns 404 on every viewport, so cards show broken or missing artwork. No horizontal overflow at any width, which matches the matrix: this project's faults are console errors and failed requests, not layout.
+- **EcoVision at 1024x768** (`shots/ecovision/ecovision__1024x768.png`, 1024x6407 px): the hero and country selector render, then several thousand pixels of blank page with one small country card floating in it. Sections below the fold leave their space reserved but paint nothing. The probe's only reported fault at this width is a button overlapping a select by 81%, which is a much smaller symptom than the blank regions.
+- **AgentGuard at 320x568** (`shots/agentguard/agentguard__320x568.png`, exactly 320x568 px): the document is the height of the viewport, so the console app shell does not extend past one screen on a phone. Every viewport also logs a 403 from `https://agentguard-api-jokv.onrender.com/api/meta`, the project's own API refusing its own frontend.
