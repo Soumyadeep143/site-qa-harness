@@ -1,18 +1,18 @@
 # Site QA tracker
 
-Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-13T14:28:06.514Z
+Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-13T15:46:11.421Z
 
 Every cell is a measurement from this run. A cell that could not be measured says "not measured" rather than guessing. Screenshots are in `shots/`.
 
 | Project | Functionality preserved | Responsive | Images optimised | Animations | Backend verified | Tests | Performance | Accessibility | Production verified | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 11/12 viewports clean ❌ | no images | 27 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 81 · desktop 98 | mobile 95 · desktop 93 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/prodintel-analyst) · [json](#prodintel-analyst) |
+| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 0/12 viewports clean ❌ | no images | 24 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 79 · desktop 98 | mobile 95 · desktop 93 | failed ❌ | [shots](reports/2026-12-13T19-05-00/shots/prodintel-analyst) · [json](#prodintel-analyst) |
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | 2/2 checks pass ✅ | 7/12 viewports clean ❌ | no images | 45 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 82 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab) · [json](#asteroid-orbit-lab) |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 11/12 viewports clean ❌ | 6 images, 0 oversized ✅ | 259 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 81 · desktop 86 | mobile 96 · desktop 96 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/ecovision) · [json](#ecovision) |
-| [LangGraph Console](https://langgraph-support.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 15 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 96 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/langgraph-support-agent) · [json](#langgraph-support-agent) |
+| [LangGraph Console](https://langgraph-support.vercel.app) | 2/2 checks pass ✅ | 10/12 viewports clean ❌ | no images | 32 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 97 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/langgraph-support-agent) · [json](#langgraph-support-agent) |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 12/12 viewports clean ✅ | 5 images, 0 oversized ✅ | 6 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 99 · desktop 100 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/staysense-ai) · [json](#staysense-ai) |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 86 · desktop – | mobile 94 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/rag-evidence) · [json](#rag-evidence) |
-| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 92 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/agentguard) · [json](#agentguard) |
+| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 91 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/agentguard) · [json](#agentguard) |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 9/12 viewports clean ❌ | no images | 5 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 91 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/skillsnap) · [json](#skillsnap) |
 | [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 6/12 viewports clean ❌ | 23 images, 2 oversized ❌ | 30 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 80 · desktop – | mobile 96 · desktop – | failed ❌ | [shots](reports/2026-12-13T19-05-00/shots/ai-news-dashboard) · [json](#ai-news-dashboard) |
 | [TeamOS](https://teamos-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 0/12 viewports clean ❌ | 10 images, 0 oversized ✅ | 59 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 95 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/teamos) · [json](#teamos) |
@@ -26,21 +26,32 @@ URL: https://prodintel-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (62 ms); api health: 200 (1488 ms) |
-| Responsive | FAIL 11/12 viewports clean | 390x844: 1 overlap(s) |
+| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (42 ms); api health: 200 (1524 ms) |
+| Responsive | FAIL 0/12 viewports clean | 320x568: 2 console error(s); 360x800: 2 console error(s); 375x812: 2 console error(s); 390x844: 2 console error(s); 430x932: 2 console error(s); 600x960: 2 console error(s); 768x1024: 2 console error(s); 1024x768: 2 console error(s); 1280x800: 2 console error(s); 1366x768: 2 console error(s); 1440x900: 2 console error(s); 1920x1080: 2 console error(s) |
 | Images optimised | n/a no images | page renders no <img> elements |
-| Animations | PASS 27 animated elements, reduced-motion respected | running animations at 1440x900: 15 default, 1 with prefers-reduced-motion: reduce |
+| Animations | PASS 24 animated elements, reduced-motion respected | running animations at 1440x900: 1 default, 0 with prefers-reduced-motion: reduce |
 | Backend verified | PASS 1/1 API checks pass | https://prodintel-analyst.onrender.com/health -> 200 |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
-| Performance | n/a mobile 81 · desktop 98 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__desktop.json |
+| Performance | n/a mobile 79 · desktop 98 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__desktop.json |
 | Accessibility | n/a mobile 95 · desktop 93 | failing audits (mobile): color-contrast, label-content-name-mismatch |
-| Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead |
+| Production verified | FAIL failed | frontend at 1440x900: HTTP 200 · console errors: 2 · API: 1/1 · internal links: 0/0 dead |
 
 Links: 0 discovered, 0 checked, 0 dead.
 
 Failing viewports:
 
-- `390x844` — 1 overlap(s) · screenshot `prodintel-analyst/prodintel-analyst__390x844.png`
+- `320x568` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__320x568.png`
+- `360x800` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__360x800.png`
+- `375x812` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__375x812.png`
+- `390x844` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__390x844.png`
+- `430x932` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__430x932.png`
+- `600x960` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__600x960.png`
+- `768x1024` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__768x1024.png`
+- `1024x768` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__1024x768.png`
+- `1280x800` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__1280x800.png`
+- `1366x768` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__1366x768.png`
+- `1440x900` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__1440x900.png`
+- `1920x1080` — 2 console error(s) · screenshot `prodintel-analyst/prodintel-analyst__1920x1080.png`
 
 ### Asteroid 3D
 
@@ -96,17 +107,22 @@ URL: https://langgraph-support.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (45 ms); api health: 200 (84 ms) |
-| Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
+| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (43 ms); api health: 200 (739 ms) |
+| Responsive | FAIL 10/12 viewports clean | 430x932: 1 overlap(s); 600x960: 1 overlap(s) |
 | Images optimised | n/a no images | page renders no <img> elements |
-| Animations | PASS 15 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
+| Animations | PASS 32 animated elements, reduced-motion respected | running animations at 1440x900: 18 default, 0 with prefers-reduced-motion: reduce |
 | Backend verified | PASS 1/1 API checks pass | https://langgraph-support-agent.onrender.com/health -> 200 |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
-| Performance | n/a mobile 96 · desktop 96 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__desktop.json |
+| Performance | n/a mobile 97 · desktop 96 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__desktop.json |
 | Accessibility | n/a mobile 100 · desktop 100 | failing audits (mobile): none |
 | Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead |
 
 Links: 0 discovered, 0 checked, 0 dead.
+
+Failing viewports:
+
+- `430x932` — 1 overlap(s) · screenshot `langgraph-support-agent/langgraph-support-agent__430x932.png`
+- `600x960` — 1 overlap(s) · screenshot `langgraph-support-agent/langgraph-support-agent__600x960.png`
 
 ### StaySense
 
@@ -150,13 +166,13 @@ URL: https://agentguard-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (68 ms); api health: 200 (81 ms) |
+| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (69 ms); api health: 200 (71 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
 | Images optimised | n/a no images | page renders no <img> elements |
 | Animations | PASS 0 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
 | Backend verified | PASS 1/1 API checks pass | https://agentguard-api-jokv.onrender.com/health -> 200 |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
-| Performance | n/a mobile 92 · desktop – | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json, desktop report – |
+| Performance | n/a mobile 91 · desktop – | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json, desktop report – |
 | Accessibility | n/a mobile 96 · desktop – | failing audits (mobile): color-contrast |
 | Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead |
 

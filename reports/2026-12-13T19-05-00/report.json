@@ -6,16 +6,16 @@
     "atCap": true,
     "countIsLowerBound": true,
     "windowHours": 24,
-    "oldestAt": "2026-12-13T11:10:49.355Z",
-    "nextSlotAt": "2026-12-14T11:10:49.355Z",
+    "oldestAt": "2026-12-13T11:19:16.471Z",
+    "nextSlotAt": "2026-12-14T11:19:16.471Z",
     "pagination": {
       "count": 100,
-      "next": 1797160249355,
-      "prev": 1797171336364
+      "next": 1797160756471,
+      "prev": 1797175915347
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-13T14:28:06.514Z",
+  "generatedAt": "2026-12-13T15:46:11.421Z",
   "viewports": [
     {
       "name": "320x568",
@@ -103,18 +103,18 @@
           "label": "frontend",
           "url": "https://prodintel-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 62,
+          "latencyMs": 42,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-13T13:21:11.305Z",
+          "at": "2026-12-13T15:44:43.243Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:11.305Z",
+              "at": "2026-12-13T15:44:43.243Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 62,
+              "latencyMs": 42,
               "error": null
             }
           ],
@@ -129,18 +129,18 @@
           "label": "api health",
           "url": "https://prodintel-analyst.onrender.com/health",
           "status": 200,
-          "latencyMs": 1488,
+          "latencyMs": 1524,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-13T13:21:11.371Z",
+          "at": "2026-12-13T15:44:43.287Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:11.371Z",
+              "at": "2026-12-13T15:44:43.287Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 1488,
+              "latencyMs": 1524,
               "error": null
             }
           ],
@@ -153,7 +153,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/prodintel-analyst",
-      "durationMs": 86756,
+      "durationMs": 27141,
       "viewports": [
         {
           "viewport": {
@@ -165,7 +165,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3067,
+          "durationMs": 2254,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__320x568.png",
           "screenshotOk": true,
@@ -174,7 +174,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 9,
+          "interactiveCount": 10,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -184,31 +184,42 @@
               "rect": {
                 "left": 18,
                 "right": 111,
-                "top": 831,
+                "top": 434,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
-          "documentHeight": 958,
+          "documentHeight": 568,
           "h1": [
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -222,7 +233,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2992,
+          "durationMs": 1816,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__360x800.png",
           "screenshotOk": true,
@@ -231,7 +242,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 9,
+          "interactiveCount": 10,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -241,31 +252,42 @@
               "rect": {
                 "left": 233,
                 "right": 326,
-                "top": 805,
+                "top": 407,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
-          "documentHeight": 958,
+          "documentHeight": 800,
           "h1": [
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -279,7 +301,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2701,
+          "durationMs": 1813,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__375x812.png",
           "screenshotOk": true,
@@ -288,7 +310,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 9,
+          "interactiveCount": 10,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -298,31 +320,42 @@
               "rect": {
                 "left": 233,
                 "right": 326,
-                "top": 805,
+                "top": 407,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
-          "documentHeight": 958,
+          "documentHeight": 812,
           "h1": [
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -336,7 +369,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3217,
+          "durationMs": 1821,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__390x844.png",
           "screenshotOk": true,
@@ -344,36 +377,8 @@
           "overflow": false,
           "wide": [],
           "clipped": [],
-          "overlaps": [
-            {
-              "a": {
-                "tag": "a",
-                "cls": "",
-                "text": "OpenAPI docs ",
-                "rect": {
-                  "left": 233,
-                  "right": 326,
-                  "top": 805,
-                  "width": 93,
-                  "height": 19
-                }
-              },
-              "b": {
-                "tag": "button",
-                "cls": "bottomnav-item",
-                "text": "Research",
-                "rect": {
-                  "left": 234,
-                  "right": 308,
-                  "top": 786,
-                  "width": 74,
-                  "height": 52
-                }
-              },
-              "overlapPct": 80
-            }
-          ],
-          "interactiveCount": 9,
+          "overlaps": [],
+          "interactiveCount": 10,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -383,31 +388,42 @@
               "rect": {
                 "left": 233,
                 "right": 326,
-                "top": 805,
+                "top": 407,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
-          "documentHeight": 958,
+          "documentHeight": 844,
           "h1": [
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -421,7 +437,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2192,
+          "durationMs": 1835,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__430x932.png",
           "screenshotOk": true,
@@ -430,7 +446,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 9,
+          "interactiveCount": 10,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -440,31 +456,42 @@
               "rect": {
                 "left": 234,
                 "right": 327,
-                "top": 805,
+                "top": 407,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
-          "documentHeight": 958,
+          "documentHeight": 932,
           "h1": [
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -478,7 +505,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2796,
+          "durationMs": 1765,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__600x960.png",
           "screenshotOk": true,
@@ -487,7 +514,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 9,
+          "interactiveCount": 10,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -497,10 +524,11 @@
               "rect": {
                 "left": 26,
                 "right": 119,
-                "top": 807,
+                "top": 407,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
           "documentHeight": 960,
@@ -508,20 +536,30 @@
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -535,7 +573,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2438,
+          "durationMs": 1899,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__768x1024.png",
           "screenshotOk": true,
@@ -544,7 +582,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 9,
+          "interactiveCount": 10,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -554,10 +592,11 @@
               "rect": {
                 "left": 513,
                 "right": 606,
-                "top": 686,
+                "top": 386,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
           "documentHeight": 1024,
@@ -565,20 +604,30 @@
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -592,7 +641,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3937,
+          "durationMs": 1879,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1024x768.png",
           "screenshotOk": true,
@@ -601,7 +650,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 12,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -611,31 +660,42 @@
               "rect": {
                 "left": 778,
                 "right": 871,
-                "top": 698,
+                "top": 394,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
-          "documentHeight": 777,
+          "documentHeight": 768,
           "h1": [
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -649,7 +709,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3700,
+          "durationMs": 1898,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1280x800.png",
           "screenshotOk": true,
@@ -658,7 +718,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 12,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -668,10 +728,11 @@
               "rect": {
                 "left": 778,
                 "right": 871,
-                "top": 698,
+                "top": 394,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
           "documentHeight": 800,
@@ -679,20 +740,30 @@
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -706,7 +777,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3348,
+          "durationMs": 2077,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1366x768.png",
           "screenshotOk": true,
@@ -715,7 +786,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 12,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -725,31 +796,42 @@
               "rect": {
                 "left": 778,
                 "right": 871,
-                "top": 698,
+                "top": 394,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
-          "documentHeight": 777,
+          "documentHeight": 768,
           "h1": [
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         },
@@ -763,7 +845,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3892,
+          "durationMs": 2501,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1440x900.png",
           "screenshotOk": true,
@@ -772,7 +854,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 12,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -782,10 +864,11 @@
               "rect": {
                 "left": 778,
                 "right": 871,
-                "top": 704,
+                "top": 400,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
           "documentHeight": 900,
@@ -793,23 +876,33 @@
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": {
-              "animationsDefault": 15,
-              "animationsReduced": 1,
+              "animationsDefault": 1,
+              "animationsReduced": 0,
               "respected": true
             }
           }
@@ -824,7 +917,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 4098,
+          "durationMs": 1950,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1920x1080.png",
           "screenshotOk": true,
@@ -833,7 +926,7 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 12,
           "smallTargetCount": 1,
           "smallTargets": [
             {
@@ -843,10 +936,11 @@
               "rect": {
                 "left": 778,
                 "right": 871,
-                "top": 704,
+                "top": 400,
                 "width": 93,
                 "height": 19
-              }
+              },
+              "inlineText": false
             }
           ],
           "documentHeight": 1080,
@@ -854,20 +948,30 @@
             "Overview"
           ],
           "title": "ProdIntel Analyst — grounded product intelligence",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Access to fetch at 'https://prodintel-analyst.onrender.com/api/documents?limit=200' from origin 'https://prodintel-soumyadeep.vercel.app' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested r",
+            "Failed to load resource: net::ERR_FAILED"
+          ],
           "pageErrors": [],
-          "failedRequests": [],
+          "failedRequests": [
+            {
+              "url": "https://prodintel-analyst.onrender.com/api/documents?limit=200",
+              "error": "net::ERR_FAILED"
+            }
+          ],
           "badResponses": [],
           "images": {
             "count": 0,
             "oversized": 0,
             "oversizedSample": [],
-            "formats": [],
-            "bytes": null
+            "formats": [
+              "image/webp"
+            ],
+            "bytes": 26440
           },
           "animations": {
-            "running": 15,
-            "animatedElements": 27,
+            "running": 1,
+            "animatedElements": 24,
             "reducedMotion": null
           }
         }
@@ -881,98 +985,6 @@
         "links": []
       },
       "lighthouse": [
-        {
-          "variant": "mobile",
-          "ok": true,
-          "scores": {
-            "performance": 81,
-            "accessibility": 95,
-            "best-practices": 96,
-            "seo": 100
-          },
-          "metrics": [
-            {
-              "id": "largest-contentful-paint",
-              "score": 0.73,
-              "display": "3.2 s",
-              "numericValue": 3159.3999999999996,
-              "title": "Largest Contentful Paint"
-            },
-            {
-              "id": "cumulative-layout-shift",
-              "score": 0.94,
-              "display": "0.081",
-              "numericValue": 0.08065423616145183,
-              "title": "Cumulative Layout Shift"
-            },
-            {
-              "id": "total-blocking-time",
-              "score": 1,
-              "display": "0 ms",
-              "numericValue": 0,
-              "title": "Total Blocking Time"
-            },
-            {
-              "id": "first-contentful-paint",
-              "score": 0.57,
-              "display": "2.8 s",
-              "numericValue": 2784.3999999999996,
-              "title": "First Contentful Paint"
-            },
-            {
-              "id": "speed-index",
-              "score": 0.37,
-              "display": "6.6 s",
-              "numericValue": 6595.911248000041,
-              "title": "Speed Index"
-            }
-          ],
-          "imageAudits": [
-            {
-              "id": "modern-image-formats",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Serve images in next-gen formats"
-            },
-            {
-              "id": "uses-responsive-images",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Properly size images"
-            },
-            {
-              "id": "uses-optimized-images",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Efficiently encode images"
-            },
-            {
-              "id": "efficient-animated-content",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Use video formats for animated content"
-            }
-          ],
-          "a11yFailures": [
-            {
-              "id": "color-contrast",
-              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
-              "score": 0
-            },
-            {
-              "id": "label-content-name-mismatch",
-              "title": "Elements with visible text labels do not have matching accessible names.",
-              "score": 0
-            }
-          ],
-          "reportPath": "reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json",
-          "durationMs": 23522,
-          "lighthouseVersion": "12.8.2"
-        },
         {
           "variant": "desktop",
           "ok": true,
@@ -1069,6 +1081,98 @@
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__desktop.json",
           "durationMs": 17126,
           "lighthouseVersion": "12.8.2"
+        },
+        {
+          "variant": "mobile",
+          "ok": true,
+          "scores": {
+            "performance": 79,
+            "accessibility": 95,
+            "best-practices": 96,
+            "seo": 100
+          },
+          "metrics": [
+            {
+              "id": "largest-contentful-paint",
+              "score": 0.55,
+              "display": "3.8 s",
+              "numericValue": 3813.1255,
+              "title": "Largest Contentful Paint"
+            },
+            {
+              "id": "cumulative-layout-shift",
+              "score": 0.78,
+              "display": "0.142",
+              "numericValue": 0.1419369644942233,
+              "title": "Cumulative Layout Shift"
+            },
+            {
+              "id": "total-blocking-time",
+              "score": 1,
+              "display": "60 ms",
+              "numericValue": 57,
+              "title": "Total Blocking Time"
+            },
+            {
+              "id": "first-contentful-paint",
+              "score": 0.64,
+              "display": "2.6 s",
+              "numericValue": 2595.2495,
+              "title": "First Contentful Paint"
+            },
+            {
+              "id": "speed-index",
+              "score": 0.97,
+              "display": "2.6 s",
+              "numericValue": 2595.2495,
+              "title": "Speed Index"
+            }
+          ],
+          "imageAudits": [
+            {
+              "id": "modern-image-formats",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Serve images in next-gen formats"
+            },
+            {
+              "id": "uses-responsive-images",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Properly size images"
+            },
+            {
+              "id": "uses-optimized-images",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Efficiently encode images"
+            },
+            {
+              "id": "efficient-animated-content",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Use video formats for animated content"
+            }
+          ],
+          "a11yFailures": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "score": 0
+            },
+            {
+              "id": "label-content-name-mismatch",
+              "title": "Elements with visible text labels do not have matching accessible names.",
+              "score": 0
+            }
+          ],
+          "reportPath": "reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json",
+          "durationMs": 10729,
+          "lighthouseVersion": "12.8.2"
         }
       ],
       "repoChecks": {
@@ -1093,17 +1197,14 @@
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
-            "ARCHITECTURE.md",
-            "PRODUCTION_AUDIT.md",
-            "PRODUCT_REQUIREMENTS.md",
-            "ROADMAP.md",
-            "SECURITY_REVIEW.md",
-            "TEST_REPORT.md"
+            "RESPONSIVE_TEST_REPORT.md",
+            "TEST_REPORT.md",
+            "frontend/src/styles/app.css"
           ],
-          "unreleasedCount": 24,
-          "deployedSha": "6a93a1f",
-          "repoSha": "ad7fbaf",
-          "deployedAt": "2026-12-13T13:08:27.179Z",
+          "unreleasedCount": 3,
+          "deployedSha": "f4649bb",
+          "repoSha": "30a6ace",
+          "deployedAt": "2026-12-13T15:31:55.347Z",
           "reason": "deployed build is behind main"
         },
         "security": {
@@ -1111,10 +1212,10 @@
           "headers": {
             "hsts": "max-age=63072000; includeSubDomains; preload",
             "csp": null,
-            "contentTypeOptions": null,
-            "referrerPolicy": null,
-            "frameOptions": null,
-            "permissionsPolicy": null
+            "contentTypeOptions": "nosniff",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "frameOptions": "DENY",
+            "permissionsPolicy": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
           },
           "secrets": [],
           "notes": [],
@@ -1135,13 +1236,13 @@
         },
         "render": {
           "ok": true,
-          "mode": "client-rendered SPA",
-          "rawTextChars": 187,
-          "h1InHtml": 0,
+          "mode": "prerendered/static",
+          "rawTextChars": 740,
+          "h1InHtml": 1,
           "scriptBundles": 1,
-          "hasRootShell": true,
+          "hasRootShell": false,
           "status": 200,
-          "note": "the served HTML is an empty shell; the page only appears after JavaScript runs"
+          "note": "the served HTML already contains the page content"
         },
         "tests": {
           "ok": true,
@@ -1152,7 +1253,9 @@
             "6",
             "3",
             "3",
-            "14"
+            "14",
+            "46",
+            "48"
           ],
           "lines": [
             "✓ tests/markdown.test.jsx (5 tests)",
@@ -1160,19 +1263,19 @@
             "✓ tests/api.test.js (3 tests)",
             "Test Files 3 passed (3)"
           ],
-          "chars": 6277
+          "chars": 8893
         }
       },
       "verdicts": {
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (62 ms); api health: 200 (1488 ms)"
+          "evidence": "frontend: 200 (42 ms); api health: 200 (1524 ms)"
         },
         "responsive": {
-          "value": "11/12 viewports clean",
+          "value": "0/12 viewports clean",
           "ok": false,
-          "evidence": "390x844: 1 overlap(s)"
+          "evidence": "320x568: 2 console error(s); 360x800: 2 console error(s); 375x812: 2 console error(s); 390x844: 2 console error(s); 430x932: 2 console error(s); 600x960: 2 console error(s); 768x1024: 2 console error(s); 1024x768: 2 console error(s); 1280x800: 2 console error(s); 1366x768: 2 console error(s); 1440x900: 2 console error(s); 1920x1080: 2 console error(s)"
         },
         "images": {
           "value": "no images",
@@ -1180,9 +1283,9 @@
           "evidence": "page renders no <img> elements"
         },
         "animations": {
-          "value": "27 animated elements, reduced-motion respected",
+          "value": "24 animated elements, reduced-motion respected",
           "ok": true,
-          "evidence": "running animations at 1440x900: 15 default, 1 with prefers-reduced-motion: reduce"
+          "evidence": "running animations at 1440x900: 1 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
           "value": "1/1 API checks pass",
@@ -1195,7 +1298,7 @@
           "evidence": "this harness runs from outside the repository and cannot see a project's test suite"
         },
         "performance": {
-          "value": "mobile 81 · desktop 98",
+          "value": "mobile 79 · desktop 98",
           "ok": null,
           "evidence": "Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__desktop.json"
         },
@@ -1205,9 +1308,9 @@
           "evidence": "failing audits (mobile): color-contrast, label-content-name-mismatch"
         },
         "production": {
-          "value": "verified",
-          "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
+          "value": "failed",
+          "ok": false,
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 2 · API: 1/1 · internal links: 0/0 dead"
         }
       }
     },
@@ -3905,11 +4008,13 @@
             "DEPLOYMENT_REPORT.md",
             "ROADMAP.md",
             "TEST_REPORT.md",
-            "frontend/scripts/qa-all.js"
+            "frontend/scripts/qa-all.js",
+            "frontend/src/styles/base.css",
+            "frontend/src/styles/orrery.css"
           ],
-          "unreleasedCount": 4,
+          "unreleasedCount": 8,
           "deployedSha": "f08289a",
-          "repoSha": "5559743",
+          "repoSha": "7ae6b22",
           "deployedAt": "2026-12-13T14:15:36.364Z",
           "reason": "deployed build is behind main"
         },
@@ -3969,7 +4074,7 @@
             "- `kepler.test.js` (7 tests, pre-existing) — Kepler solver, circular orbit radius, perihelion",
             "- `orbit.test.js` (8 tests, added in this pass) — `orbitShape` derives b, c and both apsides;"
           ],
-          "chars": 13095
+          "chars": 18627
         }
       },
       "verdicts": {
@@ -6081,9 +6186,9 @@
             "PRODUCT_REQUIREMENTS.md",
             "README.md"
           ],
-          "unreleasedCount": 40,
+          "unreleasedCount": 48,
           "deployedSha": "1699100",
-          "repoSha": "19799da",
+          "repoSha": "3808c29",
           "deployedAt": "2026-12-13T13:08:42.707Z",
           "reason": "deployed build is behind main"
         },
@@ -6129,12 +6234,12 @@
           "source": "Soumyadeep143/ECO_VISION/TEST_REPORT.md",
           "url": "https://raw.githubusercontent.com/Soumyadeep143/ECO_VISION/main/TEST_REPORT.md",
           "counts": [
-            "18"
+            "19"
           ],
           "lines": [
-            "18 passed in 2.07s"
+            "19 passed in 1.48s"
           ],
-          "chars": 3001
+          "chars": 3491
         }
       },
       "verdicts": {
@@ -6196,18 +6301,18 @@
           "label": "frontend",
           "url": "https://langgraph-support.vercel.app",
           "status": 200,
-          "latencyMs": 45,
+          "latencyMs": 43,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-13T13:21:13.351Z",
+          "at": "2026-12-13T15:44:42.243Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:13.351Z",
+              "at": "2026-12-13T15:44:42.243Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 45,
+              "latencyMs": 43,
               "error": null
             }
           ],
@@ -6222,18 +6327,18 @@
           "label": "api health",
           "url": "https://langgraph-support-agent.onrender.com/health",
           "status": 200,
-          "latencyMs": 84,
+          "latencyMs": 739,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-13T13:21:13.397Z",
+          "at": "2026-12-13T15:44:42.292Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:21:13.397Z",
+              "at": "2026-12-13T15:44:42.292Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 84,
+              "latencyMs": 739,
               "error": null
             }
           ],
@@ -6246,7 +6351,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/langgraph-support-agent",
-      "durationMs": 26417,
+      "durationMs": 25416,
       "viewports": [
         {
           "viewport": {
@@ -6258,7 +6363,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1957,
+          "durationMs": 2013,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__320x568.png",
           "screenshotOk": true,
@@ -6267,10 +6372,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 2276,
+          "documentHeight": 1587,
           "h1": [
             "Operations overview"
           ],
@@ -6287,8 +6392,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 14,
+            "running": 18,
+            "animatedElements": 31,
             "reducedMotion": null
           }
         },
@@ -6302,7 +6407,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1926,
+          "durationMs": 1825,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__360x800.png",
           "screenshotOk": true,
@@ -6311,10 +6416,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 2124,
+          "documentHeight": 1511,
           "h1": [
             "Operations overview"
           ],
@@ -6331,8 +6436,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 14,
+            "running": 18,
+            "animatedElements": 31,
             "reducedMotion": null
           }
         },
@@ -6346,7 +6451,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1994,
+          "durationMs": 1829,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__375x812.png",
           "screenshotOk": true,
@@ -6355,10 +6460,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 2124,
+          "documentHeight": 1511,
           "h1": [
             "Operations overview"
           ],
@@ -6375,8 +6480,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 14,
+            "running": 18,
+            "animatedElements": 31,
             "reducedMotion": null
           }
         },
@@ -6390,7 +6495,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2218,
+          "durationMs": 1788,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__390x844.png",
           "screenshotOk": true,
@@ -6399,10 +6504,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 2124,
+          "documentHeight": 1511,
           "h1": [
             "Operations overview"
           ],
@@ -6419,8 +6524,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 14,
+            "running": 18,
+            "animatedElements": 31,
             "reducedMotion": null
           }
         },
@@ -6434,7 +6539,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1977,
+          "durationMs": 1805,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__430x932.png",
           "screenshotOk": true,
@@ -6442,11 +6547,39 @@
           "overflow": false,
           "wide": [],
           "clipped": [],
-          "overlaps": [],
-          "interactiveCount": 11,
+          "overlaps": [
+            {
+              "a": {
+                "tag": "button",
+                "cls": "btn btn-ghost btn-sm",
+                "text": "Full queue",
+                "rect": {
+                  "left": 297,
+                  "right": 401,
+                  "top": 903,
+                  "width": 104,
+                  "height": 32
+                }
+              },
+              "b": {
+                "tag": "button",
+                "cls": "mobile-nav-item",
+                "text": "System",
+                "rect": {
+                  "left": 342,
+                  "right": 424,
+                  "top": 877,
+                  "width": 82,
+                  "height": 50
+                }
+              },
+              "overlapPct": 41
+            }
+          ],
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 2066,
+          "documentHeight": 1491,
           "h1": [
             "Operations overview"
           ],
@@ -6463,8 +6596,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 14,
+            "running": 18,
+            "animatedElements": 31,
             "reducedMotion": null
           }
         },
@@ -6478,7 +6611,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2059,
+          "durationMs": 1763,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__600x960.png",
           "screenshotOk": true,
@@ -6486,11 +6619,39 @@
           "overflow": false,
           "wide": [],
           "clipped": [],
-          "overlaps": [],
-          "interactiveCount": 11,
+          "overlaps": [
+            {
+              "a": {
+                "tag": "button",
+                "cls": "btn btn-ghost btn-sm",
+                "text": "Full queue",
+                "rect": {
+                  "left": 467,
+                  "right": 571,
+                  "top": 909,
+                  "width": 104,
+                  "height": 32
+                }
+              },
+              "b": {
+                "tag": "button",
+                "cls": "mobile-nav-item",
+                "text": "System",
+                "rect": {
+                  "left": 478,
+                  "right": 594,
+                  "top": 905,
+                  "width": 116,
+                  "height": 50
+                }
+              },
+              "overlapPct": 89
+            }
+          ],
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 2052,
+          "documentHeight": 1497,
           "h1": [
             "Operations overview"
           ],
@@ -6507,8 +6668,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 14,
+            "running": 18,
+            "animatedElements": 31,
             "reducedMotion": null
           }
         },
@@ -6522,7 +6683,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2022,
+          "durationMs": 1811,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__768x1024.png",
           "screenshotOk": true,
@@ -6531,10 +6692,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 1860,
+          "documentHeight": 1326,
           "h1": [
             "Operations overview"
           ],
@@ -6551,8 +6712,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 14,
+            "running": 18,
+            "animatedElements": 31,
             "reducedMotion": null
           }
         },
@@ -6566,7 +6727,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2143,
+          "durationMs": 1887,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__1024x768.png",
           "screenshotOk": true,
@@ -6575,10 +6736,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 1284,
+          "documentHeight": 985,
           "h1": [
             "Operations overview"
           ],
@@ -6595,8 +6756,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 15,
+            "running": 18,
+            "animatedElements": 32,
             "reducedMotion": null
           }
         },
@@ -6610,7 +6771,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1866,
+          "durationMs": 1875,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__1280x800.png",
           "screenshotOk": true,
@@ -6619,10 +6780,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 1284,
+          "documentHeight": 985,
           "h1": [
             "Operations overview"
           ],
@@ -6639,8 +6800,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 15,
+            "running": 18,
+            "animatedElements": 32,
             "reducedMotion": null
           }
         },
@@ -6654,7 +6815,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1816,
+          "durationMs": 1897,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__1366x768.png",
           "screenshotOk": true,
@@ -6663,10 +6824,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 1284,
+          "documentHeight": 985,
           "h1": [
             "Operations overview"
           ],
@@ -6683,8 +6844,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 15,
+            "running": 18,
+            "animatedElements": 32,
             "reducedMotion": null
           }
         },
@@ -6698,7 +6859,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2240,
+          "durationMs": 2314,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__1440x900.png",
           "screenshotOk": true,
@@ -6707,10 +6868,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 1284,
+          "documentHeight": 985,
           "h1": [
             "Operations overview"
           ],
@@ -6727,10 +6888,10 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 15,
+            "running": 18,
+            "animatedElements": 32,
             "reducedMotion": {
-              "animationsDefault": 0,
+              "animationsDefault": 18,
               "animationsReduced": 0,
               "respected": true
             }
@@ -6746,7 +6907,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1838,
+          "durationMs": 1816,
           "measuredUrl": "https://langgraph-support.vercel.app/",
           "screenshot": "langgraph-support-agent/langgraph-support-agent__1920x1080.png",
           "screenshotOk": true,
@@ -6755,10 +6916,10 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 11,
+          "interactiveCount": 10,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 1284,
+          "documentHeight": 1080,
           "h1": [
             "Operations overview"
           ],
@@ -6775,8 +6936,8 @@
             "bytes": null
           },
           "animations": {
-            "running": 0,
-            "animatedElements": 15,
+            "running": 18,
+            "animatedElements": 32,
             "reducedMotion": null
           }
         }
@@ -6790,87 +6951,6 @@
         "links": []
       },
       "lighthouse": [
-        {
-          "variant": "mobile",
-          "ok": true,
-          "scores": {
-            "performance": 96,
-            "accessibility": 100,
-            "best-practices": 100,
-            "seo": 100
-          },
-          "metrics": [
-            {
-              "id": "largest-contentful-paint",
-              "score": 0.96,
-              "display": "2.1 s",
-              "numericValue": 2092.055,
-              "title": "Largest Contentful Paint"
-            },
-            {
-              "id": "cumulative-layout-shift",
-              "score": 0.93,
-              "display": "0.084",
-              "numericValue": 0.08366705526592483,
-              "title": "Cumulative Layout Shift"
-            },
-            {
-              "id": "total-blocking-time",
-              "score": 1,
-              "display": "10 ms",
-              "numericValue": 12.5,
-              "title": "Total Blocking Time"
-            },
-            {
-              "id": "first-contentful-paint",
-              "score": 0.84,
-              "display": "2.0 s",
-              "numericValue": 2016.5549999999998,
-              "title": "First Contentful Paint"
-            },
-            {
-              "id": "speed-index",
-              "score": 0.99,
-              "display": "2.0 s",
-              "numericValue": 2016.5549999999998,
-              "title": "Speed Index"
-            }
-          ],
-          "imageAudits": [
-            {
-              "id": "modern-image-formats",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Serve images in next-gen formats"
-            },
-            {
-              "id": "uses-responsive-images",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Properly size images"
-            },
-            {
-              "id": "uses-optimized-images",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Efficiently encode images"
-            },
-            {
-              "id": "efficient-animated-content",
-              "score": 1,
-              "display": "",
-              "numericValue": 0,
-              "title": "Use video formats for animated content"
-            }
-          ],
-          "a11yFailures": [],
-          "reportPath": "reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json",
-          "durationMs": 20393,
-          "lighthouseVersion": "12.8.2"
-        },
         {
           "variant": "desktop",
           "ok": true,
@@ -6951,6 +7031,87 @@
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__desktop.json",
           "durationMs": 13308,
           "lighthouseVersion": "12.8.2"
+        },
+        {
+          "variant": "mobile",
+          "ok": true,
+          "scores": {
+            "performance": 97,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": [
+            {
+              "id": "largest-contentful-paint",
+              "score": 0.96,
+              "display": "2.0 s",
+              "numericValue": 2043.031,
+              "title": "Largest Contentful Paint"
+            },
+            {
+              "id": "cumulative-layout-shift",
+              "score": 1,
+              "display": "0",
+              "numericValue": 0,
+              "title": "Cumulative Layout Shift"
+            },
+            {
+              "id": "total-blocking-time",
+              "score": 1,
+              "display": "10 ms",
+              "numericValue": 9,
+              "title": "Total Blocking Time"
+            },
+            {
+              "id": "first-contentful-paint",
+              "score": 0.85,
+              "display": "2.0 s",
+              "numericValue": 1971.031,
+              "title": "First Contentful Paint"
+            },
+            {
+              "id": "speed-index",
+              "score": 0.99,
+              "display": "2.0 s",
+              "numericValue": 1971.031,
+              "title": "Speed Index"
+            }
+          ],
+          "imageAudits": [
+            {
+              "id": "modern-image-formats",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Serve images in next-gen formats"
+            },
+            {
+              "id": "uses-responsive-images",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Properly size images"
+            },
+            {
+              "id": "uses-optimized-images",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Efficiently encode images"
+            },
+            {
+              "id": "efficient-animated-content",
+              "score": 1,
+              "display": "",
+              "numericValue": 0,
+              "title": "Use video formats for animated content"
+            }
+          ],
+          "a11yFailures": [],
+          "reportPath": "reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json",
+          "durationMs": 42687,
+          "lighthouseVersion": "12.8.2"
         }
       ],
       "repoChecks": {
@@ -6976,28 +7137,23 @@
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
-            "API_INVENTORY.md",
-            "ARCHITECTURE.md",
-            "DEPLOYMENT_REPORT.md",
-            "PRODUCTION_AUDIT.md",
-            "RESPONSIVE_TEST_REPORT.md",
-            "TEST_REPORT.md"
+            "frontend/scripts/responsive-audit.mjs"
           ],
-          "unreleasedCount": 38,
-          "deployedSha": "8db12da",
-          "repoSha": "87f836c",
-          "deployedAt": "2026-12-13T13:07:50.575Z",
+          "unreleasedCount": 1,
+          "deployedSha": "823baeb",
+          "repoSha": "f8b632d",
+          "deployedAt": "2026-12-13T15:05:41.297Z",
           "reason": "deployed build is behind main"
         },
         "security": {
           "ok": true,
           "headers": {
             "hsts": "max-age=63072000; includeSubDomains; preload",
-            "csp": null,
-            "contentTypeOptions": null,
-            "referrerPolicy": null,
-            "frameOptions": null,
-            "permissionsPolicy": null
+            "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+            "contentTypeOptions": "nosniff",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "frameOptions": "DENY",
+            "permissionsPolicy": "camera=(), microphone=(), geolocation=()"
           },
           "secrets": [],
           "notes": [],
@@ -7026,30 +7182,30 @@
           "source": "Soumyadeep143/langgraph-support-agent/TEST_REPORT.md",
           "url": "https://raw.githubusercontent.com/Soumyadeep143/langgraph-support-agent/main/TEST_REPORT.md",
           "counts": [
-            "135",
-            "135",
+            "148",
+            "148",
             "13",
             "13"
           ],
           "lines": [
-            "## Backend: 135 passed, 92.05% coverage",
-            "135 passed in 5.10s",
+            "## Backend: 148 passed, 92.07% coverage",
+            "148 passed in 6.06s",
             "## Browser suite: 13 passed, 1 skipped against production",
             "13 passed (16.9s)"
           ],
-          "chars": 5268
+          "chars": 5310
         }
       },
       "verdicts": {
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (45 ms); api health: 200 (84 ms)"
+          "evidence": "frontend: 200 (43 ms); api health: 200 (739 ms)"
         },
         "responsive": {
-          "value": "12/12 viewports clean",
-          "ok": true,
-          "evidence": "no overflow, clipped controls, overlaps or console errors at any configured viewport"
+          "value": "10/12 viewports clean",
+          "ok": false,
+          "evidence": "430x932: 1 overlap(s); 600x960: 1 overlap(s)"
         },
         "images": {
           "value": "no images",
@@ -7057,9 +7213,9 @@
           "evidence": "page renders no <img> elements"
         },
         "animations": {
-          "value": "15 animated elements, reduced-motion respected",
+          "value": "32 animated elements, reduced-motion respected",
           "ok": true,
-          "evidence": "running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce"
+          "evidence": "running animations at 1440x900: 18 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
           "value": "1/1 API checks pass",
@@ -7072,7 +7228,7 @@
           "evidence": "this harness runs from outside the repository and cannot see a project's test suite"
         },
         "performance": {
-          "value": "mobile 96 · desktop 96",
+          "value": "mobile 97 · desktop 96",
           "ok": null,
           "evidence": "Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__desktop.json"
         },
@@ -10129,18 +10285,18 @@
           "label": "frontend",
           "url": "https://agentguard-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 68,
+          "latencyMs": 69,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
-          "at": "2026-12-13T13:48:59.876Z",
+          "at": "2026-12-13T15:44:41.176Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:48:59.876Z",
+              "at": "2026-12-13T15:44:41.176Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 68,
+              "latencyMs": 69,
               "error": null
             }
           ],
@@ -10155,18 +10311,18 @@
           "label": "api health",
           "url": "https://agentguard-api-jokv.onrender.com/health",
           "status": 200,
-          "latencyMs": 81,
+          "latencyMs": 71,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-13T13:48:59.946Z",
+          "at": "2026-12-13T15:44:41.249Z",
           "attempts": [
             {
-              "at": "2026-12-13T13:48:59.946Z",
+              "at": "2026-12-13T15:44:41.249Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 81,
+              "latencyMs": 71,
               "error": null
             }
           ],
@@ -10179,7 +10335,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/agentguard",
-      "durationMs": 23098,
+      "durationMs": 23805,
       "viewports": [
         {
           "viewport": {
@@ -10191,7 +10347,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1731,
+          "durationMs": 1823,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__320x568.png",
           "screenshotOk": true,
@@ -10203,7 +10359,7 @@
           "interactiveCount": 11,
           "smallTargetCount": 0,
           "smallTargets": [],
-          "documentHeight": 568,
+          "documentHeight": 741,
           "h1": [
             "AgentGuard"
           ],
@@ -10235,7 +10391,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1756,
+          "durationMs": 1714,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__360x800.png",
           "screenshotOk": true,
@@ -10279,7 +10435,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1679,
+          "durationMs": 1710,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__375x812.png",
           "screenshotOk": true,
@@ -10323,7 +10479,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1696,
+          "durationMs": 1692,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__390x844.png",
           "screenshotOk": true,
@@ -10367,7 +10523,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1706,
+          "durationMs": 1722,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__430x932.png",
           "screenshotOk": true,
@@ -10411,7 +10567,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1689,
+          "durationMs": 1726,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__600x960.png",
           "screenshotOk": true,
@@ -10421,21 +10577,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 12,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "tabs__link",
-              "text": "API docs",
-              "rect": {
-                "left": 537,
-                "right": 586,
-                "top": 42,
-                "width": 49,
-                "height": 17
-              }
-            }
-          ],
+          "smallTargetCount": 0,
+          "smallTargets": [],
           "documentHeight": 960,
           "h1": [
             "AgentGuard"
@@ -10468,7 +10611,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1681,
+          "durationMs": 1761,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__768x1024.png",
           "screenshotOk": true,
@@ -10478,21 +10621,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 12,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "tabs__link",
-              "text": "API docs",
-              "rect": {
-                "left": 705,
-                "right": 754,
-                "top": 51,
-                "width": 49,
-                "height": 17
-              }
-            }
-          ],
+          "smallTargetCount": 0,
+          "smallTargets": [],
           "documentHeight": 1024,
           "h1": [
             "AgentGuard"
@@ -10525,7 +10655,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1737,
+          "durationMs": 1721,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1024x768.png",
           "screenshotOk": true,
@@ -10535,21 +10665,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 12,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "tabs__link",
-              "text": "API docs",
-              "rect": {
-                "left": 961,
-                "right": 1010,
-                "top": 51,
-                "width": 49,
-                "height": 17
-              }
-            }
-          ],
+          "smallTargetCount": 0,
+          "smallTargets": [],
           "documentHeight": 768,
           "h1": [
             "AgentGuard"
@@ -10582,7 +10699,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1731,
+          "durationMs": 1729,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1280x800.png",
           "screenshotOk": true,
@@ -10592,21 +10709,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 12,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "tabs__link",
-              "text": "API docs",
-              "rect": {
-                "left": 1217,
-                "right": 1266,
-                "top": 51,
-                "width": 49,
-                "height": 17
-              }
-            }
-          ],
+          "smallTargetCount": 0,
+          "smallTargets": [],
           "documentHeight": 800,
           "h1": [
             "AgentGuard"
@@ -10639,7 +10743,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1707,
+          "durationMs": 1827,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1366x768.png",
           "screenshotOk": true,
@@ -10649,21 +10753,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 12,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "tabs__link",
-              "text": "API docs",
-              "rect": {
-                "left": 1303,
-                "right": 1352,
-                "top": 51,
-                "width": 49,
-                "height": 17
-              }
-            }
-          ],
+          "smallTargetCount": 0,
+          "smallTargets": [],
           "documentHeight": 768,
           "h1": [
             "AgentGuard"
@@ -10696,7 +10787,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2112,
+          "durationMs": 2271,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1440x900.png",
           "screenshotOk": true,
@@ -10706,21 +10797,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 12,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "tabs__link",
-              "text": "API docs",
-              "rect": {
-                "left": 1377,
-                "right": 1426,
-                "top": 51,
-                "width": 49,
-                "height": 17
-              }
-            }
-          ],
+          "smallTargetCount": 0,
+          "smallTargets": [],
           "documentHeight": 900,
           "h1": [
             "AgentGuard"
@@ -10757,7 +10835,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1716,
+          "durationMs": 1719,
           "measuredUrl": "https://agentguard-soumyadeep.vercel.app/#analyze",
           "screenshot": "agentguard/agentguard__1920x1080.png",
           "screenshotOk": true,
@@ -10767,21 +10845,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 12,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "tabs__link",
-              "text": "API docs",
-              "rect": {
-                "left": 1857,
-                "right": 1906,
-                "top": 51,
-                "width": 49,
-                "height": 17
-              }
-            }
-          ],
+          "smallTargetCount": 0,
+          "smallTargets": [],
           "documentHeight": 1080,
           "h1": [
             "AgentGuard"
@@ -10818,45 +10883,45 @@
           "variant": "mobile",
           "ok": true,
           "scores": {
-            "performance": 92,
+            "performance": 91,
             "accessibility": 96,
-            "best-practices": 93,
+            "best-practices": 96,
             "seo": 91
           },
           "metrics": [
             {
               "id": "largest-contentful-paint",
-              "score": 0.83,
+              "score": 0.84,
               "display": "2.8 s",
-              "numericValue": 2790.9665,
+              "numericValue": 2759.5625,
               "title": "Largest Contentful Paint"
             },
             {
               "id": "cumulative-layout-shift",
-              "score": 0.88,
-              "display": "0.106",
-              "numericValue": 0.10597784133155691,
+              "score": 1,
+              "display": "0.001",
+              "numericValue": 0.001405054952644014,
               "title": "Cumulative Layout Shift"
             },
             {
               "id": "total-blocking-time",
               "score": 1,
-              "display": "30 ms",
-              "numericValue": 33,
+              "display": "0 ms",
+              "numericValue": 0,
               "title": "Total Blocking Time"
             },
             {
               "id": "first-contentful-paint",
-              "score": 0.95,
-              "display": "1.6 s",
-              "numericValue": 1569.7939999999999,
+              "score": 0.58,
+              "display": "2.8 s",
+              "numericValue": 2759.5625,
               "title": "First Contentful Paint"
             },
             {
               "id": "speed-index",
-              "score": 1,
-              "display": "1.6 s",
-              "numericValue": 1569.7939999999999,
+              "score": 0.96,
+              "display": "2.8 s",
+              "numericValue": 2759.5625,
               "title": "Speed Index"
             }
           ],
@@ -10898,7 +10963,7 @@
             }
           ],
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json",
-          "durationMs": 7197,
+          "durationMs": 6261,
           "lighthouseVersion": "12.8.2"
         }
       ],
@@ -10921,21 +10986,14 @@
           "total": 8
         },
         "commit": {
-          "status": "mismatch",
+          "status": "match",
           "docsOnly": false,
-          "unreleasedFiles": [
-            "backend/app/main.py",
-            "backend/app/middleware/headers.py",
-            "backend/app/routes/guard.py",
-            "backend/app/schemas.py",
-            "backend/app/security/api_keys.py",
-            "backend/tests/test_api.py"
-          ],
-          "unreleasedCount": 9,
-          "deployedSha": "af393ba",
-          "repoSha": "fc7ad53",
-          "deployedAt": "2026-12-13T13:08:39.966Z",
-          "reason": "deployed build is behind main"
+          "unreleasedFiles": [],
+          "unreleasedCount": 0,
+          "deployedSha": "d1d8dd1",
+          "repoSha": "d1d8dd1",
+          "deployedAt": "2026-12-13T14:48:04.131Z",
+          "reason": "deployed commit is the latest commit on main"
         },
         "security": {
           "ok": true,
@@ -10988,7 +11046,7 @@
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (68 ms); api health: 200 (81 ms)"
+          "evidence": "frontend: 200 (69 ms); api health: 200 (71 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -11016,7 +11074,7 @@
           "evidence": "this harness runs from outside the repository and cannot see a project's test suite"
         },
         "performance": {
-          "value": "mobile 92 · desktop –",
+          "value": "mobile 91 · desktop –",
           "ok": null,
           "evidence": "Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json, desktop report –"
         },
@@ -14209,14 +14267,16 @@
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
+            "DEPLOYMENT_REPORT.md",
+            "PRODUCTION_AUDIT.md",
+            "TEST_REPORT.md",
             "backend/app/config.py",
             "backend/app/images.py",
-            "backend/app/ingest.py",
-            "backend/tests/test_ingest_memory.py"
+            "backend/app/ingest.py"
           ],
-          "unreleasedCount": 4,
+          "unreleasedCount": 13,
           "deployedSha": "bd230ca",
-          "repoSha": "7d737f5",
+          "repoSha": "1d7671a",
           "deployedAt": "2026-12-13T14:01:07.596Z",
           "reason": "deployed build is behind main"
         },
@@ -14262,16 +14322,16 @@
           "source": "Soumyadeep143/news_ai/TEST_REPORT.md",
           "url": "https://raw.githubusercontent.com/Soumyadeep143/news_ai/main/TEST_REPORT.md",
           "counts": [
-            "21",
+            "25",
             "33",
             "12"
           ],
           "lines": [
-            "21 passed, 3 warnings in 0.25s",
+            "25 passed, 3 warnings in 0.63s",
             "33 passed — 21 layout and workflow tests plus 12 console/failed-request tests",
             "viewport on the coverage ordering. `npx playwright test tests/console.spec.ts --reporter=line` → 12 passed"
           ],
-          "chars": 2502
+          "chars": 3011
         }
       },
       "verdicts": {
@@ -16565,16 +16625,16 @@
           "status": "mismatch",
           "docsOnly": false,
           "unreleasedFiles": [
+            ".env.example",
             "DEPLOYMENT_REPORT.md",
             "PRODUCTION_AUDIT.md",
             "RESPONSIVE_TEST_REPORT.md",
             "ROADMAP.md",
-            "SECURITY_REVIEW.md",
-            "TEST_REPORT.md"
+            "SECURITY_REVIEW.md"
           ],
-          "unreleasedCount": 34,
+          "unreleasedCount": 47,
           "deployedSha": "e5eeae8",
-          "repoSha": "edd0ca0",
+          "repoSha": "3e11d2a",
           "deployedAt": "2026-12-13T13:43:48.703Z",
           "reason": "deployed build is behind main"
         },
@@ -16635,7 +16695,7 @@
             "Tests 16 passed (16)",
             "Test Files 4 passed (4)"
           ],
-          "chars": 14739
+          "chars": 22163
         }
       },
       "verdicts": {

@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-13T14:28:06.506Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-13T15:46:11.410Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -8,18 +8,18 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 
 | Status | Count |
 | --- | --- |
-| VERIFIED | 4 |
-| TESTING | 7 |
+| VERIFIED | 3 |
+| TESTING | 8 |
 
 | Project | Status | Functionality | API | Responsive | Console | Perf (m/d) | A11y (m/d) | Why |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 81/98 | 95/93 | 1/12 viewports with faults (390x844) |
+| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | **TESTING** | pass | pass | 0/12 clean | errors | 79/98 | 95/93 | 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport |
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | **TESTING** | pass | pass | 7/12 clean | clean | 82/96 | 100/100 | 5/12 viewports with faults (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080) |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 81/86 | 96/96 | 1/12 viewports with faults (1024x768) |
-| [LangGraph Console](https://langgraph-support.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 96/96 | 100/100 | all gates pass on this run |
+| [LangGraph Console](https://langgraph-support.vercel.app) | **TESTING** | pass | pass | 10/12 clean | clean | 97/96 | 100/100 | 2/12 viewports with faults (430x932, 600x960) |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | **VERIFIED** | pass | not measured | 12/12 clean | clean | 99/100 | 100/100 | all gates pass on this run |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 86/– | 94/– | all gates pass on this run |
-| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 92/– | 96/– | all gates pass on this run |
+| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 91/– | 96/– | all gates pass on this run |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | **TESTING** | pass | pass | 9/12 clean | clean | 91/– | 96/– | 3/12 viewports with faults (320x568, 360x800, 375x812) |
 | [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 6/12 clean | errors | 80/– | 96/– | 6/12 viewports with faults (375x812, 390x844, 430x932, 1280x800, 1366x768, 1440x900); console errors on at least one viewport; oversized images |
 | [TeamOS](https://teamos-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 0/12 clean | clean | 95/– | 100/– | 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080) |
@@ -31,10 +31,21 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 
 URL https://prodintel-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/prodintel-analyst`
 
-- Reason: 1/12 viewports with faults (390x844)
-- Endpoint frontend: https://prodintel-soumyadeep.vercel.app -> 200 in 62 ms
-- Endpoint api health: https://prodintel-analyst.onrender.com/health -> 200 in 1488 ms
-- 390x844: 1 overlap(s) (prodintel-analyst/prodintel-analyst__390x844.png)
+- Reason: 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport
+- Endpoint frontend: https://prodintel-soumyadeep.vercel.app -> 200 in 42 ms
+- Endpoint api health: https://prodintel-analyst.onrender.com/health -> 200 in 1524 ms
+- 320x568: 2 console error(s) (prodintel-analyst/prodintel-analyst__320x568.png)
+- 360x800: 2 console error(s) (prodintel-analyst/prodintel-analyst__360x800.png)
+- 375x812: 2 console error(s) (prodintel-analyst/prodintel-analyst__375x812.png)
+- 390x844: 2 console error(s) (prodintel-analyst/prodintel-analyst__390x844.png)
+- 430x932: 2 console error(s) (prodintel-analyst/prodintel-analyst__430x932.png)
+- 600x960: 2 console error(s) (prodintel-analyst/prodintel-analyst__600x960.png)
+- 768x1024: 2 console error(s) (prodintel-analyst/prodintel-analyst__768x1024.png)
+- 1024x768: 2 console error(s) (prodintel-analyst/prodintel-analyst__1024x768.png)
+- 1280x800: 2 console error(s) (prodintel-analyst/prodintel-analyst__1280x800.png)
+- 1366x768: 2 console error(s) (prodintel-analyst/prodintel-analyst__1366x768.png)
+- 1440x900: 2 console error(s) (prodintel-analyst/prodintel-analyst__1440x900.png)
+- 1920x1080: 2 console error(s) (prodintel-analyst/prodintel-analyst__1920x1080.png)
 - Internal links: 0 checked, 0 dead
 
 ### Asteroid 3D — TESTING
@@ -62,13 +73,15 @@ URL https://ecovision-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 - 1024x768: 1 overlap(s) (ecovision/ecovision__1024x768.png)
 - Internal links: 1 checked, 1 dead
 
-### LangGraph Console — VERIFIED
+### LangGraph Console — TESTING
 
 URL https://langgraph-support.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/langgraph-support-agent`
 
-- Reason: all gates pass on this run
-- Endpoint frontend: https://langgraph-support.vercel.app -> 200 in 45 ms
-- Endpoint api health: https://langgraph-support-agent.onrender.com/health -> 200 in 84 ms
+- Reason: 2/12 viewports with faults (430x932, 600x960)
+- Endpoint frontend: https://langgraph-support.vercel.app -> 200 in 43 ms
+- Endpoint api health: https://langgraph-support-agent.onrender.com/health -> 200 in 739 ms
+- 430x932: 1 overlap(s) (langgraph-support-agent/langgraph-support-agent__430x932.png)
+- 600x960: 1 overlap(s) (langgraph-support-agent/langgraph-support-agent__600x960.png)
 - Internal links: 0 checked, 0 dead
 
 ### StaySense — VERIFIED
@@ -93,8 +106,8 @@ URL https://rag-evidence.vercel.app · screenshots `reports/2026-12-13T19-05-00/
 URL https://agentguard-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/agentguard`
 
 - Reason: all gates pass on this run
-- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 68 ms
-- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 81 ms
+- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 69 ms
+- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 71 ms
 - Internal links: 0 checked, 0 dead
 
 ### SkillSnap — TESTING
