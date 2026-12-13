@@ -133,7 +133,14 @@ async function main() {
   const results = merged;
 
   if (args.checksOnly) {
-    const targets = (previous?.projects ?? []).filter((project) => !args.only || args.only.includes(project.id));
+    const targets = (previous?.projects ?? [])
+      .filter((project) => !args.only || args.only.includes(project.id))
+      .map((project) => {
+        // Projects stored by an earlier run may predate config fields; take the
+        // current repo mapping from config rather than the stale snapshot.
+        const current = config.projects.find((entry) => entry.id === project.id) ?? {};
+        return { ...project, repo: current.repo ?? project.repo, vercelProject: current.vercelProject ?? project.vercelProject };
+      });
     for (const project of targets) {
       console.log(`[qa] ${project.id}: repo + security checks`);
       project.repoChecks = await runRepoChecks(project);
