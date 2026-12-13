@@ -1,20 +1,20 @@
 # Site QA tracker
 
-Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-13T13:53:12.503Z
+Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-13T14:27:20.557Z
 
 Every cell is a measurement from this run. A cell that could not be measured says "not measured" rather than guessing. Screenshots are in `shots/`.
 
 | Project | Functionality preserved | Responsive | Images optimised | Animations | Backend verified | Tests | Performance | Accessibility | Production verified | Evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 11/12 viewports clean ❌ | no images | 27 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 81 · desktop 98 | mobile 95 · desktop 93 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/prodintel-analyst) · [json](#prodintel-analyst) |
-| [Asteroid 3D](https://asteroid-3d.vercel.app) | 2/2 checks pass ✅ | 7/12 viewports clean ❌ | no images | 45 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 76 · desktop 96 | mobile 91 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab) · [json](#asteroid-orbit-lab) |
+| [Asteroid 3D](https://asteroid-3d.vercel.app) | 2/2 checks pass ✅ | 7/12 viewports clean ❌ | no images | 45 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 82 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab) · [json](#asteroid-orbit-lab) |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 11/12 viewports clean ❌ | 6 images, 0 oversized ✅ | 259 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 81 · desktop 86 | mobile 96 · desktop 96 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/ecovision) · [json](#ecovision) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 15 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 96 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/langgraph-support-agent) · [json](#langgraph-support-agent) |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 12/12 viewports clean ✅ | 5 images, 0 oversized ✅ | 6 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 99 · desktop 100 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/staysense-ai) · [json](#staysense-ai) |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 86 · desktop – | mobile 94 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/rag-evidence) · [json](#rag-evidence) |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 92 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/agentguard) · [json](#agentguard) |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 9/12 viewports clean ❌ | no images | 5 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 91 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/skillsnap) · [json](#skillsnap) |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 5/12 viewports clean ❌ | 24 images, 2 oversized ❌ | 32 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 80 · desktop – | mobile 96 · desktop – | failed ❌ | [shots](reports/2026-12-13T19-05-00/shots/ai-news-dashboard) · [json](#ai-news-dashboard) |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 6/12 viewports clean ❌ | 23 images, 2 oversized ❌ | 30 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 80 · desktop – | mobile 96 · desktop – | failed ❌ | [shots](reports/2026-12-13T19-05-00/shots/ai-news-dashboard) · [json](#ai-news-dashboard) |
 | [TeamOS](https://teamos-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 0/12 viewports clean ❌ | 10 images, 0 oversized ✅ | 59 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 95 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/teamos) · [json](#teamos) |
 | [Portfolio](https://soumyadev-eosin.vercel.app) | 1/1 checks pass ✅ | 11/12 viewports clean ❌ | 6 images, 5 oversized ❌ | 670 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 71 · desktop – | mobile 97 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/portfolio) · [json](#portfolio) |
 
@@ -48,24 +48,24 @@ URL: https://asteroid-3d.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (49 ms); api health: 200 (68 ms) |
-| Responsive | FAIL 7/12 viewports clean | 1024x768: 5 clipped control(s), 3 overlap(s); 1280x800: 3 clipped control(s), 3 overlap(s); 1366x768: 3 clipped control(s), 3 overlap(s); 1440x900: 2 clipped control(s), 3 overlap(s); 1920x1080: 3 overlap(s) |
+| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (35 ms); api health: 200 (45 ms) |
+| Responsive | FAIL 7/12 viewports clean | 1024x768: 6 clipped control(s), 3 overlap(s); 1280x800: 4 clipped control(s), 3 overlap(s); 1366x768: 3 clipped control(s), 3 overlap(s); 1440x900: 3 clipped control(s), 3 overlap(s); 1920x1080: 3 overlap(s) |
 | Images optimised | n/a no images | page renders no <img> elements |
 | Animations | PASS 45 animated elements, reduced-motion respected | running animations at 1440x900: 1 default, 0 with prefers-reduced-motion: reduce |
 | Backend verified | PASS 1/1 API checks pass | https://asteroid-3d-api.onrender.com/health -> 200 |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
-| Performance | n/a mobile 76 · desktop 96 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__desktop.json |
-| Accessibility | n/a mobile 91 · desktop 100 | failing audits (mobile): button-name, color-contrast |
+| Performance | n/a mobile 82 · desktop 96 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__desktop.json |
+| Accessibility | n/a mobile 100 · desktop 100 | failing audits (mobile): label-content-name-mismatch |
 | Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead |
 
 Links: 0 discovered, 0 checked, 0 dead.
 
 Failing viewports:
 
-- `1024x768` — 5 clipped control(s), 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1024x768.png`
-- `1280x800` — 3 clipped control(s), 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1280x800.png`
+- `1024x768` — 6 clipped control(s), 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1024x768.png`
+- `1280x800` — 4 clipped control(s), 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1280x800.png`
 - `1366x768` — 3 clipped control(s), 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1366x768.png`
-- `1440x900` — 2 clipped control(s), 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1440x900.png`
+- `1440x900` — 3 clipped control(s), 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1440x900.png`
 - `1920x1080` — 3 overlap(s) · screenshot `asteroid-orbit-lab/asteroid-orbit-lab__1920x1080.png`
 
 ### EcoVision
@@ -192,27 +192,26 @@ URL: https://ai-news-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (106 ms) |
-| Responsive | FAIL 5/12 viewports clean | 375x812: 1 console error(s); 768x1024: 1 console error(s); 1024x768: 1 console error(s); 1280x800: 1 console error(s); 1366x768: 1 console error(s); 1440x900: 3 console error(s); 1920x1080: 1 console error(s) |
-| Images optimised | FAIL 24 images, 2 oversized | formats: image/webp, image/avif; oversized = natural width more than 2.2x displayed width |
-| Animations | PASS 32 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
+| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (66 ms) |
+| Responsive | FAIL 6/12 viewports clean | 375x812: 1 console error(s); 390x844: 1 console error(s); 430x932: 1 console error(s); 1280x800: 1 console error(s); 1366x768: 2 console error(s); 1440x900: 2 console error(s) |
+| Images optimised | FAIL 23 images, 2 oversized | formats: image/webp, image/avif, image/jpeg; oversized = natural width more than 2.2x displayed width |
+| Animations | PASS 30 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
 | Backend verified | n/a not measured | no API endpoint configured for this project |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
 | Performance | n/a mobile 80 · desktop – | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json, desktop report – |
-| Accessibility | n/a mobile 96 · desktop – | failing audits (mobile): link-in-text-block |
-| Production verified | FAIL failed | frontend at 1440x900: HTTP 200 · console errors: 3 · no API configured · internal links: 0/30 dead |
+| Accessibility | n/a mobile 96 · desktop – | failing audits (mobile): label-content-name-mismatch, link-in-text-block |
+| Production verified | FAIL failed | frontend at 1440x900: HTTP 200 · console errors: 2 · no API configured · internal links: 0/30 dead |
 
 Links: 37 discovered, 30 checked, 0 dead.
 
 Failing viewports:
 
 - `375x812` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__375x812.png`
-- `768x1024` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__768x1024.png`
-- `1024x768` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__1024x768.png`
+- `390x844` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__390x844.png`
+- `430x932` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__430x932.png`
 - `1280x800` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__1280x800.png`
-- `1366x768` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__1366x768.png`
-- `1440x900` — 3 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__1440x900.png`
-- `1920x1080` — 1 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__1920x1080.png`
+- `1366x768` — 2 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__1366x768.png`
+- `1440x900` — 2 console error(s) · screenshot `ai-news-dashboard/ai-news-dashboard__1440x900.png`
 
 ### TeamOS
 

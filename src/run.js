@@ -23,6 +23,7 @@ function parseArgs(argv) {
     else if (arg === "--checks-only") args.checksOnly = true;
     else if (arg === "--responsive-only") args.responsiveOnly = true;
     else if (arg === "--endpoints-only") args.endpointsOnly = true;
+    else if (arg === "--refresh-lighthouse") args.refreshLighthouse = true;
     else if (arg === "--variants") args.variants = (argv[++i] ?? "").split(",").map((value) => value.trim()).filter(Boolean);
   }
   return args;
@@ -194,11 +195,12 @@ async function main() {
     try {
       const variants = args.variants ?? ["mobile", "desktop"];
       const lighthouseTargets = (args.lighthouseOnly ? results : fresh)
-        .filter((project) => variants.some((variant) => !(project.lighthouse ?? []).some((run) => run.variant === variant)))
+        .filter((project) => args.refreshLighthouse || variants.some((variant) => !(project.lighthouse ?? []).some((run) => run.variant === variant)))
         .filter((project) => !args.only || args.only.includes(project.id));
       for (const project of lighthouseTargets) {
         for (const variant of variants) {
-          if ((project.lighthouse ?? []).some((run) => run.variant === variant && run.ok)) continue;
+          if (!args.refreshLighthouse && (project.lighthouse ?? []).some((run) => run.variant === variant && run.ok)) continue;
+          if (args.refreshLighthouse) project.lighthouse = (project.lighthouse ?? []).filter((run) => run.variant !== variant);
           console.log(`[qa] ${project.id}: lighthouse ${variant}`);
           const lhDir = path.join(outDir, "lighthouse", project.id);
           fs.mkdirSync(lhDir, { recursive: true });

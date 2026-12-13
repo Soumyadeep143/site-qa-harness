@@ -1,6 +1,6 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-13T13:53:12.497Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-13T14:27:20.550Z · 11 projects · 12 viewports
 
 Built from measurements taken by the QA harness, not from what each project reports about itself.
 
@@ -30,16 +30,16 @@ Every viewport is judged once per assertion, so a project can be clean on overfl
 
 | Project | Status | Blocker class | P0 | P1 | P2 | API | Security | Overflow | Console | Requests | Targets | Responsive | Tests | Tests (claimed) | Deployment | Live build | Docs | Self-report vs measurement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | not measured | not measured | not measured | VERIFIED | TESTING | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 5, 6 | BLOCKED | 6a93a1f live / 638603d main | 5/8 | no verification claim found |
-| [Asteroid 3D](https://asteroid-3d.vercel.app) | BLOCKED | behind main + measured faults | not measured | not measured | not measured | VERIFIED | VERIFIED | 7/12 | 12/12 (0 errors) | 12/12 (0 failed) | 7/12 | TESTING | not measured | CLAIMED 3, 19 | BLOCKED | 328d949 live / 3773375 main | 4/8 | repo claims VERIFIED; harness disagrees |
-| [EcoVision](https://ecovision-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | TESTING | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 18 | BLOCKED | 1699100 live / b7867a0 main | 8/8 | repo claims VERIFIED; harness disagrees |
-| [LangGraph Console](https://langgraph-support.vercel.app) | BLOCKED | behind main + measured faults | not measured | not measured | not measured | VERIFIED | TESTING | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 135, 135 | BLOCKED | 8db12da live / 7221f83 main | 5/8 | no verification claim found |
+| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | TESTING | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 5, 6 | BLOCKED | 6a93a1f live / ad7fbaf main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [Asteroid 3D](https://asteroid-3d.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 7/12 | 12/12 (0 errors) | 12/12 (0 failed) | 7/12 | TESTING | not measured | CLAIMED 3, 19 | BLOCKED | f08289a live / 5559743 main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [EcoVision](https://ecovision-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | TESTING | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 18 | BLOCKED | 1699100 live / 19799da main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [LangGraph Console](https://langgraph-support.vercel.app) | BLOCKED | behind main + measured faults | not measured | not measured | not measured | VERIFIED | TESTING | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 135, 135 | BLOCKED | 8db12da live / 0c5dfd4 main | 5/8 | no verification claim found |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 16, 9 | VERIFIED | 333e98f live / 333e98f main | 8/8 | no verification claim found |
-| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | BLOCKED | behind main + measured faults | not measured | not measured | not measured | VERIFIED | TESTING | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 19, 16 | BLOCKED | 4572517 live / 60b4b14 main | 4/8 | no verification claim found |
-| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 5/12 | VERIFIED | not measured | CLAIMED 24, 19 | BLOCKED | af393ba live / db2f82f main | 8/8 | no verification claim found |
-| [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | TESTING | 9/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 39, 39 | VERIFIED | 388b9ec live / a29e9fd main | 8/8 | repo claims VERIFIED; harness disagrees |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | not measured | TESTING | 12/12 | 5/12 (9 errors) | 5/12 (9 failed) | 0/12 | TESTING | not measured | CLAIMED 21, 21 | BLOCKED | 3bd7db7 live / 2ff0169 main | 5/8 | repo claims VERIFIED; harness disagrees |
-| [TeamOS](https://teamos-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | not measured | TESTING | 0/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 63, 2 | BLOCKED | e5eeae8 live / d69b362 main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | BLOCKED | behind main + measured faults | not measured | not measured | not measured | VERIFIED | TESTING | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 19, 16 | BLOCKED | 4572517 live / 36956f8 main | 4/8 | no verification claim found |
+| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 5/12 | VERIFIED | not measured | CLAIMED 24, 19 | BLOCKED | af393ba live / fc7ad53 main | 8/8 | no verification claim found |
+| [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | TESTING | 9/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 39, 39 | BLOCKED | 388b9ec live / 2d28a20 main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 6/12 (8 errors) | 6/12 (8 failed) | 0/12 | TESTING | not measured | CLAIMED 21, 33 | BLOCKED | bd230ca live / 7d737f5 main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [TeamOS](https://teamos-soumyadeep.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | not measured | TESTING | 0/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 63, 2 | BLOCKED | e5eeae8 live / edd0ca0 main | 8/8 | repo claims VERIFIED; harness disagrees |
 
 ## Measured separately
 
@@ -51,7 +51,7 @@ Not one of the ten tracked projects, measured with the same harness and the same
 
 ## Account-level blockers
 
-- **Vercel deployment cap** — the free plan allows 100 deployments per account per day. Measured in the last 24 hours: **100 of 100**, so the cap is used up. The oldest deployment still inside the window was created at 2026-12-13T10:38:15.480Z, so the first slot frees 24 hours after that, at 2026-12-14T10:38:15.480Z. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.
+- **Vercel deployment cap** — the free plan allows 100 deployments per account per day. Measured in the last 24 hours: **100 of 100**, so the cap is used up. The oldest deployment still inside the window was created at 2026-12-13T11:10:49.355Z, so the first slot frees 24 hours after that, at 2026-12-14T11:10:49.355Z. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.
 
 ## Prerender standard
 
@@ -89,14 +89,14 @@ A number measured against a local static server is a local floor, not a producti
 | Project | Rendering | Mobile performance | LCP | CLS | Raw Lighthouse report |
 | --- | --- | --- | --- | --- | --- |
 | ProdIntel Analyst | client-rendered SPA | 81 | 3.16 s | 0.081 | `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json` |
-| Asteroid 3D | client-rendered SPA | 76 | 3.64 s | 0.082 | `reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json` |
+| Asteroid 3D | client-rendered SPA | 82 | 3.44 s | 0.187 | `reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json` |
 | EcoVision | client-rendered SPA | 81 | 1.71 s | 0.125 | `reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json` |
 | LangGraph Console | client-rendered SPA | 96 | 2.09 s | 0.084 | `reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json` |
 | StaySense | client-rendered SPA | 99 | 1.99 s | 0.017 | `reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__mobile.json` |
 | RAG Evidence Dashboard | client-rendered SPA | 86 | 3.00 s | 0.099 | `reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json` |
 | AgentGuard | client-rendered SPA | 92 | 2.79 s | 0.106 | `reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json` |
 | SkillSnap | client-rendered SPA | 91 | 2.79 s | 0.040 | `reports/2026-12-13T19-05-00/lighthouse/skillsnap/lighthouse__mobile.json` |
-| AI News Dashboard | client-rendered SPA | 80 | 3.93 s | 0.000 | `reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json` |
+| AI News Dashboard | client-rendered SPA | 80 | 3.88 s | 0.000 | `reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json` |
 | TeamOS | client-rendered SPA | 95 | 1.94 s | 0.125 | `reports/2026-12-13T19-05-00/lighthouse/teamos/lighthouse__mobile.json` |
 | Portfolio | prerendered/static | 71 | 2.95 s | 0.036 | `reports/2026-12-13T19-05-00/lighthouse/portfolio/lighthouse__mobile.json` |
 
@@ -117,9 +117,9 @@ URL https://prodintel-soumyadeep.vercel.app · repo Soumyadeep143/ProdIntel-Anal
 - **Responsive** (TESTING): 11/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 5, 6): read from Soumyadeep143/ProdIntel-Analyst/TEST_REPORT.md: ✓ tests/markdown.test.jsx (5 tests) / ✓ tests/format.test.js (6 tests) / ✓ tests/api.test.js (3 tests) / Test Files 3 passed (3)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 6a93a1f, main 638603d); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
-- **Docs** (not measured): 5/8 required documents present; missing PRODUCT_REQUIREMENTS.md, SECURITY_REVIEW.md, ROADMAP.md
-- **Blocker class**: behind main + measured faults
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 6a93a1f, main ad7fbaf); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Docs** (not measured): 8/8 required documents present
+- **Blocker class**: behind main + measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 187 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 81, LCP 3.2 s; raw report `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json`
 - **Links**: 0 checked, 0 dead
@@ -137,11 +137,11 @@ URL https://asteroid-3d.vercel.app · repo Soumyadeep143/asteroid-3d-system · s
 - **Responsive** (TESTING): 7/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 3, 19): read from Soumyadeep143/asteroid-3d-system/TEST_REPORT.md: Test Suites: 3 passed, 3 total / Tests: 19 passed, 19 total / - `kepler.test.js` (7 tests, pre-existing) — Kepler solver, circular orbit radius, perihelion / - `orbit.test.js` (8 tests, added in this pass) — `orbitShape` derives b, c and both apsides;
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 328d949, main 3773375); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
-- **Docs** (not measured): 4/8 required documents present; missing PRODUCT_REQUIREMENTS.md, ARCHITECTURE.md, SECURITY_REVIEW.md, ROADMAP.md
+- **Deployment** (BLOCKED): deployed build is behind main (deployed f08289a, main 5559743); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Docs** (not measured): 8/8 required documents present
 - **Blocker class**: behind main + measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 134 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
-- **Mobile Lighthouse**: performance 76, LCP 3.6 s; raw report `reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json`
+- **Mobile Lighthouse**: performance 82, LCP 3.4 s; raw report `reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json`
 - **Links**: 0 checked, 0 dead
 
 ### EcoVision
@@ -157,7 +157,7 @@ URL https://ecovision-soumyadeep.vercel.app · repo Soumyadeep143/ECO_VISION · 
 - **Responsive** (TESTING): 11/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 18): read from Soumyadeep143/ECO_VISION/TEST_REPORT.md: 18 passed in 2.07s
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 1699100, main b7867a0); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 1699100, main 19799da); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 8/8 required documents present
 - **Blocker class**: behind main + measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 176 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
@@ -177,7 +177,7 @@ URL https://langgraph-support.vercel.app · repo Soumyadeep143/langgraph-support
 - **Responsive** (VERIFIED): 12/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 135, 135): read from Soumyadeep143/langgraph-support-agent/TEST_REPORT.md: ## Backend: 135 passed, 92.05% coverage / 135 passed in 5.10s / ## Browser suite: 13 passed, 1 skipped against production / 13 passed (16.9s)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 8db12da, main 7221f83); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 8db12da, main 0c5dfd4); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 5/8 required documents present; missing PRODUCT_REQUIREMENTS.md, SECURITY_REVIEW.md, ROADMAP.md
 - **Blocker class**: behind main + measured faults
 - **Rendering**: client-rendered SPA — 58 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
@@ -217,7 +217,7 @@ URL https://rag-evidence.vercel.app · repo Soumyadeep143/rag-evidence-dashboard
 - **Responsive** (VERIFIED): 12/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 19, 16): read from Soumyadeep143/rag-evidence-dashboard/TEST_REPORT.md: 19 passed in 50.74s
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 4572517, main 60b4b14); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 4572517, main 36956f8); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 4/8 required documents present; missing PRODUCT_REQUIREMENTS.md, ARCHITECTURE.md, SECURITY_REVIEW.md, ROADMAP.md
 - **Blocker class**: behind main + measured faults
 - **Rendering**: client-rendered SPA — 28 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
@@ -237,7 +237,7 @@ URL https://agentguard-soumyadeep.vercel.app · repo Soumyadeep143/agentguard-gu
 - **Responsive** (VERIFIED): 12/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 24, 19): read from Soumyadeep143/agentguard-guardrails/TEST_REPORT.md: 24 passed, 2 warnings in 2.95s / What the 19 tests assert:
-- **Deployment** (BLOCKED): deployed build is behind main (deployed af393ba, main db2f82f); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed af393ba, main fc7ad53); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 8/8 required documents present
 - **Blocker class**: behind main + measured faults
 - **Rendering**: client-rendered SPA — 86 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
@@ -257,9 +257,9 @@ URL https://skillsnap-soumyadeep.vercel.app · repo Soumyadeep143/SkillSnap · s
 - **Responsive** (TESTING): 9/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 39, 39): read from Soumyadeep143/SkillSnap/TEST_REPORT.md: 39 passed in 1.00s / 39 tests, up from 21 at the baseline. Nothing was removed or skipped. What the / 26 passed (36.1s) / 26 passed (36.1s)
-- **Deployment** (VERIFIED): deployed commit is the last code commit; main is ahead by 3 documentation-only file(s) (deployed 388b9ec, main a29e9fd)
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 388b9ec, main 2d28a20); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 8/8 required documents present
-- **Blocker class**: measured faults; the repository carries a VERIFIED claim of its own
+- **Blocker class**: behind main + measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 290 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 91, LCP 2.8 s; raw report `reports/2026-12-13T19-05-00/lighthouse/skillsnap/lighthouse__mobile.json`
 - **Links**: 0 checked, 0 dead
@@ -269,16 +269,16 @@ URL https://skillsnap-soumyadeep.vercel.app · repo Soumyadeep143/SkillSnap · s
 URL https://ai-news-soumyadeep.vercel.app · repo Soumyadeep143/news_ai · screenshots `reports/2026-12-13T19-05-00/shots/ai-news-dashboard`
 
 - **API** (not measured): no API endpoint configured
-- **Security** (TESTING): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
+- **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: yes; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
-- **Console** (5/12 (9 errors)): 9 console and page errors across 7 viewports (375x812, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Requests** (5/12 (9 failed)): 0 failed requests and 9 HTTP 4xx/5xx responses across 7 viewports (375x812, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Targets** (0/12): 118 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Responsive** (TESTING): 12/12 overflow-clean, 5/12 console-clean, 5/12 request-clean
+- **Console** (6/12 (8 errors)): 8 console and page errors across 6 viewports (375x812, 390x844, 430x932, 1280x800, 1366x768, 1440x900)
+- **Requests** (6/12 (8 failed)): 0 failed requests and 8 HTTP 4xx/5xx responses across 6 viewports (375x812, 390x844, 430x932, 1280x800, 1366x768, 1440x900)
+- **Targets** (0/12): 41 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Responsive** (TESTING): 12/12 overflow-clean, 6/12 console-clean, 6/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
-- **Tests (claimed)** (CLAIMED 21, 21): read from Soumyadeep143/news_ai/TEST_REPORT.md: 21 passed, 3 warnings in 0.25s / 21 passed (31.7s)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 3bd7db7, main 2ff0169); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
-- **Docs** (not measured): 5/8 required documents present; missing PRODUCT_REQUIREMENTS.md, ARCHITECTURE.md, SECURITY_REVIEW.md
+- **Tests (claimed)** (CLAIMED 21, 33): read from Soumyadeep143/news_ai/TEST_REPORT.md: 21 passed, 3 warnings in 0.25s / 33 passed — 21 layout and workflow tests plus 12 console/failed-request tests / viewport on the coverage ordering. `npx playwright test tests/console.spec.ts --reporter=line` → 12 passed
+- **Deployment** (BLOCKED): deployed build is behind main (deployed bd230ca, main 7d737f5); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Docs** (not measured): 8/8 required documents present
 - **Blocker class**: behind main + measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 36 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 80, LCP 3.9 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json`
@@ -297,7 +297,7 @@ URL https://teamos-soumyadeep.vercel.app · repo Soumyadeep143/TeamOS · screens
 - **Responsive** (TESTING): 0/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 63, 2): read from Soumyadeep143/TeamOS/TEST_REPORT.md: 63 passed, 14 warnings in 0.89s / Test Files 2 passed (2) / Tests 16 passed (16) / Test Files 4 passed (4)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed e5eeae8, main d69b362); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed e5eeae8, main edd0ca0); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 8/8 required documents present
 - **Blocker class**: behind main + measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 73 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs

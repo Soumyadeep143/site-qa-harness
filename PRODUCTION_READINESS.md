@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-13T13:53:12.497Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-13T14:27:20.550Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -14,14 +14,14 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 | Project | Status | Functionality | API | Responsive | Console | Perf (m/d) | A11y (m/d) | Why |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 81/98 | 95/93 | 1/12 viewports with faults (390x844) |
-| [Asteroid 3D](https://asteroid-3d.vercel.app) | **TESTING** | pass | pass | 7/12 clean | clean | 76/96 | 91/100 | 5/12 viewports with faults (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080) |
+| [Asteroid 3D](https://asteroid-3d.vercel.app) | **TESTING** | pass | pass | 7/12 clean | clean | 82/96 | 100/100 | 5/12 viewports with faults (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080) |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 81/86 | 96/96 | 1/12 viewports with faults (1024x768) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 96/96 | 100/100 | all gates pass on this run |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | **VERIFIED** | pass | not measured | 12/12 clean | clean | 99/100 | 100/100 | all gates pass on this run |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 86/– | 94/– | all gates pass on this run |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 92/– | 96/– | all gates pass on this run |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | **TESTING** | pass | pass | 9/12 clean | clean | 91/– | 96/– | 3/12 viewports with faults (320x568, 360x800, 375x812) |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 5/12 clean | errors | 80/– | 96/– | 7/12 viewports with faults (375x812, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport; oversized images |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 6/12 clean | errors | 80/– | 96/– | 6/12 viewports with faults (375x812, 390x844, 430x932, 1280x800, 1366x768, 1440x900); console errors on at least one viewport; oversized images |
 | [TeamOS](https://teamos-soumyadeep.vercel.app) | **TESTING** | pass | not measured | 0/12 clean | clean | 95/– | 100/– | 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080) |
 | [Portfolio](https://soumyadev-eosin.vercel.app) | **TESTING** | pass | not measured | 11/12 clean | clean | 71/– | 97/– | 1/12 viewports with faults (768x1024); oversized images |
 
@@ -42,12 +42,12 @@ URL https://prodintel-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 URL https://asteroid-3d.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab`
 
 - Reason: 5/12 viewports with faults (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- Endpoint frontend: https://asteroid-3d.vercel.app -> 200 in 49 ms
-- Endpoint api health: https://asteroid-3d-api.onrender.com/health -> 200 in 68 ms
-- 1024x768: 5 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1024x768.png)
-- 1280x800: 3 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1280x800.png)
+- Endpoint frontend: https://asteroid-3d.vercel.app -> 200 in 35 ms
+- Endpoint api health: https://asteroid-3d-api.onrender.com/health -> 200 in 45 ms
+- 1024x768: 6 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1024x768.png)
+- 1280x800: 4 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1280x800.png)
 - 1366x768: 3 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1366x768.png)
-- 1440x900: 2 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1440x900.png)
+- 1440x900: 3 clipped control(s), 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1440x900.png)
 - 1920x1080: 3 overlap(s) (asteroid-orbit-lab/asteroid-orbit-lab__1920x1080.png)
 - Internal links: 0 checked, 0 dead
 
@@ -114,15 +114,14 @@ URL https://skillsnap-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 
 URL https://ai-news-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/ai-news-dashboard`
 
-- Reason: 7/12 viewports with faults (375x812, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport; oversized images
-- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 106 ms
+- Reason: 6/12 viewports with faults (375x812, 390x844, 430x932, 1280x800, 1366x768, 1440x900); console errors on at least one viewport; oversized images
+- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 66 ms
 - 375x812: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__375x812.png)
-- 768x1024: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__768x1024.png)
-- 1024x768: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1024x768.png)
+- 390x844: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__390x844.png)
+- 430x932: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__430x932.png)
 - 1280x800: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1280x800.png)
-- 1366x768: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1366x768.png)
-- 1440x900: 3 console error(s) (ai-news-dashboard/ai-news-dashboard__1440x900.png)
-- 1920x1080: 1 console error(s) (ai-news-dashboard/ai-news-dashboard__1920x1080.png)
+- 1366x768: 2 console error(s) (ai-news-dashboard/ai-news-dashboard__1366x768.png)
+- 1440x900: 2 console error(s) (ai-news-dashboard/ai-news-dashboard__1440x900.png)
 - Internal links: 30 checked, 0 dead
 
 ### TeamOS — TESTING
