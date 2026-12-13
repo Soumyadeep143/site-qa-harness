@@ -1,0 +1,16 @@
+{
+  "name": "site-qa-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Uniform QA measurements for deployed sites: responsive sweep, Lighthouse, link crawl, tracker",
+  "scripts": {
+    "qa": "node src/run.js",
+    "qa:one": "node src/run.js --only"
+  },
+  "dependencies": {
+    "chrome-launcher": "^1.1.2",
+    "lighthouse": "^12.2.1",
+    "playwright": "^1.47.2"
+  }
+}

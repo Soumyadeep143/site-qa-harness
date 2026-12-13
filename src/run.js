@@ -1,0 +1,193 @@
+import fs from "node:fs";
+import path from "node:path";
+import { chromium } from "playwright";
+import * as chromeLauncher from "chrome-launcher";
+import { sweep, checkEndpoints } from "./responsive.js";
+import { runLighthouse } from "./lighthouse.js";
+import { crawlLinks } from "./links.js";
+import { runRepoChecks } from "./repo-checks.js";
+import { buildReport, writeTracker, writeReadiness, writeProductReadiness } from "./report.js";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+
+function parseArgs(argv) {
+  const args = { only: null, skipLighthouse: false, concurrency: 2, viewports: null, resume: null, lighthouseOnly: false };
+  for (let i = 0; i < argv.length; i += 1) {
+    const arg = argv[i];
+    if (arg === "--only") args.only = (argv[++i] ?? "").split(",").map((value) => value.trim()).filter(Boolean);
+    else if (arg === "--skip-lighthouse") args.skipLighthouse = true;
+    else if (arg === "--concurrency") args.concurrency = Number(argv[++i] ?? 2);
+    else if (arg === "--viewports") args.viewports = (argv[++i] ?? "").split(",").map((value) => value.trim()).filter(Boolean);
+    else if (arg === "--resume") args.resume = argv[++i] ?? null;
+    else if (arg === "--lighthouse-only") args.lighthouseOnly = true;
+    else if (arg === "--checks-only") args.checksOnly = true;
+  }
+  return args;
+}
+
+async function mapWithLimit(items, limit, worker) {
+  const results = [];
+  let index = 0;
+  const runners = Array.from({ length: Math.max(1, limit) }, async () => {
+    while (index < items.length) {
+      const current = index;
+      index += 1;
+      results[current] = await worker(items[current], current);
+    }
+  });
+  await Promise.all(runners);
+  return results;
+}
+
+async function main() {
+  const args = parseArgs(process.argv.slice(2));
+  const config = JSON.parse(fs.readFileSync(path.join(ROOT, "config", "projects.json"), "utf8"));
+  const viewports = args.viewports ? config.viewports.filter((viewport) => args.viewports.includes(viewport.name)) : config.viewports;
+  const projects = args.only ? config.projects.filter((project) => args.only.includes(project.id)) : config.projects;
+
+  const runId = args.resume ?? new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
+  const outDir = path.join(ROOT, "reports", runId);
+  const shotsRoot = path.join(outDir, "shots");
+  fs.mkdirSync(shotsRoot, { recursive: true });
+
+  // Resume support: keep projects already measured in this run directory so a
+  // long sweep can be split across invocations without losing work.
+  const previousPath = path.join(outDir, "report.json");
+  const previous = args.resume && fs.existsSync(previousPath) ? JSON.parse(fs.readFileSync(previousPath, "utf8")) : null;
+  const doneIds = new Set((previous?.projects ?? []).filter((item) => item.viewports?.length).map((item) => item.id));
+  const pending = args.lighthouseOnly || args.checksOnly ? [] : projects.filter((project) => !doneIds.has(project.id));
+  for (const project of projects) fs.mkdirSync(path.join(shotsRoot, project.id), { recursive: true });
+
+  console.log(`[qa] run ${runId}: ${projects.length} projects x ${viewports.length} viewports (${pending.length} pending)`);
+
+  const browser = await chromium.launch({ args: ["--no-sandbox", "--disable-dev-shm-usage"] });
+
+  const persist = (currentFresh) => {
+    const byId = new Map();
+    for (const item of [...(previous?.projects ?? []), ...currentFresh]) {
+      if (item?.id) byId.set(item.id, item);
+    }
+    const combined = [...byId.values()].sort(
+      (a, b) => config.projects.findIndex((project) => project.id === a.id) - config.projects.findIndex((project) => project.id === b.id),
+    );
+    const partial = buildReport({
+      runId,
+      generatedAt: new Date().toISOString(),
+      viewports,
+      shotsRoot: path.relative(ROOT, shotsRoot),
+      projects: combined,
+    });
+    fs.writeFileSync(path.join(outDir, "report.json"), JSON.stringify(partial, null, 2));
+    writeTracker(partial, outDir);
+    writeReadiness(partial, outDir);
+    writeProductReadiness(partial, outDir);
+    fs.copyFileSync(path.join(outDir, "tracker.md"), path.join(ROOT, "tracker.md"));
+    return partial;
+  };
+
+  const completed = [];
+  const fresh = await mapWithLimit(pending, args.concurrency, async (project) => {
+    const result = await (async () => {
+    const shotsDir = path.join(shotsRoot, project.id);
+    const started = Date.now();
+    console.log(`[qa] ${project.id}: responsive sweep`);
+    const viewportResults = await sweep(browser, project, viewports, shotsDir);
+
+    console.log(`[qa] ${project.id}: endpoint checks`);
+    const checks = await checkEndpoints(project);
+
+    console.log(`[qa] ${project.id}: link crawl`);
+    const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await context.newPage();
+    let links = { ok: false, error: "not attempted", links: [] };
+    try {
+      await page.goto(project.url, { waitUntil: "domcontentloaded", timeout: 45000 });
+      await page.waitForTimeout(1000);
+      links = await crawlLinks(page, project.url);
+    } catch (error) {
+      links = { ok: false, error: String(error.message).slice(0, 200), links: [] };
+    }
+    await context.close();
+
+    return {
+      ...project,
+      shotsDir: path.relative(ROOT, shotsDir),
+      durationMs: Date.now() - started,
+      viewports: viewportResults,
+      checks,
+      links,
+      lighthouse: [],
+    };
+    })();
+    completed.push(result);
+    persist(completed);
+    console.log(`[qa] ${project.id}: saved`);
+    return result;
+  });
+
+  await browser.close();
+
+  const merged = [...(previous?.projects ?? []).filter((item) => doneIds.has(item.id)), ...fresh].sort(
+    (a, b) => config.projects.findIndex((project) => project.id === a.id) - config.projects.findIndex((project) => project.id === b.id),
+  );
+  const results = merged;
+
+  if (args.checksOnly) {
+    const targets = (previous?.projects ?? []).filter((project) => !args.only || args.only.includes(project.id));
+    for (const project of targets) {
+      console.log(`[qa] ${project.id}: repo + security checks`);
+      project.repoChecks = await runRepoChecks(project);
+    }
+    persist(targets);
+  }
+
+  if (!args.skipLighthouse && !args.checksOnly) {
+    const chrome = await chromeLauncher.launch({
+      chromePath: process.env.CHROME_PATH || "/usr/bin/google-chrome",
+      chromeFlags: ["--headless=new", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage", "--log-level=3"],
+      logLevel: "silent",
+    });
+    try {
+      const lighthouseTargets = (args.lighthouseOnly ? results : fresh)
+        .filter((project) => (project.lighthouse ?? []).length < 2)
+        .filter((project) => !args.only || args.only.includes(project.id));
+      for (const project of lighthouseTargets) {
+        for (const variant of ["mobile", "desktop"]) {
+          console.log(`[qa] ${project.id}: lighthouse ${variant}`);
+          const lhDir = path.join(outDir, "lighthouse", project.id);
+          fs.mkdirSync(lhDir, { recursive: true });
+          const run = await runLighthouse(project.url, chrome.port, variant, lhDir);
+          project.lighthouse.push({ ...run, reportPath: path.relative(ROOT, path.join(lhDir, `lighthouse__${variant}.json`)) });
+          persist(fresh.length ? fresh : results);
+        }
+      }
+    } finally {
+      await chrome.kill();
+    }
+  }
+
+  const report = buildReport({
+    runId,
+    generatedAt: new Date().toISOString(),
+    viewports,
+    shotsRoot: path.relative(ROOT, shotsRoot),
+    projects: results,
+  });
+
+  fs.writeFileSync(path.join(outDir, "report.json"), JSON.stringify(report, null, 2));
+  const tracker = writeTracker(report, outDir);
+  fs.copyFileSync(tracker, path.join(ROOT, "tracker.md"));
+
+  console.log(`[qa] wrote ${path.relative(ROOT, tracker)} and report.json`);
+  for (const project of report.projects) {
+    const v = project.verdicts;
+    console.log(
+      `[qa] ${project.id.padEnd(24)} responsive ${v.responsive.value.padEnd(22)} prod ${v.production.value.padEnd(9)} perf ${v.performance.value}`,
+    );
+  }
+}
+
+main().catch((error) => {
+  console.error("[qa] failed:", error);
+  process.exit(1);
+});
