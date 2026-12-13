@@ -72,21 +72,30 @@ export const probe = () => {
     return s.animationName !== "none" || (s.transitionDuration && s.transitionDuration !== "0s" && s.transitionDuration !== "0s, 0s");
   }).length;
 
-  const smallTargets = interactive
+  // WCAG 2.2 AA 2.5.8 asks for 24x24 CSS px, and it exempts a link that sits
+  // inside a sentence. Record that exception rather than counting prose links as
+  // faults: a 178x15 inline link in a paragraph is not the same as an 18x18 input.
+  const isInlineTextLink = (el) => {
+    if (el.tagName.toLowerCase() !== "a") return false;
+    const style = getComputedStyle(el);
+    if (style.display !== "inline" && style.display !== "inline-block") return false;
+    const own = (el.innerText || "").trim().length;
+    const context = (el.parentElement?.innerText || "").trim().length;
+    return own > 0 && context > own + 40;
+  };
+  const undersized = interactive
     .filter((el) => {
       const r = el.getBoundingClientRect();
       return r.width < 24 || r.height < 24;
     })
-    .slice(0, 8)
-    .map(describe);
+    .map((el) => ({ ...describe(el), inlineText: isInlineTextLink(el) }));
+  const smallTargets = undersized.filter((item) => !item.inlineText).slice(0, 8);
 
   return {
     viewport: { width: vw, height: vh },
     smallTargets,
-    smallTargetCount: interactive.filter((el) => {
-      const r = el.getBoundingClientRect();
-      return r.width < 24 || r.height < 24;
-    }).length,
+    smallTargetCount: undersized.filter((item) => !item.inlineText).length,
+    smallTargetsInlineExempt: undersized.filter((item) => item.inlineText).length,
     scrollWidth: Math.max(docW, bodyW),
     overflow: Math.max(docW, bodyW) > vw + 1,
     wide,
