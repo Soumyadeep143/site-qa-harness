@@ -400,26 +400,41 @@ export function writeProductReadiness(report, outDir) {
 
     const measuredUrls = [...new Set((project.viewports ?? []).map((v) => v.measuredUrl).filter(Boolean))];
 
+    const reachable = (project.viewports ?? []).some((viewport) => viewport.status === 200);
+    const docsComplete = Boolean(docs?.ok && docs.count === docs.total);
+    const status = !reachable
+      ? "NOT STARTED"
+      : apiStatus === "BLOCKED" || deployStatus === "BLOCKED"
+        ? "BLOCKED"
+        : deployStatus !== "VERIFIED"
+          ? "TESTING"
+          : [overflowStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].every((value) => value === "VERIFIED") && docsComplete
+            ? "VERIFIED"
+            : "TESTING";
+
     return {
       project,
+      status,
       measuredUrls,
       counts: a,
       cells: {
+        Status: status,
         P0: roadmapPresent ? "declared only" : NOT_MEASURED,
         P1: roadmapPresent ? "declared only" : NOT_MEASURED,
         P2: roadmapPresent ? "declared only" : NOT_MEASURED,
         API: apiStatus,
         Security: securityStatus,
-        Overflow: cell(`${a.overflow}/${a.total}`, overflowStatus),
-        Console: cell(`${a.console}/${a.total} · ${a.consoleTotal} errors`, consoleStatus),
-        Requests: cell(`${a.requests}/${a.total} · ${a.failedRequestTotal + a.badResponseTotal} failed`, requestsStatus),
-        Targets: a.targetsMeasured === a.total && a.total ? cell(`${a.targets}/${a.total}`, targetsStatus) : NOT_MEASURED,
+        Overflow: `${a.overflow}/${a.total}`,
+        Console: `${a.console}/${a.total} (${a.consoleTotal} errors)`,
+        Requests: `${a.requests}/${a.total} (${a.failedRequestTotal + a.badResponseTotal} failed)`,
+        Targets: a.targetsMeasured === a.total && a.total ? `${a.targets}/${a.total}` : NOT_MEASURED,
         Responsive: responsiveStatus,
         Tests: NOT_MEASURED,
         "Tests (claimed)": repoChecks.tests?.ok
           ? `CLAIMED${repoChecks.tests.counts.length ? ` ${repoChecks.tests.counts.slice(0, 2).join(", ")}` : " (no number parsed)"}`
           : NOT_MEASURED,
         Deployment: deployStatus,
+        "Live build": deploy?.deployedSha ? `${deploy.deployedSha} live / ${deploy.repoSha} main` : NOT_MEASURED,
       },
       evidence: {
         API: apiChecks.length
@@ -477,13 +492,19 @@ export function writeProductReadiness(report, outDir) {
     };
   });
 
-  const columns = ["P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment"];
+  const columns = ["Status", "P0", "P1", "P2", "API", "Security", "Overflow", "Console", "Requests", "Targets", "Responsive", "Tests", "Tests (claimed)", "Deployment", "Live build"];
   const lines = [];
   lines.push("# PRODUCT_READINESS");
   lines.push("");
   lines.push(`Run ${report.runId} · generated ${report.generatedAt} · ${report.projects.length} projects · ${report.viewports.length} viewports`);
   lines.push("");
-  lines.push("Built from measurements taken by the QA harness, not from what each project reports about itself. Statuses: NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.");
+  lines.push("Built from measurements taken by the QA harness, not from what each project reports about itself.");
+  lines.push("");
+  lines.push("Status vocabulary is fixed to six words and each project gets exactly one: NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED. The Status column is the single word. Every other column is a measurement, shown as a count so a change reads as a change.");
+  lines.push("");
+  lines.push("A project is VERIFIED only when every one of these holds on the live build: reachable at all twelve viewports with HTTP 200; no horizontal overflow, clipped or overlapping controls; zero console and page errors; no failed or 4xx/5xx requests; every interactive element at least 24x24 px; HTTPS with HSTS and nosniff on the response and no key-shaped string in the served bundles; every configured endpoint returning a real 200; the deployed commit equal to the latest commit on main; and all eight required documents present. Anything short of that is TESTING, and a live build behind main or a failing endpoint is BLOCKED.");
+  lines.push("");
+  lines.push("What this harness cannot measure, and therefore never marks VERIFIED: real authentication and authorization, real database operations, real critical user workflows end to end, and a project's own test suite. Those stay not measured here and belong to each project's own report. Screenshots are real captures at all twelve viewports, mobile through desktop, and are never reused across builds: a run re-captures them from the URL it measured.");
   lines.push("");
   lines.push("What is measurable from outside a project, and what is not:");
   lines.push("");

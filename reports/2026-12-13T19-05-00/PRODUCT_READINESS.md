@@ -1,8 +1,14 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-13T13:21:25.360Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-13T13:43:49.649Z · 11 projects · 12 viewports
 
-Built from measurements taken by the QA harness, not from what each project reports about itself. Statuses: NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
+Built from measurements taken by the QA harness, not from what each project reports about itself.
+
+Status vocabulary is fixed to six words and each project gets exactly one: NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED. The Status column is the single word. Every other column is a measurement, shown as a count so a change reads as a change.
+
+A project is VERIFIED only when every one of these holds on the live build: reachable at all twelve viewports with HTTP 200; no horizontal overflow, clipped or overlapping controls; zero console and page errors; no failed or 4xx/5xx requests; every interactive element at least 24x24 px; HTTPS with HSTS and nosniff on the response and no key-shaped string in the served bundles; every configured endpoint returning a real 200; the deployed commit equal to the latest commit on main; and all eight required documents present. Anything short of that is TESTING, and a live build behind main or a failing endpoint is BLOCKED.
+
+What this harness cannot measure, and therefore never marks VERIFIED: real authentication and authorization, real database operations, real critical user workflows end to end, and a project's own test suite. Those stay not measured here and belong to each project's own report. Screenshots are real captures at all twelve viewports, mobile through desktop, and are never reused across builds: a run re-captures them from the URL it measured.
 
 What is measurable from outside a project, and what is not:
 
@@ -20,26 +26,26 @@ What is measurable from outside a project, and what is not:
 
 Every viewport is judged once per assertion, so a project can be clean on overflow and dirty on console at the same time. Both are true and both are reported.
 
-| Project | P0 | P1 | P2 | API | Security | Overflow | Console | Requests | Targets | Responsive | Tests | Tests (claimed) | Deployment | Docs | Self-report vs measurement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | not measured | not measured | not measured | VERIFIED | TESTING | TESTING 11/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | TESTING 0/12 | TESTING | not measured | CLAIMED 5, 6 | BLOCKED | 5/8 | no verification claim found |
-| [Asteroid 3D](https://asteroid-3d.vercel.app) | not measured | not measured | not measured | VERIFIED | VERIFIED | TESTING 7/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | TESTING 7/12 | TESTING | not measured | CLAIMED 3, 19 | VERIFIED | 4/8 | repo claims VERIFIED; harness disagrees |
-| [EcoVision](https://ecovision-soumyadeep.vercel.app) | not measured | not measured | not measured | VERIFIED | TESTING | TESTING 11/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | TESTING 0/12 | TESTING | not measured | not measured | VERIFIED | 0/8 | no verification claim found |
-| [LangGraph Console](https://langgraph-support.vercel.app) | not measured | not measured | not measured | VERIFIED | TESTING | VERIFIED 12/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | VERIFIED 12/12 | VERIFIED | not measured | CLAIMED 135, 135 | BLOCKED | 5/8 | no verification claim found |
-| [StaySense](https://staysense-soumyadeep.vercel.app) | declared only | declared only | declared only | not measured | VERIFIED | VERIFIED 12/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | TESTING 0/12 | VERIFIED | not measured | CLAIMED 16, 9 | VERIFIED | 8/8 | no verification claim found |
-| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | not measured | not measured | not measured | VERIFIED | TESTING | VERIFIED 12/12 | TESTING 6/12 · 10 errors | TESTING 6/12 · 10 failed | TESTING 0/12 | TESTING | not measured | CLAIMED 19, 16 | BLOCKED | 4/8 | no verification claim found |
-| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | declared only | declared only | declared only | VERIFIED | VERIFIED | VERIFIED 12/12 | TESTING 0/12 · 12 errors | TESTING 0/12 · 12 failed | TESTING 5/12 | TESTING | not measured | CLAIMED 24, 19 | BLOCKED | 8/8 | no verification claim found |
-| [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | declared only | declared only | declared only | VERIFIED | TESTING | TESTING 9/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | TESTING 0/12 | TESTING | not measured | CLAIMED 39, 39 | BLOCKED | 8/8 | repo claims VERIFIED; harness disagrees |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | declared only | declared only | declared only | not measured | TESTING | VERIFIED 12/12 | TESTING 0/12 · 15 errors | TESTING 0/12 · 15 failed | TESTING 0/12 | TESTING | not measured | CLAIMED 21, 21 | BLOCKED | 5/8 | repo claims VERIFIED; harness disagrees |
-| [TeamOS](https://teamos-soumyadeep.vercel.app) | declared only | declared only | declared only | not measured | TESTING | TESTING 0/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | TESTING 0/12 | TESTING | not measured | CLAIMED 63, 1 | BLOCKED | 8/8 | repo claims VERIFIED; harness disagrees |
+| Project | Status | P0 | P1 | P2 | API | Security | Overflow | Console | Requests | Targets | Responsive | Tests | Tests (claimed) | Deployment | Live build | Docs | Self-report vs measurement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | BLOCKED | not measured | not measured | not measured | VERIFIED | TESTING | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 5, 6 | BLOCKED | 6a93a1f live / da4f0cc main | 5/8 | no verification claim found |
+| [Asteroid 3D](https://asteroid-3d.vercel.app) | TESTING | not measured | not measured | not measured | VERIFIED | VERIFIED | 7/12 | 12/12 (0 errors) | 12/12 (0 failed) | 7/12 | TESTING | not measured | CLAIMED 3, 19 | VERIFIED | 328d949 live / 328d949 main | 4/8 | repo claims VERIFIED; harness disagrees |
+| [EcoVision](https://ecovision-soumyadeep.vercel.app) | BLOCKED | not measured | not measured | not measured | VERIFIED | TESTING | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | not measured | BLOCKED | 1699100 live / a3038c9 main | 0/8 | no verification claim found |
+| [LangGraph Console](https://langgraph-support.vercel.app) | BLOCKED | not measured | not measured | not measured | VERIFIED | TESTING | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 135, 135 | BLOCKED | 8db12da live / 13e13aa main | 5/8 | no verification claim found |
+| [StaySense](https://staysense-soumyadeep.vercel.app) | TESTING | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 16, 9 | VERIFIED | 333e98f live / 333e98f main | 8/8 | no verification claim found |
+| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | BLOCKED | not measured | not measured | not measured | VERIFIED | TESTING | 12/12 | 6/12 (10 errors) | 6/12 (10 failed) | 0/12 | TESTING | not measured | CLAIMED 19, 16 | BLOCKED | 4572517 live / 02c6518 main | 4/8 | no verification claim found |
+| [AgentGuard](https://agentguard-soumyadeep.vercel.app) | BLOCKED | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 0/12 (12 errors) | 0/12 (12 failed) | 5/12 | TESTING | not measured | CLAIMED 24, 19 | BLOCKED | af393ba live / 250bb4c main | 8/8 | no verification claim found |
+| [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | BLOCKED | declared only | declared only | declared only | VERIFIED | TESTING | 9/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 39, 39 | BLOCKED | 388b9ec live / a29e9fd main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | BLOCKED | declared only | declared only | declared only | not measured | TESTING | 12/12 | 0/12 (15 errors) | 0/12 (15 failed) | 0/12 | TESTING | not measured | CLAIMED 21, 21 | BLOCKED | 3bd7db7 live / b371774 main | 5/8 | repo claims VERIFIED; harness disagrees |
+| [TeamOS](https://teamos-soumyadeep.vercel.app) | TESTING | declared only | declared only | declared only | not measured | TESTING | 0/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 63, 2 | VERIFIED | e5eeae8 live / e5eeae8 main | 8/8 | repo claims VERIFIED; harness disagrees |
 
 ## Measured separately
 
 Not one of the ten tracked projects, measured with the same harness and the same viewports.
 
-| Project | P0 | P1 | P2 | API | Security | Overflow | Console | Requests | Targets | Responsive | Tests | Tests (claimed) | Deployment | Docs | Self-report vs measurement |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Portfolio](https://soumyadev-eosin.vercel.app) | not measured | not measured | not measured | not measured | TESTING | TESTING 11/12 | VERIFIED 12/12 · 0 errors | VERIFIED 12/12 · 0 failed | TESTING 0/12 | TESTING | not measured | not measured | BLOCKED | 4/8 | no verification claim found |
+| Project | Status | P0 | P1 | P2 | API | Security | Overflow | Console | Requests | Targets | Responsive | Tests | Tests (claimed) | Deployment | Live build | Docs | Self-report vs measurement |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Portfolio](https://soumyadev-eosin.vercel.app) | BLOCKED | not measured | not measured | not measured | not measured | TESTING | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | not measured | BLOCKED | 74ab51b live / 067a422 main | 4/8 | no verification claim found |
 
 ## Account-level blockers
 
@@ -102,14 +108,14 @@ URL https://prodintel-soumyadeep.vercel.app · repo Soumyadeep143/ProdIntel-Anal
 
 - **API** (VERIFIED): api health 200
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (TESTING 11/12): horizontal overflow, clipped or overlapping controls at 390x844
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (TESTING 0/12): 12 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (11/12): horizontal overflow, clipped or overlapping controls at 390x844
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (0/12): 12 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 11/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 5, 6): read from Soumyadeep143/ProdIntel-Analyst/TEST_REPORT.md: ✓ tests/markdown.test.jsx (5 tests) / ✓ tests/format.test.js (6 tests) / ✓ tests/api.test.js (3 tests) / Test Files 3 passed (3)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 6a93a1f, main c8bd29c); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 6a93a1f, main da4f0cc); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 5/8 required documents present; missing PRODUCT_REQUIREMENTS.md, SECURITY_REVIEW.md, ROADMAP.md
 - **Rendering**: client-rendered SPA — 187 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 81, LCP 3.2 s; raw report `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json`
@@ -121,10 +127,10 @@ URL https://asteroid-3d.vercel.app · repo Soumyadeep143/asteroid-3d-system · s
 
 - **API** (VERIFIED): api health 200
 - **Security** (VERIFIED): https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (TESTING 7/12): horizontal overflow, clipped or overlapping controls at 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (TESTING 7/12): 10 interactive elements under 24x24 px across 5 viewports (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (7/12): horizontal overflow, clipped or overlapping controls at 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (7/12): 10 interactive elements under 24x24 px across 5 viewports (1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 7/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 3, 19): read from Soumyadeep143/asteroid-3d-system/TEST_REPORT.md: Test Suites: 3 passed, 3 total / Tests: 19 passed, 19 total / - `kepler.test.js` (7 tests, pre-existing) — Kepler solver, circular orbit radius, perihelion / - `orbit.test.js` (8 tests, added in this pass) — `orbitShape` derives b, c and both apsides;
@@ -140,14 +146,14 @@ URL https://ecovision-soumyadeep.vercel.app · repo Soumyadeep143/ECO_VISION · 
 
 - **API** (VERIFIED): api health 200, api meta 200
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (TESTING 11/12): horizontal overflow, clipped or overlapping controls at 1024x768
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (TESTING 0/12): 95 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (11/12): horizontal overflow, clipped or overlapping controls at 1024x768
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (0/12): 95 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 11/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (not measured): TEST_REPORT.md not readable (HTTP 404)
-- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed 1699100, main 1699100)
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 1699100, main a3038c9); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 0/8 required documents present; missing PRODUCT_REQUIREMENTS.md, ARCHITECTURE.md, API_INVENTORY.md, SECURITY_REVIEW.md, RESPONSIVE_TEST_REPORT.md, TEST_REPORT.md, DEPLOYMENT_REPORT.md, ROADMAP.md
 - **Rendering**: client-rendered SPA — 176 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 81, LCP 1.7 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json`
@@ -159,14 +165,14 @@ URL https://langgraph-support.vercel.app · repo Soumyadeep143/langgraph-support
 
 - **API** (VERIFIED): api health 200
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (VERIFIED 12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (VERIFIED 12/12): every interactive element at least 24x24 px at all 12 viewports
+- **Overflow** (12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (12/12): every interactive element at least 24x24 px at all 12 viewports
 - **Responsive** (VERIFIED): 12/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 135, 135): read from Soumyadeep143/langgraph-support-agent/TEST_REPORT.md: ## Backend: 135 passed, 92.05% coverage / 135 passed in 5.10s / ## Browser suite: 13 passed, 1 skipped against production / 13 passed (16.9s)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 8db12da, main 24a70da); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 8db12da, main 13e13aa); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 5/8 required documents present; missing PRODUCT_REQUIREMENTS.md, SECURITY_REVIEW.md, ROADMAP.md
 - **Rendering**: client-rendered SPA — 58 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 96, LCP 2.1 s; raw report `reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json`
@@ -178,10 +184,10 @@ URL https://staysense-soumyadeep.vercel.app · repo Soumyadeep143/STAY_SENSE_AI 
 
 - **API** (not measured): no API endpoint configured
 - **Security** (VERIFIED): https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (VERIFIED 12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (TESTING 0/12): 87 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (0/12): 87 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (VERIFIED): 12/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 16, 9): read from Soumyadeep143/STAY_SENSE_AI/TEST_REPORT.md: / Production browser tests / `STAYSENSE_TEST_URL=https://staysense-ai-wheat.vercel.app npm test` / 16 passed in 22.8s. Includes 12 requested sizes plu / / Public adapter plus existing core / `cd backend && python -m pytest -q tests/test_catalog_adapter.py tests/test_api.py tests/test_agents.py tests/te / / Full legacy Python suite / `cd backend && HF_HUB_OFFLINE=1 python -m pytest -q tests` (after embedding model had been fetched) / Baseline `b641030`: / The immediately preceding production baseline (`1a8fa7f`) was re-run before editing: `STAYSENSE_TEST_URL=https://staysense-ai-wheat.vercel.app npm --p
@@ -197,14 +203,14 @@ URL https://rag-evidence.vercel.app · repo Soumyadeep143/rag-evidence-dashboard
 
 - **API** (VERIFIED): api health 200
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (VERIFIED 12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
-- **Console** (TESTING 6/12 · 10 errors): 10 console and page errors across 6 viewports (360x800, 600x960, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Requests** (TESTING 6/12 · 10 failed): 0 failed requests and 10 HTTP 4xx/5xx responses across 6 viewports (360x800, 600x960, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Targets** (TESTING 0/12): 24 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
+- **Console** (6/12 (10 errors)): 10 console and page errors across 6 viewports (360x800, 600x960, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Requests** (6/12 (10 failed)): 0 failed requests and 10 HTTP 4xx/5xx responses across 6 viewports (360x800, 600x960, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Targets** (0/12): 24 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 12/12 overflow-clean, 6/12 console-clean, 6/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 19, 16): read from Soumyadeep143/rag-evidence-dashboard/TEST_REPORT.md: 19 passed in 50.74s
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 4572517, main 8dd39b2); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 4572517, main 02c6518); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 4/8 required documents present; missing PRODUCT_REQUIREMENTS.md, ARCHITECTURE.md, SECURITY_REVIEW.md, ROADMAP.md
 - **Rendering**: client-rendered SPA — 28 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 86, LCP 3.0 s; raw report `reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json`
@@ -216,14 +222,14 @@ URL https://agentguard-soumyadeep.vercel.app · repo Soumyadeep143/agentguard-gu
 
 - **API** (VERIFIED): api health 200
 - **Security** (VERIFIED): https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (VERIFIED 12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
-- **Console** (TESTING 0/12 · 12 errors): 12 console and page errors across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Requests** (TESTING 0/12 · 12 failed): 0 failed requests and 12 HTTP 4xx/5xx responses across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Targets** (TESTING 5/12): 7 interactive elements under 24x24 px across 7 viewports (600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
+- **Console** (0/12 (12 errors)): 12 console and page errors across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Requests** (0/12 (12 failed)): 0 failed requests and 12 HTTP 4xx/5xx responses across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Targets** (5/12): 7 interactive elements under 24x24 px across 7 viewports (600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 12/12 overflow-clean, 0/12 console-clean, 0/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 24, 19): read from Soumyadeep143/agentguard-guardrails/TEST_REPORT.md: 24 passed, 2 warnings in 2.95s / What the 19 tests assert:
-- **Deployment** (BLOCKED): deployed build is behind main (deployed af393ba, main 840ccae); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed af393ba, main 250bb4c); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 8/8 required documents present
 - **Rendering**: client-rendered SPA — 86 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 92, LCP 2.8 s; raw report `reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json`
@@ -235,16 +241,16 @@ URL https://skillsnap-soumyadeep.vercel.app · repo Soumyadeep143/SkillSnap · s
 
 - **API** (VERIFIED): api health 200, api evaluation 200
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (TESTING 9/12): horizontal overflow, clipped or overlapping controls at 320x568, 360x800, 375x812
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (TESTING 0/12): 12 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (9/12): horizontal overflow, clipped or overlapping controls at 320x568, 360x800, 375x812
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (0/12): 12 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 9/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
-- **Tests (claimed)** (CLAIMED 39, 39): read from Soumyadeep143/SkillSnap/TEST_REPORT.md: 39 passed in 1.00s / 39 tests, up from 21 at the baseline. Nothing was removed or skipped. What the / 26 passed (36.1s)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed b6a9da7, main bbc5dbe); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Tests (claimed)** (CLAIMED 39, 39): read from Soumyadeep143/SkillSnap/TEST_REPORT.md: 39 passed in 1.00s / 39 tests, up from 21 at the baseline. Nothing was removed or skipped. What the / 26 passed (36.1s) / 26 passed (36.1s)
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 388b9ec, main a29e9fd); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 8/8 required documents present
-- **Rendering**: client-rendered SPA — 58 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
+- **Rendering**: client-rendered SPA — 290 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 91, LCP 2.8 s; raw report `reports/2026-12-13T19-05-00/lighthouse/skillsnap/lighthouse__mobile.json`
 - **Links**: 0 checked, 0 dead
 
@@ -254,14 +260,14 @@ URL https://ai-news-soumyadeep.vercel.app · repo Soumyadeep143/news_ai · scree
 
 - **API** (not measured): no API endpoint configured
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (VERIFIED 12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
-- **Console** (TESTING 0/12 · 15 errors): 15 console and page errors across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Requests** (TESTING 0/12 · 15 failed): 0 failed requests and 15 HTTP 4xx/5xx responses across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Targets** (TESTING 0/12): 111 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (12/12): no horizontal overflow, clipped controls or overlapping interactive elements at any of the 12 viewports
+- **Console** (0/12 (15 errors)): 15 console and page errors across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Requests** (0/12 (15 failed)): 0 failed requests and 15 HTTP 4xx/5xx responses across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Targets** (0/12): 111 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 12/12 overflow-clean, 0/12 console-clean, 0/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 21, 21): read from Soumyadeep143/news_ai/TEST_REPORT.md: 21 passed, 3 warnings in 0.25s / 21 passed (31.7s)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 3bd7db7, main fe62469); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 3bd7db7, main b371774); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 5/8 required documents present; missing PRODUCT_REQUIREMENTS.md, ARCHITECTURE.md, SECURITY_REVIEW.md
 - **Rendering**: client-rendered SPA — 36 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 80, LCP 3.9 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json`
@@ -273,14 +279,14 @@ URL https://teamos-soumyadeep.vercel.app · repo Soumyadeep143/TeamOS · screens
 
 - **API** (not measured): no API endpoint configured
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (2 bundles scanned)
-- **Overflow** (TESTING 0/12): horizontal overflow, clipped or overlapping controls at 320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (TESTING 0/12): 212 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (0/12): horizontal overflow, clipped or overlapping controls at 320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (0/12): 212 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 0/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
-- **Tests (claimed)** (CLAIMED 63, 1): read from Soumyadeep143/TeamOS/TEST_REPORT.md: 63 passed, 14 warnings in 0.89s / Test Files 1 passed (1) / Tests 8 passed (8) / Test Files 4 passed (4)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 053da5b, main fc30949); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Tests (claimed)** (CLAIMED 63, 2): read from Soumyadeep143/TeamOS/TEST_REPORT.md: 63 passed, 14 warnings in 0.89s / Test Files 2 passed (2) / Tests 16 passed (16) / Test Files 4 passed (4)
+- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed e5eeae8, main e5eeae8)
 - **Docs** (not measured): 8/8 required documents present
 - **Rendering**: client-rendered SPA — 73 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 95, LCP 1.9 s; raw report `reports/2026-12-13T19-05-00/lighthouse/teamos/lighthouse__mobile.json`
@@ -292,14 +298,14 @@ URL https://soumyadev-eosin.vercel.app · repo Soumyadeep143/PORTFOLIO · screen
 
 - **API** (not measured): no API endpoint configured
 - **Security** (TESTING): https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (7 bundles scanned)
-- **Overflow** (TESTING 11/12): horizontal overflow, clipped or overlapping controls at 768x1024
-- **Console** (VERIFIED 12/12 · 0 errors): zero console and page errors at all 12 viewports
-- **Requests** (VERIFIED 12/12 · 0 failed): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (TESTING 0/12): 66 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Overflow** (11/12): horizontal overflow, clipped or overlapping controls at 768x1024
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (0/12): 66 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
 - **Responsive** (TESTING): 11/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (not measured): TEST_REPORT.md not readable (HTTP 404)
-- **Deployment** (BLOCKED): deployed build is behind main (deployed 74ab51b, main 96926a2); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
+- **Deployment** (BLOCKED): deployed build is behind main (deployed 74ab51b, main 067a422); Vercel is at the daily deployment cap (100/100 in 24h), so the fix cannot be deployed until the window resets
 - **Docs** (not measured): 4/8 required documents present; missing PRODUCT_REQUIREMENTS.md, ARCHITECTURE.md, SECURITY_REVIEW.md, ROADMAP.md
 - **Rendering**: prerendered/static — 8193 characters of text in the raw HTML, 1 h1, 11 script bundles, root shell not an empty root; the served HTML already contains the page content
 - **Mobile Lighthouse**: performance 71, LCP 2.9 s; raw report `reports/2026-12-13T19-05-00/lighthouse/portfolio/lighthouse__mobile.json`

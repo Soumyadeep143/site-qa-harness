@@ -1,6 +1,6 @@
 # Site QA tracker
 
-Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-13T13:21:25.369Z
+Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-13T13:43:49.659Z
 
 Every cell is a measurement from this run. A cell that could not be measured says "not measured" rather than guessing. Screenshots are in `shots/`.
 
