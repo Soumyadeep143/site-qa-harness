@@ -6,16 +6,16 @@
     "atCap": true,
     "countIsLowerBound": true,
     "windowHours": 24,
-    "oldestAt": "2026-12-13T12:57:30.575Z",
-    "nextSlotAt": "2026-12-14T12:57:30.575Z",
+    "oldestAt": "2026-12-13T12:59:48.015Z",
+    "nextSlotAt": "2026-12-14T12:59:48.015Z",
     "pagination": {
       "count": 100,
-      "next": 1797166650575,
-      "prev": 1797246152678
+      "next": 1797166788015,
+      "prev": 1797247616011
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-14T11:05:32.696Z",
+  "generatedAt": "2026-12-14T11:43:38.578Z",
   "viewports": [
     {
       "name": "320x568",
@@ -103,18 +103,18 @@
           "label": "frontend",
           "url": "https://prodintel-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 42,
+          "latencyMs": 75,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T10:52:57.778Z",
+          "at": "2026-12-14T11:41:47.482Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:52:57.778Z",
+              "at": "2026-12-14T11:41:47.482Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 42,
+              "latencyMs": 75,
               "error": null
             }
           ],
@@ -129,18 +129,18 @@
           "label": "api health",
           "url": "https://prodintel-analyst.onrender.com/health",
           "status": 200,
-          "latencyMs": 1458,
+          "latencyMs": 1474,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T10:52:57.821Z",
+          "at": "2026-12-14T11:41:47.567Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:52:57.821Z",
+              "at": "2026-12-14T11:41:47.567Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 1458,
+              "latencyMs": 1474,
               "error": null
             }
           ],
@@ -153,7 +153,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/prodintel-analyst",
-      "durationMs": 37740,
+      "durationMs": 27093,
       "viewports": [
         {
           "viewport": {
@@ -165,7 +165,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2468,
+          "durationMs": 1910,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__320x568.png",
           "screenshotOk": true,
@@ -182,34 +182,7 @@
                 "rect": {
                   "left": 37,
                   "right": 235,
-                  "top": 502,
-                  "width": 198,
-                  "height": 46
-                }
-              },
-              "b": {
-                "tag": "button",
-                "cls": "bottomnav-item",
-                "text": "Overview",
-                "rect": {
-                  "left": 6,
-                  "right": 66,
-                  "top": 510,
-                  "width": 60,
-                  "height": 52
-                }
-              },
-              "overlapPct": 35
-            },
-            {
-              "a": {
-                "tag": "button",
-                "cls": "btn btn-lg",
-                "text": "Ingest documents",
-                "rect": {
-                  "left": 37,
-                  "right": 235,
-                  "top": 502,
+                  "top": 483,
                   "width": 198,
                   "height": 46
                 }
@@ -226,7 +199,7 @@
                   "height": 52
                 }
               },
-              "overlapPct": 73
+              "overlapPct": 37
             },
             {
               "a": {
@@ -236,7 +209,7 @@
                 "rect": {
                   "left": 37,
                   "right": 235,
-                  "top": 502,
+                  "top": 483,
                   "width": 198,
                   "height": 46
                 }
@@ -253,54 +226,13 @@
                   "height": 52
                 }
               },
-              "overlapPct": 73
-            },
-            {
-              "a": {
-                "tag": "button",
-                "cls": "btn btn-lg",
-                "text": "Ingest documents",
-                "rect": {
-                  "left": 37,
-                  "right": 235,
-                  "top": 502,
-                  "width": 198,
-                  "height": 46
-                }
-              },
-              "b": {
-                "tag": "button",
-                "cls": "bottomnav-item",
-                "text": "Research",
-                "rect": {
-                  "left": 192,
-                  "right": 252,
-                  "top": 510,
-                  "width": 60,
-                  "height": 52
-                }
-              },
-              "overlapPct": 52
+              "overlapPct": 37
             }
           ],
           "interactiveCount": 15,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 18,
-                "right": 111,
-                "top": 3273,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 3399,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 568,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -335,7 +267,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2514,
+          "durationMs": 1835,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__360x800.png",
           "screenshotOk": true,
@@ -345,23 +277,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 15,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 233,
-                "right": 326,
-                "top": 3096,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 3249,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 800,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -396,7 +314,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2431,
+          "durationMs": 1789,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__375x812.png",
           "screenshotOk": true,
@@ -406,23 +324,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 15,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 233,
-                "right": 326,
-                "top": 3073,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 3226,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 812,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -457,7 +361,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2406,
+          "durationMs": 1770,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__390x844.png",
           "screenshotOk": true,
@@ -467,23 +371,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 15,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 233,
-                "right": 326,
-                "top": 3031,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 3185,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 844,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -518,7 +408,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2461,
+          "durationMs": 1782,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__430x932.png",
           "screenshotOk": true,
@@ -528,23 +418,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 15,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 234,
-                "right": 327,
-                "top": 3035,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 3189,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 932,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -579,7 +455,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2691,
+          "durationMs": 1871,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__600x960.png",
           "screenshotOk": true,
@@ -589,23 +465,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 15,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 26,
-                "right": 119,
-                "top": 2865,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 2992,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 960,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -640,7 +502,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2596,
+          "durationMs": 1830,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__768x1024.png",
           "screenshotOk": true,
@@ -650,23 +512,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 15,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 513,
-                "right": 606,
-                "top": 2817,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 2952,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 1024,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -701,7 +549,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2759,
+          "durationMs": 2211,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1024x768.png",
           "screenshotOk": true,
@@ -711,23 +559,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 17,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 778,
-                "right": 871,
-                "top": 2021,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 2100,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2105,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -762,7 +596,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2933,
+          "durationMs": 1930,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1280x800.png",
           "screenshotOk": true,
@@ -772,23 +606,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 17,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 778,
-                "right": 871,
-                "top": 1982,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 2061,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2066,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -823,7 +643,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2667,
+          "durationMs": 1947,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1366x768.png",
           "screenshotOk": true,
@@ -833,23 +653,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 17,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 778,
-                "right": 871,
-                "top": 1983,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 2061,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2067,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -884,7 +690,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 4045,
+          "durationMs": 2543,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1440x900.png",
           "screenshotOk": true,
@@ -894,23 +700,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 17,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 778,
-                "right": 871,
-                "top": 1918,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 2004,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2010,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -949,7 +741,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3501,
+          "durationMs": 2127,
           "measuredUrl": "https://prodintel-soumyadeep.vercel.app/",
           "screenshot": "prodintel-analyst/prodintel-analyst__1920x1080.png",
           "screenshotOk": true,
@@ -959,23 +751,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 17,
-          "smallTargetCount": 1,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "OpenAPI docs ",
-              "rect": {
-                "left": 778,
-                "right": 871,
-                "top": 1918,
-                "width": 93,
-                "height": 19
-              },
-              "inlineText": false
-            }
-          ],
-          "documentHeight": 2004,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2010,
           "h1": [
             "Overview",
             "Every answer, traceable to your own evidence."
@@ -1111,8 +889,8 @@
           "variant": "mobile",
           "ok": true,
           "scores": {
-            "performance": 89,
-            "accessibility": 96,
+            "performance": 65,
+            "accessibility": 100,
             "best-practices": 100,
             "seo": 100
           },
@@ -1121,14 +899,14 @@
               "id": "largest-contentful-paint",
               "score": 0.73,
               "display": "3.2 s",
-              "numericValue": 3191.9615,
+              "numericValue": 3192.3245,
               "title": "Largest Contentful Paint"
             },
             {
               "id": "cumulative-layout-shift",
-              "score": 1,
-              "display": "0.025",
-              "numericValue": 0.02523682866425341,
+              "score": 0.03,
+              "display": "0.91",
+              "numericValue": 0.9100607574445008,
               "title": "Cumulative Layout Shift"
             },
             {
@@ -1140,16 +918,16 @@
             },
             {
               "id": "first-contentful-paint",
-              "score": 0.58,
-              "display": "2.7 s",
-              "numericValue": 2741.1335,
+              "score": 0.64,
+              "display": "2.6 s",
+              "numericValue": 2592.1895,
               "title": "First Contentful Paint"
             },
             {
               "id": "speed-index",
-              "score": 0.96,
-              "display": "2.7 s",
-              "numericValue": 2741.1335,
+              "score": 0.97,
+              "display": "2.6 s",
+              "numericValue": 2592.1895,
               "title": "Speed Index"
             }
           ],
@@ -1185,18 +963,13 @@
           ],
           "a11yFailures": [
             {
-              "id": "color-contrast",
-              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
-              "score": 0
-            },
-            {
               "id": "label-content-name-mismatch",
               "title": "Elements with visible text labels do not have matching accessible names.",
               "score": 0
             }
           ],
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json",
-          "durationMs": 12269,
+          "durationMs": 11508,
           "lighthouseVersion": "12.8.2"
         }
       ],
@@ -1223,9 +996,9 @@
           "docsOnly": false,
           "unreleasedFiles": [],
           "unreleasedCount": 0,
-          "deployedSha": "30071eb",
-          "repoSha": "30071eb",
-          "deployedAt": "2026-12-14T06:03:01.533Z",
+          "deployedSha": "31123b7",
+          "repoSha": "31123b7",
+          "deployedAt": "2026-12-14T11:26:56.011Z",
           "reason": "deployed commit is the latest commit on main"
         },
         "security": {
@@ -1283,12 +1056,12 @@
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (42 ms); api health: 200 (1458 ms)"
+          "evidence": "frontend: 200 (75 ms); api health: 200 (1474 ms)"
         },
         "responsive": {
           "value": "11/12 viewports clean",
           "ok": false,
-          "evidence": "320x568: 4 overlap(s)"
+          "evidence": "320x568: 2 overlap(s)"
         },
         "images": {
           "value": "no images",
@@ -1311,14 +1084,14 @@
           "evidence": "this harness runs from outside the repository and cannot see a project's test suite"
         },
         "performance": {
-          "value": "mobile 89 · desktop 98",
+          "value": "mobile 65 · desktop 98",
           "ok": null,
           "evidence": "Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__desktop.json"
         },
         "accessibility": {
-          "value": "mobile 96 · desktop 93",
+          "value": "mobile 100 · desktop 93",
           "ok": null,
-          "evidence": "failing audits (mobile): color-contrast, label-content-name-mismatch"
+          "evidence": "failing audits (mobile): label-content-name-mismatch"
         },
         "production": {
           "value": "verified",
@@ -2716,18 +2489,18 @@
           "label": "frontend",
           "url": "https://ecovision-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 43,
+          "latencyMs": 63,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:04:21.196Z",
+          "at": "2026-12-14T11:43:18.336Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:04:21.196Z",
+              "at": "2026-12-14T11:43:18.336Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 43,
+              "latencyMs": 63,
               "error": null
             }
           ],
@@ -2742,18 +2515,18 @@
           "label": "api health",
           "url": "https://ecovision-api-kur0.onrender.com/api/health",
           "status": 200,
-          "latencyMs": 95,
+          "latencyMs": 93,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:04:21.240Z",
+          "at": "2026-12-14T11:43:18.403Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:04:21.240Z",
+              "at": "2026-12-14T11:43:18.403Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 95,
+              "latencyMs": 93,
               "error": null
             }
           ],
@@ -2768,18 +2541,18 @@
           "label": "api meta",
           "url": "https://ecovision-api-kur0.onrender.com/api/meta",
           "status": 200,
-          "latencyMs": 88,
+          "latencyMs": 96,
           "ok": true,
           "expectJsonKey": "countries",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T11:04:21.335Z",
+          "at": "2026-12-14T11:43:18.496Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:04:21.335Z",
+              "at": "2026-12-14T11:43:18.496Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 88,
+              "latencyMs": 96,
               "error": null
             }
           ],
@@ -2792,7 +2565,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/ecovision",
-      "durationMs": 30646,
+      "durationMs": 29731,
       "viewports": [
         {
           "viewport": {
@@ -2804,7 +2577,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2791,
+          "durationMs": 2138,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__320x568.png",
           "screenshotOk": true,
@@ -2818,7 +2591,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3355,
+                "top": 3425,
                 "width": 470,
                 "height": 314
               }
@@ -2830,7 +2603,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3370,
+                "top": 3440,
                 "width": 440,
                 "height": 24
               }
@@ -2842,7 +2615,7 @@
               "rect": {
                 "left": 380,
                 "right": 473,
-                "top": 3370,
+                "top": 3440,
                 "width": 93,
                 "height": 24
               }
@@ -2854,7 +2627,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3406,
+                "top": 3476,
                 "width": 440,
                 "height": 248
               }
@@ -2866,7 +2639,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3406,
+                "top": 3476,
                 "width": 440,
                 "height": 248
               }
@@ -2878,7 +2651,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3434,
+                "top": 3504,
                 "width": 440,
                 "height": 220
               }
@@ -2890,7 +2663,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3681,
+                "top": 3751,
                 "width": 470,
                 "height": 747
               }
@@ -2902,7 +2675,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3696,
+                "top": 3766,
                 "width": 440,
                 "height": 43
               }
@@ -2916,7 +2689,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3813,
+                "top": 3883,
                 "width": 440,
                 "height": 44
               }
@@ -2928,7 +2701,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3861,
+                "top": 3931,
                 "width": 440,
                 "height": 44
               }
@@ -2940,7 +2713,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3909,
+                "top": 3979,
                 "width": 440,
                 "height": 44
               }
@@ -2952,7 +2725,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3957,
+                "top": 4027,
                 "width": 440,
                 "height": 44
               }
@@ -2964,7 +2737,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 4005,
+                "top": 4075,
                 "width": 440,
                 "height": 44
               }
@@ -2976,7 +2749,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 4053,
+                "top": 4123,
                 "width": 440,
                 "height": 44
               }
@@ -2988,7 +2761,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 4101,
+                "top": 4171,
                 "width": 440,
                 "height": 44
               }
@@ -3000,7 +2773,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 4149,
+                "top": 4219,
                 "width": 440,
                 "height": 44
               }
@@ -3008,8 +2781,28 @@
           ],
           "overlaps": [],
           "interactiveCount": 59,
-          "smallTargetCount": 6,
+          "smallTargetCount": 5,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "What was checked",
+              "rect": {
+                "left": 169,
+                "right": 283,
+                "top": 2078,
+                "width": 114,
+                "height": 16
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 284,
+                "height": 118
+              }
+            },
             {
               "tag": "a",
               "cls": "",
@@ -3017,7 +2810,7 @@
               "rect": {
                 "left": 34,
                 "right": 151,
-                "top": 11784,
+                "top": 11854,
                 "width": 117,
                 "height": 14
               },
@@ -3037,7 +2830,7 @@
               "rect": {
                 "left": 34,
                 "right": 143,
-                "top": 12126,
+                "top": 12196,
                 "width": 109,
                 "height": 14
               },
@@ -3057,7 +2850,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12467,
+                "top": 12537,
                 "width": 74,
                 "height": 14
               },
@@ -3077,7 +2870,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12809,
+                "top": 12879,
                 "width": 74,
                 "height": 14
               },
@@ -3089,64 +2882,17 @@
                 "width": 252,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 0,
-                "right": 63,
-                "top": 16399,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 320,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 70,
-                "right": 129,
-                "top": 16399,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 320,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 16456,
+          "documentHeight": 16526,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -3158,7 +2904,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -3172,7 +2918,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2111,
+          "durationMs": 2046,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__360x800.png",
           "screenshotOk": true,
@@ -3186,7 +2932,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3177,
+                "top": 3218,
                 "width": 470,
                 "height": 314
               }
@@ -3198,7 +2944,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3192,
+                "top": 3233,
                 "width": 440,
                 "height": 24
               }
@@ -3210,7 +2956,7 @@
               "rect": {
                 "left": 380,
                 "right": 473,
-                "top": 3192,
+                "top": 3233,
                 "width": 93,
                 "height": 24
               }
@@ -3222,7 +2968,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3228,
+                "top": 3269,
                 "width": 440,
                 "height": 248
               }
@@ -3234,7 +2980,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3228,
+                "top": 3269,
                 "width": 440,
                 "height": 248
               }
@@ -3246,7 +2992,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3256,
+                "top": 3297,
                 "width": 440,
                 "height": 220
               }
@@ -3258,7 +3004,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3503,
+                "top": 3544,
                 "width": 470,
                 "height": 747
               }
@@ -3270,7 +3016,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3518,
+                "top": 3559,
                 "width": 440,
                 "height": 43
               }
@@ -3284,7 +3030,7 @@
               "rect": {
                 "left": 327,
                 "right": 400,
-                "top": 3576,
+                "top": 3618,
                 "width": 73,
                 "height": 44
               }
@@ -3296,7 +3042,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3634,
+                "top": 3676,
                 "width": 440,
                 "height": 44
               }
@@ -3308,7 +3054,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3682,
+                "top": 3724,
                 "width": 440,
                 "height": 44
               }
@@ -3320,7 +3066,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3730,
+                "top": 3772,
                 "width": 440,
                 "height": 44
               }
@@ -3332,7 +3078,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3778,
+                "top": 3820,
                 "width": 440,
                 "height": 44
               }
@@ -3344,7 +3090,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3826,
+                "top": 3868,
                 "width": 440,
                 "height": 44
               }
@@ -3356,7 +3102,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3874,
+                "top": 3916,
                 "width": 440,
                 "height": 44
               }
@@ -3368,7 +3114,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3922,
+                "top": 3964,
                 "width": 440,
                 "height": 44
               }
@@ -3376,7 +3122,7 @@
           ],
           "overlaps": [],
           "interactiveCount": 59,
-          "smallTargetCount": 6,
+          "smallTargetCount": 4,
           "smallTargets": [
             {
               "tag": "a",
@@ -3385,7 +3131,7 @@
               "rect": {
                 "left": 34,
                 "right": 151,
-                "top": 11385,
+                "top": 11426,
                 "width": 117,
                 "height": 14
               },
@@ -3405,7 +3151,7 @@
               "rect": {
                 "left": 34,
                 "right": 143,
-                "top": 11753,
+                "top": 11795,
                 "width": 109,
                 "height": 14
               },
@@ -3425,7 +3171,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12101,
+                "top": 12143,
                 "width": 74,
                 "height": 14
               },
@@ -3445,7 +3191,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12449,
+                "top": 12491,
                 "width": 74,
                 "height": 14
               },
@@ -3457,64 +3203,17 @@
                 "width": 292,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 0,
-                "right": 63,
-                "top": 15856,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 360,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 70,
-                "right": 129,
-                "top": 15856,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 360,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 15913,
+          "documentHeight": 15954,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -3526,7 +3225,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -3540,7 +3239,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2038,
+          "durationMs": 2100,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__375x812.png",
           "screenshotOk": true,
@@ -3554,7 +3253,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3185,
+                "top": 3226,
                 "width": 470,
                 "height": 314
               }
@@ -3566,7 +3265,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3200,
+                "top": 3241,
                 "width": 440,
                 "height": 24
               }
@@ -3578,7 +3277,7 @@
               "rect": {
                 "left": 380,
                 "right": 473,
-                "top": 3200,
+                "top": 3241,
                 "width": 93,
                 "height": 24
               }
@@ -3590,7 +3289,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3236,
+                "top": 3278,
                 "width": 440,
                 "height": 248
               }
@@ -3602,7 +3301,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3236,
+                "top": 3278,
                 "width": 440,
                 "height": 248
               }
@@ -3614,7 +3313,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3264,
+                "top": 3306,
                 "width": 440,
                 "height": 220
               }
@@ -3626,7 +3325,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3511,
+                "top": 3553,
                 "width": 470,
                 "height": 747
               }
@@ -3638,7 +3337,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3526,
+                "top": 3568,
                 "width": 440,
                 "height": 43
               }
@@ -3652,7 +3351,7 @@
               "rect": {
                 "left": 327,
                 "right": 400,
-                "top": 3585,
+                "top": 3626,
                 "width": 73,
                 "height": 44
               }
@@ -3664,7 +3363,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3643,
+                "top": 3684,
                 "width": 440,
                 "height": 44
               }
@@ -3676,7 +3375,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3691,
+                "top": 3732,
                 "width": 440,
                 "height": 44
               }
@@ -3688,7 +3387,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3739,
+                "top": 3780,
                 "width": 440,
                 "height": 44
               }
@@ -3700,7 +3399,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3787,
+                "top": 3828,
                 "width": 440,
                 "height": 44
               }
@@ -3712,7 +3411,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3835,
+                "top": 3876,
                 "width": 440,
                 "height": 44
               }
@@ -3724,7 +3423,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3883,
+                "top": 3924,
                 "width": 440,
                 "height": 44
               }
@@ -3736,7 +3435,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3931,
+                "top": 3972,
                 "width": 440,
                 "height": 44
               }
@@ -3744,7 +3443,7 @@
           ],
           "overlaps": [],
           "interactiveCount": 59,
-          "smallTargetCount": 6,
+          "smallTargetCount": 4,
           "smallTargets": [
             {
               "tag": "a",
@@ -3753,7 +3452,7 @@
               "rect": {
                 "left": 34,
                 "right": 151,
-                "top": 11360,
+                "top": 11401,
                 "width": 117,
                 "height": 14
               },
@@ -3773,7 +3472,7 @@
               "rect": {
                 "left": 34,
                 "right": 143,
-                "top": 11738,
+                "top": 11779,
                 "width": 109,
                 "height": 14
               },
@@ -3793,7 +3492,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12096,
+                "top": 12137,
                 "width": 74,
                 "height": 14
               },
@@ -3813,7 +3512,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12454,
+                "top": 12495,
                 "width": 74,
                 "height": 14
               },
@@ -3825,64 +3524,17 @@
                 "width": 307,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 0,
-                "right": 63,
-                "top": 15819,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 375,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 70,
-                "right": 129,
-                "top": 15819,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 375,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 15876,
+          "documentHeight": 15917,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -3894,7 +3546,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -3908,7 +3560,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2040,
+          "durationMs": 2032,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__390x844.png",
           "screenshotOk": true,
@@ -3922,7 +3574,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3081,
+                "top": 3104,
                 "width": 470,
                 "height": 314
               }
@@ -3934,7 +3586,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3096,
+                "top": 3119,
                 "width": 440,
                 "height": 24
               }
@@ -3946,7 +3598,7 @@
               "rect": {
                 "left": 380,
                 "right": 473,
-                "top": 3096,
+                "top": 3119,
                 "width": 93,
                 "height": 24
               }
@@ -3958,7 +3610,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3132,
+                "top": 3155,
                 "width": 440,
                 "height": 248
               }
@@ -3970,7 +3622,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3132,
+                "top": 3155,
                 "width": 440,
                 "height": 248
               }
@@ -3982,7 +3634,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3160,
+                "top": 3183,
                 "width": 440,
                 "height": 220
               }
@@ -3994,7 +3646,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3407,
+                "top": 3430,
                 "width": 470,
                 "height": 747
               }
@@ -4006,7 +3658,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3422,
+                "top": 3445,
                 "width": 440,
                 "height": 43
               }
@@ -4020,7 +3672,7 @@
               "rect": {
                 "left": 327,
                 "right": 400,
-                "top": 3481,
+                "top": 3503,
                 "width": 73,
                 "height": 44
               }
@@ -4032,7 +3684,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3539,
+                "top": 3561,
                 "width": 440,
                 "height": 44
               }
@@ -4044,7 +3696,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3587,
+                "top": 3609,
                 "width": 440,
                 "height": 44
               }
@@ -4056,7 +3708,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3635,
+                "top": 3657,
                 "width": 440,
                 "height": 44
               }
@@ -4068,7 +3720,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3683,
+                "top": 3705,
                 "width": 440,
                 "height": 44
               }
@@ -4080,7 +3732,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3731,
+                "top": 3753,
                 "width": 440,
                 "height": 44
               }
@@ -4092,7 +3744,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3779,
+                "top": 3801,
                 "width": 440,
                 "height": 44
               }
@@ -4104,7 +3756,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3827,
+                "top": 3849,
                 "width": 440,
                 "height": 44
               }
@@ -4112,8 +3764,28 @@
           ],
           "overlaps": [],
           "interactiveCount": 59,
-          "smallTargetCount": 6,
+          "smallTargetCount": 5,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "What was checked",
+              "rect": {
+                "left": 195,
+                "right": 309,
+                "top": 1844,
+                "width": 114,
+                "height": 16
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 354,
+                "height": 98
+              }
+            },
             {
               "tag": "a",
               "cls": "",
@@ -4121,7 +3793,7 @@
               "rect": {
                 "left": 34,
                 "right": 151,
-                "top": 11178,
+                "top": 11200,
                 "width": 117,
                 "height": 14
               },
@@ -4141,7 +3813,7 @@
               "rect": {
                 "left": 34,
                 "right": 143,
-                "top": 11546,
+                "top": 11568,
                 "width": 109,
                 "height": 14
               },
@@ -4161,7 +3833,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 11914,
+                "top": 11936,
                 "width": 74,
                 "height": 14
               },
@@ -4181,7 +3853,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12282,
+                "top": 12304,
                 "width": 74,
                 "height": 14
               },
@@ -4193,64 +3865,17 @@
                 "width": 322,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 0,
-                "right": 63,
-                "top": 15504,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 390,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 70,
-                "right": 129,
-                "top": 15504,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 390,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 15562,
+          "documentHeight": 15584,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -4262,7 +3887,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -4276,7 +3901,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2057,
+          "durationMs": 2140,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__430x932.png",
           "screenshotOk": true,
@@ -4290,7 +3915,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 2930,
+                "top": 2967,
                 "width": 470,
                 "height": 314
               }
@@ -4302,7 +3927,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 2945,
+                "top": 2982,
                 "width": 440,
                 "height": 24
               }
@@ -4314,7 +3939,7 @@
               "rect": {
                 "left": 380,
                 "right": 473,
-                "top": 2945,
+                "top": 2982,
                 "width": 93,
                 "height": 24
               }
@@ -4326,7 +3951,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 2981,
+                "top": 3018,
                 "width": 440,
                 "height": 248
               }
@@ -4338,7 +3963,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 2981,
+                "top": 3018,
                 "width": 440,
                 "height": 248
               }
@@ -4350,7 +3975,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3009,
+                "top": 3046,
                 "width": 440,
                 "height": 220
               }
@@ -4362,7 +3987,7 @@
               "rect": {
                 "left": 18,
                 "right": 488,
-                "top": 3256,
+                "top": 3293,
                 "width": 470,
                 "height": 747
               }
@@ -4374,7 +3999,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3271,
+                "top": 3308,
                 "width": 440,
                 "height": 43
               }
@@ -4388,7 +4013,7 @@
               "rect": {
                 "left": 400,
                 "right": 469,
-                "top": 3330,
+                "top": 3367,
                 "width": 69,
                 "height": 44
               }
@@ -4400,7 +4025,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3388,
+                "top": 3425,
                 "width": 440,
                 "height": 44
               }
@@ -4412,7 +4037,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3436,
+                "top": 3473,
                 "width": 440,
                 "height": 44
               }
@@ -4424,7 +4049,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3484,
+                "top": 3521,
                 "width": 440,
                 "height": 44
               }
@@ -4436,7 +4061,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3532,
+                "top": 3569,
                 "width": 440,
                 "height": 44
               }
@@ -4448,7 +4073,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3580,
+                "top": 3617,
                 "width": 440,
                 "height": 44
               }
@@ -4460,7 +4085,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3628,
+                "top": 3665,
                 "width": 440,
                 "height": 44
               }
@@ -4472,7 +4097,7 @@
               "rect": {
                 "left": 33,
                 "right": 473,
-                "top": 3676,
+                "top": 3713,
                 "width": 440,
                 "height": 44
               }
@@ -4480,8 +4105,28 @@
           ],
           "overlaps": [],
           "interactiveCount": 59,
-          "smallTargetCount": 6,
+          "smallTargetCount": 5,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "What was checked",
+              "rect": {
+                "left": 102,
+                "right": 216,
+                "top": 1755,
+                "width": 114,
+                "height": 16
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 394,
+                "height": 98
+              }
+            },
             {
               "tag": "a",
               "cls": "",
@@ -4489,7 +4134,7 @@
               "rect": {
                 "left": 34,
                 "right": 151,
-                "top": 10968,
+                "top": 11005,
                 "width": 117,
                 "height": 14
               },
@@ -4509,7 +4154,7 @@
               "rect": {
                 "left": 34,
                 "right": 143,
-                "top": 11363,
+                "top": 11400,
                 "width": 109,
                 "height": 14
               },
@@ -4529,7 +4174,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 11757,
+                "top": 11795,
                 "width": 74,
                 "height": 14
               },
@@ -4549,7 +4194,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 12152,
+                "top": 12189,
                 "width": 74,
                 "height": 14
               },
@@ -4561,64 +4206,17 @@
                 "width": 362,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 0,
-                "right": 63,
-                "top": 15091,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 430,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 70,
-                "right": 129,
-                "top": 15091,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 430,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 15148,
+          "documentHeight": 15186,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -4630,7 +4228,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -4644,7 +4242,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2175,
+          "durationMs": 2210,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__600x960.png",
           "screenshotOk": true,
@@ -4654,8 +4252,28 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 60,
-          "smallTargetCount": 6,
+          "smallTargetCount": 5,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "What was checked",
+              "rect": {
+                "left": 114,
+                "right": 228,
+                "top": 1613,
+                "width": 114,
+                "height": 16
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 564,
+                "height": 79
+              }
+            },
             {
               "tag": "a",
               "cls": "",
@@ -4663,7 +4281,7 @@
               "rect": {
                 "left": 34,
                 "right": 151,
-                "top": 10543,
+                "top": 10521,
                 "width": 117,
                 "height": 14
               },
@@ -4683,7 +4301,7 @@
               "rect": {
                 "left": 322,
                 "right": 431,
-                "top": 10543,
+                "top": 10521,
                 "width": 109,
                 "height": 14
               },
@@ -4703,7 +4321,7 @@
               "rect": {
                 "left": 34,
                 "right": 108,
-                "top": 10879,
+                "top": 10858,
                 "width": 74,
                 "height": 14
               },
@@ -4723,7 +4341,7 @@
               "rect": {
                 "left": 322,
                 "right": 396,
-                "top": 10879,
+                "top": 10858,
                 "width": 74,
                 "height": 14
               },
@@ -4735,64 +4353,17 @@
                 "width": 244,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 0,
-                "right": 63,
-                "top": 13257,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 600,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 70,
-                "right": 129,
-                "top": 13257,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 600,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 13314,
+          "documentHeight": 13292,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -4804,7 +4375,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -4818,7 +4389,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2807,
+          "durationMs": 2194,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__768x1024.png",
           "screenshotOk": true,
@@ -4828,8 +4399,28 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 60,
-          "smallTargetCount": 6,
+          "smallTargetCount": 5,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "What was checked",
+              "rect": {
+                "left": 430,
+                "right": 544,
+                "top": 1469,
+                "width": 114,
+                "height": 16
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 720,
+                "height": 59
+              }
+            },
             {
               "tag": "a",
               "cls": "",
@@ -4837,7 +4428,7 @@
               "rect": {
                 "left": 40,
                 "right": 157,
-                "top": 8903,
+                "top": 8856,
                 "width": 117,
                 "height": 14
               },
@@ -4857,7 +4448,7 @@
               "rect": {
                 "left": 407,
                 "right": 516,
-                "top": 8903,
+                "top": 8856,
                 "width": 109,
                 "height": 14
               },
@@ -4877,7 +4468,7 @@
               "rect": {
                 "left": 40,
                 "right": 114,
-                "top": 9272,
+                "top": 9225,
                 "width": 74,
                 "height": 14
               },
@@ -4897,7 +4488,7 @@
               "rect": {
                 "left": 407,
                 "right": 481,
-                "top": 9272,
+                "top": 9225,
                 "width": 74,
                 "height": 14
               },
@@ -4909,64 +4500,17 @@
                 "width": 321,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 393,
-                "right": 456,
-                "top": 11262,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 375,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 463,
-                "right": 522,
-                "top": 11262,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 375,
-                "height": 19
-              }
             }
           ],
-          "documentHeight": 11339,
+          "documentHeight": 11291,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -4978,7 +4522,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -4992,7 +4536,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2359,
+          "durationMs": 2320,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1024x768.png",
           "screenshotOk": true,
@@ -5002,8 +4546,28 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 65,
-          "smallTargetCount": 6,
+          "smallTargetCount": 5,
           "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "What was checked",
+              "rect": {
+                "left": 213,
+                "right": 327,
+                "top": 1520,
+                "width": 114,
+                "height": 16
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 952,
+                "height": 59
+              }
+            },
             {
               "tag": "a",
               "cls": "",
@@ -5083,46 +4647,6 @@
                 "width": 212,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 521,
-                "right": 584,
-                "top": 9283,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 503,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 591,
-                "right": 650,
-                "top": 9283,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 503,
-                "height": 19
-              }
             }
           ],
           "documentHeight": 9360,
@@ -5130,17 +4654,10 @@
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -5152,7 +4669,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -5166,7 +4683,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2293,
+          "durationMs": 2387,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1280x800.png",
           "screenshotOk": true,
@@ -5176,7 +4693,7 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 72,
-          "smallTargetCount": 6,
+          "smallTargetCount": 4,
           "smallTargets": [
             {
               "tag": "a",
@@ -5257,46 +4774,6 @@
                 "width": 281,
                 "height": 20
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 974,
-                "right": 1037,
-                "top": 9035,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 307,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 1044,
-                "right": 1103,
-                "top": 9035,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 307,
-                "height": 19
-              }
             }
           ],
           "documentHeight": 9190,
@@ -5304,17 +4781,10 @@
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -5326,7 +4796,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -5340,7 +4810,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2299,
+          "durationMs": 2410,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1366x768.png",
           "screenshotOk": true,
@@ -5350,7 +4820,7 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 72,
-          "smallTargetCount": 6,
+          "smallTargetCount": 4,
           "smallTargets": [
             {
               "tag": "a",
@@ -5431,46 +4901,6 @@
                 "width": 292,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 1038,
-                "right": 1101,
-                "top": 8958,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 328,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 1108,
-                "right": 1167,
-                "top": 8958,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 328,
-                "height": 19
-              }
             }
           ],
           "documentHeight": 9093,
@@ -5478,17 +4908,10 @@
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -5500,7 +4923,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         },
@@ -5514,7 +4937,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2858,
+          "durationMs": 3211,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1440x900.png",
           "screenshotOk": true,
@@ -5524,7 +4947,7 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 72,
-          "smallTargetCount": 6,
+          "smallTargetCount": 4,
           "smallTargets": [
             {
               "tag": "a",
@@ -5605,46 +5028,6 @@
                 "width": 286,
                 "height": 20
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 1094,
-                "right": 1157,
-                "top": 9001,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 347,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 1164,
-                "right": 1223,
-                "top": 9001,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 347,
-                "height": 19
-              }
             }
           ],
           "documentHeight": 9137,
@@ -5652,17 +5035,10 @@
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -5674,7 +5050,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": {
               "animationsDefault": 11,
               "animationsReduced": 4,
@@ -5692,7 +5068,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2536,
+          "durationMs": 2380,
           "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1920x1080.png",
           "screenshotOk": true,
@@ -5702,7 +5078,7 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 72,
-          "smallTargetCount": 6,
+          "smallTargetCount": 4,
           "smallTargets": [
             {
               "tag": "a",
@@ -5783,46 +5159,6 @@
                 "width": 324,
                 "height": 17
               }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "Repository",
-              "rect": {
-                "left": 1454,
-                "right": 1517,
-                "top": 8965,
-                "width": 63,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 467,
-                "height": 19
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "API health",
-              "rect": {
-                "left": 1524,
-                "right": 1583,
-                "top": 8965,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 467,
-                "height": 19
-              }
             }
           ],
           "documentHeight": 9061,
@@ -5830,17 +5166,10 @@
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [
-            "Failed to load resource: the server responded with a status of 502 ()"
-          ],
+          "consoleErrors": [],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [
-            {
-              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
-              "status": 502
-            }
-          ],
+          "badResponses": [],
           "images": {
             "count": 6,
             "oversized": 0,
@@ -5852,7 +5181,7 @@
           },
           "animations": {
             "running": 11,
-            "animatedElements": 89,
+            "animatedElements": 88,
             "reducedMotion": null
           }
         }
@@ -5974,9 +5303,9 @@
           "variant": "mobile",
           "ok": true,
           "scores": {
-            "performance": 97,
+            "performance": 96,
             "accessibility": 100,
-            "best-practices": 96,
+            "best-practices": 100,
             "seo": 100
           },
           "metrics": [
@@ -5984,7 +5313,7 @@
               "id": "largest-contentful-paint",
               "score": 0.93,
               "display": "2.3 s",
-              "numericValue": 2283.9815000000003,
+              "numericValue": 2300.272,
               "title": "Largest Contentful Paint"
             },
             {
@@ -5996,23 +5325,23 @@
             },
             {
               "id": "total-blocking-time",
-              "score": 1,
-              "display": "50 ms",
-              "numericValue": 46.246999999999844,
+              "score": 0.96,
+              "display": "130 ms",
+              "numericValue": 131.71900000000005,
               "title": "Total Blocking Time"
             },
             {
               "id": "first-contentful-paint",
-              "score": 0.89,
+              "score": 0.88,
               "display": "1.8 s",
-              "numericValue": 1829.4634999999998,
+              "numericValue": 1842.5860000000002,
               "title": "First Contentful Paint"
             },
             {
               "id": "speed-index",
               "score": 1,
               "display": "1.8 s",
-              "numericValue": 1829.4634999999998,
+              "numericValue": 1842.5860000000002,
               "title": "Speed Index"
             }
           ],
@@ -6048,7 +5377,7 @@
           ],
           "a11yFailures": [],
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json",
-          "durationMs": 11474,
+          "durationMs": 9952,
           "lighthouseVersion": "12.8.2"
         }
       ],
@@ -6075,9 +5404,9 @@
           "docsOnly": false,
           "unreleasedFiles": [],
           "unreleasedCount": 0,
-          "deployedSha": "3433e01",
-          "repoSha": "3433e01",
-          "deployedAt": "2026-12-14T11:02:09.421Z",
+          "deployedSha": "d99f198",
+          "repoSha": "d99f198",
+          "deployedAt": "2026-12-14T11:18:53.839Z",
           "reason": "deployed commit is the latest commit on main"
         },
         "security": {
@@ -6136,12 +5465,12 @@
         "functionality": {
           "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (43 ms); api health: 200 (95 ms); api meta: 200 (88 ms)"
+          "evidence": "frontend: 200 (63 ms); api health: 200 (93 ms); api meta: 200 (96 ms)"
         },
         "responsive": {
-          "value": "0/12 viewports clean",
+          "value": "7/12 viewports clean",
           "ok": false,
-          "evidence": "320x568: overflow 488px, 8 clipped control(s), 1 console error(s); 360x800: overflow 488px, 8 clipped control(s), 1 console error(s); 375x812: overflow 488px, 8 clipped control(s), 1 console error(s); 390x844: overflow 488px, 8 clipped control(s), 1 console error(s); 430x932: overflow 488px, 8 clipped control(s), 1 console error(s); 600x960: 1 console error(s); 768x1024: 1 console error(s); 1024x768: 1 console error(s); 1280x800: 1 console error(s); 1366x768: 1 console error(s); 1440x900: 1 console error(s); 1920x1080: 1 console error(s)"
+          "evidence": "320x568: overflow 488px, 8 clipped control(s); 360x800: overflow 488px, 8 clipped control(s); 375x812: overflow 488px, 8 clipped control(s); 390x844: overflow 488px, 8 clipped control(s); 430x932: overflow 488px, 8 clipped control(s)"
         },
         "images": {
           "value": "6 images, 0 oversized",
@@ -6149,7 +5478,7 @@
           "evidence": "formats: image/webp; oversized = natural width more than 2.2x displayed width"
         },
         "animations": {
-          "value": "89 animated elements, reduced-motion respected",
+          "value": "88 animated elements, reduced-motion respected",
           "ok": true,
           "evidence": "running animations at 1440x900: 11 default, 4 with prefers-reduced-motion: reduce"
         },
@@ -6164,7 +5493,7 @@
           "evidence": "this harness runs from outside the repository and cannot see a project's test suite"
         },
         "performance": {
-          "value": "mobile 97 · desktop 86",
+          "value": "mobile 96 · desktop 86",
           "ok": null,
           "evidence": "Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__desktop.json"
         },
@@ -6174,9 +5503,9 @@
           "evidence": "failing audits (mobile): none"
         },
         "production": {
-          "value": "failed",
-          "ok": false,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 1 · API: 2/2 · internal links: 1/1 dead"
+          "value": "verified",
+          "ok": true,
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 2/2 · internal links: 1/1 dead"
         }
       }
     },
@@ -7088,18 +6417,18 @@
           "label": "frontend",
           "url": "https://staysense-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 96,
+          "latencyMs": 62,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:03:30.155Z",
+          "at": "2026-12-14T11:41:46.459Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:03:30.155Z",
+              "at": "2026-12-14T11:41:46.459Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 96,
+              "latencyMs": 62,
               "error": null
             }
           ],
@@ -7112,7 +6441,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/staysense-ai",
-      "durationMs": 23528,
+      "durationMs": 24564,
       "viewports": [
         {
           "viewport": {
@@ -7124,7 +6453,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1718,
+          "durationMs": 1786,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__320x568.png",
           "screenshotOk": true,
@@ -7134,130 +6463,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 6,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 181,
-                "top": 2415,
-                "width": 149,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 272,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 193,
-                "right": 252,
-                "top": 2415,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 272,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 156,
-                "top": 2456,
-                "width": 124,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 272,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 168,
-                "right": 227,
-                "top": 2456,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 272,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 182,
-                "top": 2498,
-                "width": 150,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 272,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 194,
-                "right": 253,
-                "top": 2498,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 272,
-                "height": 41
-              }
-            }
-          ],
-          "documentHeight": 2425,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2428,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -7292,7 +6500,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1710,
+          "durationMs": 1805,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__360x800.png",
           "screenshotOk": true,
@@ -7302,298 +6510,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 6,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 181,
-                "top": 2350,
-                "width": 149,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 312,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 193,
-                "right": 252,
-                "top": 2350,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 312,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 156,
-                "top": 2391,
-                "width": 124,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 312,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 168,
-                "right": 227,
-                "top": 2391,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 312,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 182,
-                "top": 2433,
-                "width": 150,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 312,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 194,
-                "right": 253,
-                "top": 2433,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 312,
-                "height": 41
-              }
-            }
-          ],
-          "documentHeight": 2360,
-          "h1": [
-            "Find your\nkind of stay."
-          ],
-          "title": "StaySense | Travel research and trip planning",
-          "consoleErrors": [],
-          "pageErrors": [],
-          "failedRequests": [],
-          "badResponses": [],
-          "images": {
-            "count": 5,
-            "oversized": 0,
-            "oversizedSample": [],
-            "formats": [
-              "image/webp",
-              "image/svg+xml"
-            ],
-            "bytes": 100336
-          },
-          "animations": {
-            "running": 0,
-            "animatedElements": 8,
-            "reducedMotion": null
-          }
-        },
-        {
-          "viewport": {
-            "name": "375x812",
-            "width": 375,
-            "height": 812,
-            "label": "phone"
-          },
-          "status": 200,
-          "navigationError": null,
-          "probeError": null,
-          "durationMs": 1732,
-          "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
-          "screenshot": "staysense-ai/staysense-ai__375x812.png",
-          "screenshotOk": true,
-          "scrollWidth": 375,
-          "overflow": false,
-          "wide": [],
-          "clipped": [],
-          "overlaps": [],
-          "interactiveCount": 19,
-          "smallTargetCount": 6,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 181,
-                "top": 2398,
-                "width": 149,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 327,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 193,
-                "right": 252,
-                "top": 2398,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 327,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 156,
-                "top": 2439,
-                "width": 124,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 327,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 168,
-                "right": 227,
-                "top": 2439,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 327,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 182,
-                "top": 2480,
-                "width": 150,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 327,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 194,
-                "right": 253,
-                "top": 2480,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 327,
-                "height": 41
-              }
-            }
-          ],
-          "documentHeight": 2408,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2363,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -7620,6 +6539,53 @@
         },
         {
           "viewport": {
+            "name": "375x812",
+            "width": 375,
+            "height": 812,
+            "label": "phone"
+          },
+          "status": 200,
+          "navigationError": null,
+          "probeError": null,
+          "durationMs": 1783,
+          "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
+          "screenshot": "staysense-ai/staysense-ai__375x812.png",
+          "screenshotOk": true,
+          "scrollWidth": 375,
+          "overflow": false,
+          "wide": [],
+          "clipped": [],
+          "overlaps": [],
+          "interactiveCount": 19,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2411,
+          "h1": [
+            "Find your\nkind of stay."
+          ],
+          "title": "StaySense | Travel research and trip planning",
+          "consoleErrors": [],
+          "pageErrors": [],
+          "failedRequests": [],
+          "badResponses": [],
+          "images": {
+            "count": 5,
+            "oversized": 0,
+            "oversizedSample": [],
+            "formats": [
+              "image/webp",
+              "image/svg+xml"
+            ],
+            "bytes": 100336
+          },
+          "animations": {
+            "running": 0,
+            "animatedElements": 8,
+            "reducedMotion": null
+          }
+        },
+        {
+          "viewport": {
             "name": "390x844",
             "width": 390,
             "height": 844,
@@ -7628,7 +6594,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1738,
+          "durationMs": 1783,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__390x844.png",
           "screenshotOk": true,
@@ -7638,130 +6604,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 6,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 181,
-                "top": 2433,
-                "width": 149,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 342,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 193,
-                "right": 252,
-                "top": 2433,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 342,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 156,
-                "top": 2474,
-                "width": 124,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 342,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 168,
-                "right": 227,
-                "top": 2474,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 342,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 182,
-                "top": 2516,
-                "width": 150,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 342,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 194,
-                "right": 253,
-                "top": 2516,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 342,
-                "height": 41
-              }
-            }
-          ],
-          "documentHeight": 2443,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2446,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -7796,7 +6641,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1763,
+          "durationMs": 1788,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__430x932.png",
           "screenshotOk": true,
@@ -7806,130 +6651,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 6,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 181,
-                "top": 2527,
-                "width": 149,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 382,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 193,
-                "right": 252,
-                "top": 2527,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 382,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 156,
-                "top": 2569,
-                "width": 124,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 382,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 168,
-                "right": 227,
-                "top": 2569,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 382,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 32,
-                "right": 182,
-                "top": 2610,
-                "width": 150,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 382,
-                "height": 41
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 194,
-                "right": 253,
-                "top": 2610,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 382,
-                "height": 41
-              }
-            }
-          ],
-          "documentHeight": 2537,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2540,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -7943,8 +6667,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/svg+xml",
-              "image/webp"
+              "image/webp",
+              "image/svg+xml"
             ],
             "bytes": 100336
           },
@@ -7964,7 +6688,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1822,
+          "durationMs": 1856,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__600x960.png",
           "screenshotOk": true,
@@ -7974,70 +6698,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 3,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 501,
-                "right": 560,
-                "top": 2735,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 145
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 510,
-                "right": 568,
-                "top": 2859,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 510,
-                "right": 568,
-                "top": 2984,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            }
-          ],
-          "documentHeight": 2683,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 2686,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -8072,7 +6735,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1765,
+          "durationMs": 1810,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__768x1024.png",
           "screenshotOk": true,
@@ -8082,70 +6745,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 3,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 659,
-                "right": 718,
-                "top": 1743,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 145
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 668,
-                "right": 726,
-                "top": 1867,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 668,
-                "right": 726,
-                "top": 1992,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            }
-          ],
-          "documentHeight": 1692,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 1699,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -8180,7 +6782,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1778,
+          "durationMs": 1819,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1024x768.png",
           "screenshotOk": true,
@@ -8190,70 +6792,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 3,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 915,
-                "right": 974,
-                "top": 1336,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 145
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 924,
-                "right": 982,
-                "top": 1460,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 924,
-                "right": 982,
-                "top": 1584,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            }
-          ],
-          "documentHeight": 1284,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 1291,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -8288,7 +6829,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1770,
+          "durationMs": 1897,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1280x800.png",
           "screenshotOk": true,
@@ -8298,70 +6839,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 3,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1171,
-                "right": 1230,
-                "top": 1440,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 145
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1180,
-                "right": 1238,
-                "top": 1564,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1180,
-                "right": 1238,
-                "top": 1688,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            }
-          ],
-          "documentHeight": 1388,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 1395,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -8375,8 +6855,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/webp",
-              "image/svg+xml"
+              "image/svg+xml",
+              "image/webp"
             ],
             "bytes": 220290
           },
@@ -8396,7 +6876,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1814,
+          "durationMs": 1882,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1366x768.png",
           "screenshotOk": true,
@@ -8406,70 +6886,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 3,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1224,
-                "right": 1283,
-                "top": 1455,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 145
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1233,
-                "right": 1291,
-                "top": 1580,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1233,
-                "right": 1291,
-                "top": 1704,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            }
-          ],
-          "documentHeight": 1404,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 1411,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -8483,8 +6902,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/webp",
-              "image/svg+xml"
+              "image/svg+xml",
+              "image/webp"
             ],
             "bytes": 220290
           },
@@ -8504,7 +6923,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2197,
+          "durationMs": 2339,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1440x900.png",
           "screenshotOk": true,
@@ -8514,70 +6933,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 3,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1261,
-                "right": 1320,
-                "top": 1466,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 145
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1270,
-                "right": 1328,
-                "top": 1590,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1270,
-                "right": 1328,
-                "top": 1714,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            }
-          ],
-          "documentHeight": 1414,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 1421,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -8591,8 +6949,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/webp",
-              "image/svg+xml"
+              "image/svg+xml",
+              "image/webp"
             ],
             "bytes": 220290
           },
@@ -8616,7 +6974,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1888,
+          "durationMs": 2097,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1920x1080.png",
           "screenshotOk": true,
@@ -8626,70 +6984,9 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 3,
-          "smallTargets": [
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1501,
-                "right": 1560,
-                "top": 1480,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 145
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1510,
-                "right": 1568,
-                "top": 1605,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            },
-            {
-              "tag": "a",
-              "cls": "",
-              "text": "",
-              "rect": {
-                "left": 1510,
-                "right": 1568,
-                "top": 1729,
-                "width": 59,
-                "height": 15
-              },
-              "inlineText": false,
-              "positioned": false,
-              "overlayPseudo": false,
-              "overlayCoversParent": false,
-              "parentSize": {
-                "width": 83,
-                "height": 124
-              }
-            }
-          ],
-          "documentHeight": 1429,
+          "smallTargetCount": 0,
+          "smallTargets": [],
+          "documentHeight": 1436,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -8819,35 +7116,35 @@
               "id": "largest-contentful-paint",
               "score": 0.99,
               "display": "1.7 s",
-              "numericValue": 1674.7060000000001,
+              "numericValue": 1721.17,
               "title": "Largest Contentful Paint"
             },
             {
               "id": "cumulative-layout-shift",
               "score": 1,
-              "display": "0.006",
-              "numericValue": 0.006201257087967475,
+              "display": "0.012",
+              "numericValue": 0.011838763531574273,
               "title": "Cumulative Layout Shift"
             },
             {
               "id": "total-blocking-time",
               "score": 1,
-              "display": "0 ms",
-              "numericValue": 0,
+              "display": "10 ms",
+              "numericValue": 12,
               "title": "Total Blocking Time"
             },
             {
               "id": "first-contentful-paint",
               "score": 0.99,
               "display": "1.1 s",
-              "numericValue": 1074.7060000000001,
+              "numericValue": 1121.17,
               "title": "First Contentful Paint"
             },
             {
               "id": "speed-index",
               "score": 1,
               "display": "1.1 s",
-              "numericValue": 1074.7060000000001,
+              "numericValue": 1121.17,
               "title": "Speed Index"
             }
           ],
@@ -8883,7 +7180,7 @@
           ],
           "a11yFailures": [],
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__mobile.json",
-          "durationMs": 7759,
+          "durationMs": 6724,
           "lighthouseVersion": "12.8.2"
         }
       ],
@@ -8910,9 +7207,9 @@
           "docsOnly": false,
           "unreleasedFiles": [],
           "unreleasedCount": 0,
-          "deployedSha": "a6a3c5d",
-          "repoSha": "a6a3c5d",
-          "deployedAt": "2026-12-14T03:33:08.365Z",
+          "deployedSha": "af730c8",
+          "repoSha": "af730c8",
+          "deployedAt": "2026-12-14T11:23:37.957Z",
           "reason": "deployed commit is the latest commit on main"
         },
         "security": {
@@ -8934,8 +7231,13 @@
         },
         "claims": {
           "ok": true,
-          "claimsVerified": false,
-          "files": []
+          "claimsVerified": true,
+          "files": [
+            {
+              "file": "DEPLOYMENT_REPORT.md",
+              "verifiedMentions": 1
+            }
+          ]
         },
         "render": {
           "ok": true,
@@ -8974,7 +7276,7 @@
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (96 ms)"
+          "evidence": "frontend: 200 (62 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",

@@ -1,6 +1,6 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T11:05:32.690Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:43:38.571Z · 11 projects · 12 viewports
 
 Built from measurements taken by the QA harness, not from what each project reports about itself.
 
@@ -32,11 +32,11 @@ Every viewport is judged once per assertion, so a project can be clean on overfl
 
 | Project | Status | Blocker class | P0 | P1 | P2 | API | Security | Overflow | Clipped | Overlaps | Console | Requests | Targets | Responsive | Tests | Tests (claimed) | Deployment | Live build | Docs | Self-report vs measurement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 82, 29 | VERIFIED | 30071eb live / 30071eb main | 8/8 | no verification claim found |
+| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 11/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | TESTING | not measured | CLAIMED 82, 29 | VERIFIED | 31123b7 live / 31123b7 main | 8/8 | no verification claim found |
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 3, 19 | VERIFIED | 5717fc2 live / 5717fc2 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
-| [EcoVision](https://ecovision-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 7/12 | 7/12 | 12/12 | 0/12 (12 errors) | 0/12 (12 failed) | 0/12 | TESTING | not measured | CLAIMED 37, 19 | VERIFIED | 3433e01 live / 3433e01 main | 8/8 | repo claims VERIFIED; harness disagrees |
+| [EcoVision](https://ecovision-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 7/12 | 7/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 37, 19 | VERIFIED | d99f198 live / d99f198 main | 8/8 | repo claims VERIFIED; harness disagrees |
 | [LangGraph Console](https://langgraph-support.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 148, 148 | VERIFIED | 44eb261 live / 44eb261 main | 8/8 | no verification claim found |
-| [StaySense](https://staysense-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 18, 28 | VERIFIED | a6a3c5d live / a6a3c5d main | 8/8 | no verification claim found |
+| [StaySense](https://staysense-soumyadeep.vercel.app) | TESTING | not measured columns | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 18, 28 | VERIFIED | af730c8 live / af730c8 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 80, 80 | VERIFIED | fc961a8 live / fc961a8 main | 8/8 | no verification claim found |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 128, 42 | VERIFIED | cb546fa live / cb546fa main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 39, 60 | VERIFIED | 1e73239 live / 1e73239 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
@@ -53,7 +53,7 @@ Not one of the ten tracked projects, measured with the same harness and the same
 
 ## Account-level blockers
 
-- **Vercel deployment cap** — the free plan allows 100 deployments per account per day. Measured in the last 24 hours: **100 of 100** (the API returns a page of 100, so this is a floor rather than an exact count), so the cap is used up. The oldest deployment still inside the window was created at 2026-12-13T12:57:30.575Z, so the first slot frees 24 hours after that, at 2026-12-14T12:57:30.575Z. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.
+- **Vercel deployment cap** — the free plan allows 100 deployments per account per day. Measured in the last 24 hours: **100 of 100** (the API returns a page of 100, so this is a floor rather than an exact count), so the cap is used up. The oldest deployment still inside the window was created at 2026-12-13T12:59:48.015Z, so the first slot frees 24 hours after that, at 2026-12-14T12:59:48.015Z. A project whose fix is pushed but not deployed is blocked on this cap, not on its own work. Any row marked BLOCKED in the Deployment column is in that state.
 
 ## Prerender standard
 
@@ -88,19 +88,7 @@ The measurement behind each failing cell, so a claim can be checked rather than 
 
 ### ProdIntel Analyst
 
-- 320x568: document scrollWidth 320 vs viewport 320 (no horizontal overflow); overlapping: button.btn over button by 35%; button.btn over button by 73%; button.btn over button by 73%; button.btn over button by 52%
-- 320x568: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 360x800: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 375x812: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 390x844: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 430x932: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 600x960: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 768x1024: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 1024x768: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 1280x800: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 1366x768: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 1440x900: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
-- 1920x1080: 1 control(s) under 24x24 px, e.g. a 93x19 "OpenAPI docs "
+- 320x568: document scrollWidth 320 vs viewport 320 (no horizontal overflow); overlapping: button.btn over button by 37%; button.btn over button by 37%
 
 ### EcoVision
 
@@ -109,34 +97,18 @@ The measurement behind each failing cell, so a claim can be checked rather than 
 - 375x812: document scrollWidth 488 vs viewport 375 (horizontal overflow); crossing the edge: button.seg__button at left 327 right 400; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473
 - 390x844: document scrollWidth 488 vs viewport 390 (horizontal overflow); crossing the edge: button.seg__button at left 327 right 400; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473
 - 430x932: document scrollWidth 488 vs viewport 430 (horizontal overflow); crossing the edge: button.seg__button at left 400 right 469; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473; button.rank-row at left 33 right 473
-- 320x568: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 360x800: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 375x812: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 390x844: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 430x932: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 600x960: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 768x1024: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 1024x768: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 1280x800: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 1366x768: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 1440x900: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- 1920x1080: 6 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
-- failed requests, seen at 320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080: 502 https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India
-
-### StaySense
-
-- 320x568: 6 control(s) under 24x24 px, e.g. a 149x15, a 59x15, a 124x15, a 59x15
-- 360x800: 6 control(s) under 24x24 px, e.g. a 149x15, a 59x15, a 124x15, a 59x15
-- 375x812: 6 control(s) under 24x24 px, e.g. a 149x15, a 59x15, a 124x15, a 59x15
-- 390x844: 6 control(s) under 24x24 px, e.g. a 149x15, a 59x15, a 124x15, a 59x15
-- 430x932: 6 control(s) under 24x24 px, e.g. a 149x15, a 59x15, a 124x15, a 59x15
-- 600x960: 3 control(s) under 24x24 px, e.g. a 59x15, a 59x15, a 59x15
-- 768x1024: 3 control(s) under 24x24 px, e.g. a 59x15, a 59x15, a 59x15
-- 1024x768: 3 control(s) under 24x24 px, e.g. a 59x15, a 59x15, a 59x15
-- 1280x800: 3 control(s) under 24x24 px, e.g. a 59x15, a 59x15, a 59x15
-- 1366x768: 3 control(s) under 24x24 px, e.g. a 59x15, a 59x15, a 59x15
-- 1440x900: 3 control(s) under 24x24 px, e.g. a 59x15, a 59x15, a 59x15
-- 1920x1080: 3 control(s) under 24x24 px, e.g. a 59x15, a 59x15, a 59x15
+- 320x568: 5 control(s) under 24x24 px, e.g. a 114x16 "What was checked", a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0"
+- 360x800: 4 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
+- 375x812: 4 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
+- 390x844: 5 control(s) under 24x24 px, e.g. a 114x16 "What was checked", a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0"
+- 430x932: 5 control(s) under 24x24 px, e.g. a 114x16 "What was checked", a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0"
+- 600x960: 5 control(s) under 24x24 px, e.g. a 114x16 "What was checked", a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0"
+- 768x1024: 5 control(s) under 24x24 px, e.g. a 114x16 "What was checked", a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0"
+- 1024x768: 5 control(s) under 24x24 px, e.g. a 114x16 "What was checked", a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0"
+- 1280x800: 4 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
+- 1366x768: 4 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
+- 1440x900: 4 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
+- 1920x1080: 4 control(s) under 24x24 px, e.g. a 117x14 "Shipon Karmakar · CC0", a 109x14 "Bernard Spragg · CC0", a 74x14 "Rawpixel · CC0", a 74x14 "Rawpixel · CC0"
 
 ### RAG Evidence Dashboard
 
@@ -191,11 +163,11 @@ A number measured against a local static server is a local floor, not a producti
 
 | Project | Rendering | Mobile performance | LCP | CLS | Raw Lighthouse report |
 | --- | --- | --- | --- | --- | --- |
-| ProdIntel Analyst | client-rendered SPA | 89 | 3.19 s | 0.025 | `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json` |
+| ProdIntel Analyst | client-rendered SPA | 65 | 3.19 s | 0.910 | `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json` |
 | Asteroid 3D | client-rendered SPA | 90 | 3.51 s | 0.000 | `reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json` |
-| EcoVision | client-rendered SPA | 97 | 2.28 s | 0.000 | `reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json` |
+| EcoVision | client-rendered SPA | 96 | 2.30 s | 0.000 | `reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json` |
 | LangGraph Console | client-rendered SPA | 97 | 2.07 s | 0.000 | `reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json` |
-| StaySense | client-rendered SPA | 100 | 1.67 s | 0.006 | `reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__mobile.json` |
+| StaySense | client-rendered SPA | 100 | 1.72 s | 0.012 | `reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__mobile.json` |
 | RAG Evidence Dashboard | client-rendered SPA | 87 | 2.95 s | 0.099 | `reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json` |
 | AgentGuard | client-rendered SPA | 91 | 2.75 s | 0.001 | `reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json` |
 | SkillSnap | client-rendered SPA | 100 | 1.53 s | 0.002 | `reports/2026-12-13T19-05-00/lighthouse/skillsnap/lighthouse__mobile.json` |
@@ -216,15 +188,15 @@ URL https://prodintel-soumyadeep.vercel.app · repo Soumyadeep143/ProdIntel-Anal
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
 - **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (0/12): 12 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Targets** (12/12): every interactive element at least 24x24 px at all 12 viewports
 - **Responsive** (TESTING): 12/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 82, 29): read from Soumyadeep143/ProdIntel-Analyst/TEST_REPORT.md: `cd backend && python3 -m pytest -q` → **82 passed, 7 skipped, 2 warnings in 1.45s** / `npx vitest run` → **29 passed in 6 files**. `npx eslint src tests scripts` → clean. `npm run build` → clean. / **Result: 10 passed in 24.5 s**, covering the store round-trip, lexical and vector retrieval, / database: 107 passed, 11 skipped.
-- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed 30071eb, main 30071eb)
+- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed 31123b7, main 31123b7)
 - **Docs** (not measured): 8/8 required documents present
 - **Blocker class**: measured faults
 - **Rendering**: client-rendered SPA — 187 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
-- **Mobile Lighthouse**: performance 89, LCP 3.2 s; raw report `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json`
+- **Mobile Lighthouse**: performance 65, LCP 3.2 s; raw report `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json`
 - **Links**: 0 checked, 0 dead
 
 ### Asteroid 3D
@@ -254,17 +226,17 @@ URL https://ecovision-soumyadeep.vercel.app · repo Soumyadeep143/ECO_VISION · 
 - **API** (VERIFIED): api health 200, api meta 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: yes; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (7/12): document scrollWidth wider than the viewport at 320x568, 360x800, 375x812, 390x844, 430x932
-- **Console** (0/12 (12 errors)): 12 console and page errors across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Requests** (0/12 (12 failed)): 0 failed requests and 12 HTTP 4xx/5xx responses across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Targets** (0/12): 72 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
-- **Responsive** (TESTING): 7/12 overflow-clean, 0/12 console-clean, 0/12 request-clean
+- **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
+- **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
+- **Targets** (0/12): 54 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Responsive** (TESTING): 7/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 37, 19): read from Soumyadeep143/ECO_VISION/TEST_REPORT.md: / Backend suite / `cd backend && python3 -m pytest -q` / **37 passed** / / 19 passed in 1.48s
-- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed 3433e01, main 3433e01)
+- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed d99f198, main d99f198)
 - **Docs** (not measured): 8/8 required documents present
 - **Blocker class**: measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 176 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
-- **Mobile Lighthouse**: performance 97, LCP 2.3 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json`
+- **Mobile Lighthouse**: performance 96, LCP 2.3 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json`
 - **Links**: 1 checked, 1 dead
 
 ### LangGraph Console
@@ -296,13 +268,13 @@ URL https://staysense-soumyadeep.vercel.app · repo Soumyadeep143/STAY_SENSE_AI 
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
 - **Requests** (12/12 (0 failed)): no failed requests and no 4xx/5xx responses at any of the 12 viewports
-- **Targets** (0/12): 51 interactive elements under 24x24 px across 12 viewports (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080)
+- **Targets** (12/12): every interactive element at least 24x24 px at all 12 viewports
 - **Responsive** (VERIFIED): 12/12 overflow-clean, 12/12 console-clean, 12/12 request-clean
 - **Tests** (not measured): this harness runs outside the repository and cannot read a project's test suite
 - **Tests (claimed)** (CLAIMED 18, 28): read from Soumyadeep143/STAY_SENSE_AI/TEST_REPORT.md: Deployed and measured on the live alias: `4d439e3bd24559c8fa31539727a221b648db0627` (byte-matched to a local build of that commit). Production browser / Repository only on `main`, verified locally against the original adapter serving the production build: the real-place planner, its lodging comparison, / / Production browser tests / `STAYSENSE_TEST_URL=https://staysense-ai-wheat.vercel.app npm test` / 16 passed in 22.8s. Includes 12 requested sizes plu / / Public adapter plus existing core / `cd backend && python -m pytest -q tests/test_catalog_adapter.py tests/test_api.py tests/test_agents.py tests/te
-- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed a6a3c5d, main a6a3c5d)
+- **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed af730c8, main af730c8)
 - **Docs** (not measured): 8/8 required documents present
-- **Blocker class**: measured faults
+- **Blocker class**: not measured columns; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 45 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 100, LCP 1.7 s; raw report `reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__mobile.json`
 - **Links**: 0 checked, 0 dead

@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T11:05:32.690Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:43:38.571Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -13,9 +13,9 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 
 | Project | Status | Functionality | API | Responsive | Console | Perf (m/d) | A11y (m/d) | Why |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 89/98 | 96/93 | 1/12 viewports with faults (320x568) |
+| [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | **TESTING** | pass | pass | 11/12 clean | clean | 65/98 | 100/93 | 1/12 viewports with faults (320x568) |
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 90/96 | 100/100 | all gates pass on this run |
-| [EcoVision](https://ecovision-soumyadeep.vercel.app) | **TESTING** | pass | pass | 0/12 clean | errors | 97/86 | 100/96 | 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport |
+| [EcoVision](https://ecovision-soumyadeep.vercel.app) | **TESTING** | pass | pass | 7/12 clean | clean | 96/86 | 100/96 | 5/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 97/96 | 100/100 | all gates pass on this run |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | **VERIFIED** | pass | not measured | 12/12 clean | clean | 100/100 | 100/100 | all gates pass on this run |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 87/– | 94/– | all gates pass on this run |
@@ -32,9 +32,9 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 URL https://prodintel-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/prodintel-analyst`
 
 - Reason: 1/12 viewports with faults (320x568)
-- Endpoint frontend: https://prodintel-soumyadeep.vercel.app -> 200 in 42 ms
-- Endpoint api health: https://prodintel-analyst.onrender.com/health -> 200 in 1458 ms
-- 320x568: 4 overlap(s) (prodintel-analyst/prodintel-analyst__320x568.png)
+- Endpoint frontend: https://prodintel-soumyadeep.vercel.app -> 200 in 75 ms
+- Endpoint api health: https://prodintel-analyst.onrender.com/health -> 200 in 1474 ms
+- 320x568: 2 overlap(s) (prodintel-analyst/prodintel-analyst__320x568.png)
 - Internal links: 0 checked, 0 dead
 
 ### Asteroid 3D — VERIFIED
@@ -50,22 +50,15 @@ URL https://asteroid-3d.vercel.app · screenshots `reports/2026-12-13T19-05-00/s
 
 URL https://ecovision-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/ecovision`
 
-- Reason: 12/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932, 600x960, 768x1024, 1024x768, 1280x800, 1366x768, 1440x900, 1920x1080); console errors on at least one viewport
-- Endpoint frontend: https://ecovision-soumyadeep.vercel.app -> 200 in 43 ms
-- Endpoint api health: https://ecovision-api-kur0.onrender.com/api/health -> 200 in 95 ms
-- Endpoint api meta: https://ecovision-api-kur0.onrender.com/api/meta -> 200 in 88 ms
-- 320x568: overflow 488px, 8 clipped control(s), 1 console error(s) (ecovision/ecovision__320x568.png)
-- 360x800: overflow 488px, 8 clipped control(s), 1 console error(s) (ecovision/ecovision__360x800.png)
-- 375x812: overflow 488px, 8 clipped control(s), 1 console error(s) (ecovision/ecovision__375x812.png)
-- 390x844: overflow 488px, 8 clipped control(s), 1 console error(s) (ecovision/ecovision__390x844.png)
-- 430x932: overflow 488px, 8 clipped control(s), 1 console error(s) (ecovision/ecovision__430x932.png)
-- 600x960: 1 console error(s) (ecovision/ecovision__600x960.png)
-- 768x1024: 1 console error(s) (ecovision/ecovision__768x1024.png)
-- 1024x768: 1 console error(s) (ecovision/ecovision__1024x768.png)
-- 1280x800: 1 console error(s) (ecovision/ecovision__1280x800.png)
-- 1366x768: 1 console error(s) (ecovision/ecovision__1366x768.png)
-- 1440x900: 1 console error(s) (ecovision/ecovision__1440x900.png)
-- 1920x1080: 1 console error(s) (ecovision/ecovision__1920x1080.png)
+- Reason: 5/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932)
+- Endpoint frontend: https://ecovision-soumyadeep.vercel.app -> 200 in 63 ms
+- Endpoint api health: https://ecovision-api-kur0.onrender.com/api/health -> 200 in 93 ms
+- Endpoint api meta: https://ecovision-api-kur0.onrender.com/api/meta -> 200 in 96 ms
+- 320x568: overflow 488px, 8 clipped control(s) (ecovision/ecovision__320x568.png)
+- 360x800: overflow 488px, 8 clipped control(s) (ecovision/ecovision__360x800.png)
+- 375x812: overflow 488px, 8 clipped control(s) (ecovision/ecovision__375x812.png)
+- 390x844: overflow 488px, 8 clipped control(s) (ecovision/ecovision__390x844.png)
+- 430x932: overflow 488px, 8 clipped control(s) (ecovision/ecovision__430x932.png)
 - Internal links: 1 checked, 1 dead
 
 ### LangGraph Console — VERIFIED
@@ -82,7 +75,7 @@ URL https://langgraph-support.vercel.app · screenshots `reports/2026-12-13T19-0
 URL https://staysense-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/staysense-ai`
 
 - Reason: all gates pass on this run
-- Endpoint frontend: https://staysense-soumyadeep.vercel.app -> 200 in 96 ms
+- Endpoint frontend: https://staysense-soumyadeep.vercel.app -> 200 in 62 ms
 - Internal links: 0 checked, 0 dead
 
 ### RAG Evidence Dashboard — VERIFIED

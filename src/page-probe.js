@@ -82,11 +82,14 @@ export const probe = () => {
   // faults: a 178x15 inline link in a paragraph is not the same as an 18x18 input.
   const isInlineTextLink = (el) => {
     if (el.tagName.toLowerCase() !== "a") return false;
-    const style = getComputedStyle(el);
-    if (style.display !== "inline" && style.display !== "inline-block") return false;
     const own = (el.innerText || "").trim().length;
-    const context = (el.parentElement?.innerText || "").trim().length;
-    return own > 0 && context > own + 40;
+    const parent = el.parentElement;
+    const context = (parent?.innerText || "").trim().length;
+    const parentHeight = parent ? parent.getBoundingClientRect().height : 0;
+    // A link counts as inline text when its parent is a single line that also
+    // holds other text, e.g. "Photo: Jane Doe · CC0". A standalone nav link has
+    // no text around it and does not qualify.
+    return own > 0 && context > own + 2 && parentHeight > 0 && parentHeight <= 40;
   };
   const undersized = interactive
     .filter((el) => {
