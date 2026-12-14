@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T11:53:33.576Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:54:02.894Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -104,9 +104,9 @@ URL https://rag-evidence.vercel.app · screenshots `reports/2026-12-13T19-05-00/
 URL https://agentguard-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/agentguard`
 
 - Reason: deployed API failing: api pipeline stats 401
-- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 62 ms
-- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 65 ms
-- Endpoint api pipeline stats: https://agentguard-api-jokv.onrender.com/api/pipeline/stats -> 401 in 55 ms
+- Endpoint frontend: https://agentguard-soumyadeep.vercel.app -> 200 in 67 ms
+- Endpoint api health: https://agentguard-api-jokv.onrender.com/health -> 200 in 64 ms
+- Endpoint api pipeline stats: https://agentguard-api-jokv.onrender.com/api/pipeline/stats -> 401 in 51 ms
 - Internal links: 0 checked, 0 dead
 
 ### SkillSnap — VERIFIED

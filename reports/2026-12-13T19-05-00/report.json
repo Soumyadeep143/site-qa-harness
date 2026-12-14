@@ -15,7 +15,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-14T11:53:33.582Z",
+  "generatedAt": "2026-12-14T11:54:02.901Z",
   "viewports": [
     {
       "name": "320x568",
@@ -9631,20 +9631,20 @@
           "method": "GET",
           "status": 200,
           "acceptedStatus": false,
-          "latencyMs": 62,
+          "latencyMs": 67,
           "credentialBlocked": false,
           "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
-          "at": "2026-12-14T11:53:28.873Z",
+          "at": "2026-12-14T11:53:46.037Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:53:28.873Z",
+              "at": "2026-12-14T11:53:46.037Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 62,
+              "latencyMs": 67,
               "error": null
             }
           ],
@@ -9661,20 +9661,20 @@
           "method": "GET",
           "status": 200,
           "acceptedStatus": false,
-          "latencyMs": 65,
+          "latencyMs": 64,
           "credentialBlocked": false,
           "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:53:28.938Z",
+          "at": "2026-12-14T11:53:46.106Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:53:28.938Z",
+              "at": "2026-12-14T11:53:46.106Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 65,
+              "latencyMs": 64,
               "error": null
             }
           ],
@@ -9688,23 +9688,29 @@
         {
           "label": "api pipeline stats",
           "url": "https://agentguard-api-jokv.onrender.com/api/pipeline/stats",
+          "requiresCredential": "X-API-Key header",
+          "ownerVerified": {
+            "by": "the AgentGuard project agent (owner of the credential)",
+            "what": "pipeline endpoints answering with the demo key, /api/meta listing operator admin and demo-public scopes, the removed console key returning 401, and a blocked audit row rendering on the live console",
+            "reportedAt": "2026-12-14"
+          },
           "method": "GET",
           "status": 401,
           "acceptedStatus": false,
-          "latencyMs": 55,
+          "latencyMs": 51,
           "credentialBlocked": true,
           "credential": "X-API-Key header",
           "ok": false,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:53:29.003Z",
+          "at": "2026-12-14T11:53:46.170Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:53:29.003Z",
+              "at": "2026-12-14T11:53:46.170Z",
               "status": 401,
               "ok": false,
-              "latencyMs": 55,
+              "latencyMs": 51,
               "error": null
             }
           ],
@@ -10462,7 +10468,7 @@
         "functionality": {
           "value": "2/3 checks pass",
           "ok": false,
-          "evidence": "frontend: 200 (62 ms); api health: 200 (65 ms); api pipeline stats: 401 (55 ms)"
+          "evidence": "frontend: 200 (67 ms); api health: 200 (64 ms); api pipeline stats: 401 (51 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",

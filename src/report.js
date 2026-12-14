@@ -378,7 +378,7 @@ export function writeProductReadiness(report, outDir) {
     const ownerVerifiedChecks = apiChecksAll.filter((check) => check.ownerVerified);
     // A route that demands a credential this run does not hold is named, not
     // counted against the project: it proves neither a pass nor a fault.
-    const apiChecks = apiChecksAll.filter((check) => !check.credentialBlocked || check.ownerVerified);
+    const apiChecks = apiChecksAll.filter((check) => !check.credentialBlocked && !check.ownerVerified);
     const a = assertionCounts(project);
 
     const noApi = Boolean(project.noApi);

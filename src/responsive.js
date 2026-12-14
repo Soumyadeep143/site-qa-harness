@@ -173,6 +173,7 @@ async function probeEndpoint(check) {
     // credential named, and it does not count against the project's API column.
     const credentialBlocked = Boolean(check.requiresCredential) && (response.status === 401 || response.status === 403);
     return {
+      ...check,
       label: check.label,
       url: check.url,
       method: check.method ?? "GET",

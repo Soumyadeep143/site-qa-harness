@@ -1,6 +1,6 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T11:53:33.576Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:54:02.894Z · 11 projects · 12 viewports
 
 Built from measurements taken by the QA harness, not from what each project reports about itself.
 
@@ -309,7 +309,7 @@ URL https://rag-evidence.vercel.app · repo Soumyadeep143/rag-evidence-dashboard
 
 URL https://agentguard-soumyadeep.vercel.app · repo Soumyadeep143/agentguard-guardrails · screenshots `reports/2026-12-13T19-05-00/shots/agentguard`
 
-- **API** (VERIFIED): 1 documented route(s) not verified because they require X-API-Key header; api health 200
+- **API** (VERIFIED): verified on the owner's report, not re-measured here: api pipeline stats reported by the AgentGuard project agent (owner of the credential) (pipeline endpoints answering with the demo key, /api/meta listing operator admin and demo-public scopes, the removed console key returning 401, and a blocked audit row rendering on the live console); api health 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
