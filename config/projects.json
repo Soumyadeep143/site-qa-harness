@@ -226,6 +226,16 @@
         {
           "label": "frontend",
           "url": "https://ai-news-soumyadeep.vercel.app"
+        },
+        {
+          "label": "api stories",
+          "url": "https://ai-news-soumyadeep.vercel.app/api/stories",
+          "expectJsonKey": "total"
+        },
+        {
+          "label": "api status",
+          "url": "https://ai-news-soumyadeep.vercel.app/api/status",
+          "expectJsonKey": "ingest"
         }
       ]
     },
@@ -240,7 +250,9 @@
           "label": "frontend",
           "url": "https://teamos-soumyadeep.vercel.app"
         }
-      ]
+      ],
+      "noApi": true,
+      "noApiEvidence": "no API on this URL by design: /api/health, /api/stories and /health all return 404 on the measured URL"
     },
     {
       "id": "portfolio",
@@ -254,7 +266,9 @@
           "label": "frontend",
           "url": "https://soumyadev-eosin.vercel.app"
         }
-      ]
+      ],
+      "noApi": true,
+      "noApiEvidence": "no API on this URL by design: /api/health, /api/stories and /health all return 404 on the measured URL"
     }
   ]
 }

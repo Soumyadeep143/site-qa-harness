@@ -152,7 +152,10 @@ async function main() {
   if (args.endpointsOnly) {
     for (const project of results.filter((item) => !args.only || args.only.includes(item.id))) {
       console.log(`[qa] ${project.id}: endpoint re-probe`);
-      project.checks = await checkEndpoints(project);
+      const current = config.projects.find((entry) => entry.id === project.id) ?? {};
+      if (current.checks) project.checks = await checkEndpoints({ ...project, checks: current.checks });
+      else project.checks = await checkEndpoints(project);
+      if (current.noApi) project.noApi = true;
       const failed = project.checks.filter((check) => !check.ok || check.flapping);
       if (failed.length) {
         console.log(`[qa] ${project.id}: ${failed.map((check) => `${check.label} ${check.attemptCount} attempts, ${check.consecutiveFailures} consecutive failures`).join("; ")}`);

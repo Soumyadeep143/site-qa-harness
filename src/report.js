@@ -374,7 +374,14 @@ export function writeProductReadiness(report, outDir) {
     const apiChecks = (project.checks ?? []).filter((check) => /api|service/i.test(check.label));
     const a = assertionCounts(project);
 
-    const apiStatus = !apiChecks.length ? NOT_MEASURED : apiChecks.every((c) => c.ok) ? "VERIFIED" : "BLOCKED";
+    const noApi = Boolean(project.noApi);
+    const apiStatus = noApi
+      ? "none on this URL"
+      : !apiChecks.length
+        ? NOT_MEASURED
+        : apiChecks.every((c) => c.ok)
+          ? "VERIFIED"
+          : "BLOCKED";
     const overflowStatus = statusFromCount(a.overflow, a.total);
     const clippedStatus = statusFromCount(a.clipped, a.total);
     const overlapsStatus = statusFromCount(a.overlaps, a.total);
@@ -412,7 +419,8 @@ export function writeProductReadiness(report, outDir) {
     const reachable = (project.viewports ?? []).some((viewport) => viewport.status === 200);
     // Separate the reasons a row is not VERIFIED, so "nothing landed" and "landed
     // and waiting for a build" never read the same.
-    const measuredFaults = [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
+    const apiCounts = noApi ? [] : [apiStatus];
+    const measuredFaults = [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, ...apiCounts].filter(
       (value) => value !== "VERIFIED" && value !== NOT_MEASURED,
     ).length;
     const notMeasured = [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].filter(
@@ -437,7 +445,7 @@ export function writeProductReadiness(report, outDir) {
         ? "BLOCKED"
         : deployStatus !== "VERIFIED"
           ? "TESTING"
-          : [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, apiStatus].every((value) => value === "VERIFIED") && docsComplete
+          : [overflowStatus, clippedStatus, overlapsStatus, consoleStatus, requestsStatus, targetsStatus, securityStatus, ...apiCounts].every((value) => value === "VERIFIED") && docsComplete
             ? "VERIFIED"
             : "TESTING";
 
@@ -470,7 +478,9 @@ export function writeProductReadiness(report, outDir) {
         "Live build": deploy?.deployedSha ? `${deploy.deployedSha} live / ${deploy.repoSha} main` : NOT_MEASURED,
       },
       evidence: {
-        API: apiChecks.length
+        API: noApi
+          ? `no API on this URL by design; probed ${project.noApiEvidence ?? "the usual paths"}`
+          : apiChecks.length
           ? apiChecks
               .map((c) => {
                 const base = `${c.label} ${c.status ?? c.error ?? "error"}`;
@@ -549,7 +559,7 @@ export function writeProductReadiness(report, outDir) {
   lines.push("");
   lines.push("What is measurable from outside a project, and what is not:");
   lines.push("");
-  lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail.");
+  lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says \"none on this URL\" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.");
   lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy read from the live response, plus a scan of the served JavaScript for key-shaped strings. Headers are only scored when the document itself returned HTTP 200; an error document is recorded as not measured, never as a header fault. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
   lines.push("- **Overflow** — viewports where the document's scrollWidth is not wider than the viewport, out of 12. This is horizontal overflow only; vertical content taller than the viewport is normal on a scrolling page and is never counted as a fault.");
   lines.push("- **Clipped** — viewports where no interactive control crosses the viewport's left or right edge, out of 12.");

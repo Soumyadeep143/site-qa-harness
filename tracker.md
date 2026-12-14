@@ -1,6 +1,6 @@
 # Site QA tracker
 
-Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T10:59:11.215Z
+Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T11:00:32.768Z
 
 Every cell is a measurement from this run. A cell that could not be measured says "not measured" rather than guessing. Screenshots are in `shots/`.
 
@@ -14,7 +14,7 @@ Every cell is a measurement from this run. A cell that could not be measured say
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 84 · desktop – | mobile 94 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/rag-evidence) · [json](#rag-evidence) |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 91 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/agentguard) · [json](#agentguard) |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 12/12 viewports clean ✅ | no images | 6 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 100 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/skillsnap) · [json](#skillsnap) |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 12/12 viewports clean ✅ | no images | 31 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 80 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/ai-news-dashboard) · [json](#ai-news-dashboard) |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 12/12 viewports clean ✅ | no images | 31 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 80 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/ai-news-dashboard) · [json](#ai-news-dashboard) |
 | [TeamOS](https://teamos-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 12/12 viewports clean ✅ | 10 images, 0 oversized ✅ | 59 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 99 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/teamos) · [json](#teamos) |
 | [Portfolio](https://soumyadev-eosin.vercel.app) | 1/1 checks pass ✅ | 12/12 viewports clean ✅ | 9 images, 4 oversized ❌ | 648 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 92 · desktop – | mobile 93 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/portfolio) · [json](#portfolio) |
 
@@ -174,15 +174,15 @@ URL: https://ai-news-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (64 ms) |
+| Functionality preserved | PASS 3/3 checks pass | frontend: 200 (68 ms); api stories: 200 (2009 ms); api status: 200 (82 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
 | Images optimised | n/a no images | page renders no <img> elements |
 | Animations | PASS 31 animated elements, reduced-motion respected | running animations at 1440x900: 30 default, 0 with prefers-reduced-motion: reduce |
-| Backend verified | n/a not measured | no API endpoint configured for this project |
+| Backend verified | PASS 2/2 API checks pass | https://ai-news-soumyadeep.vercel.app/api/stories -> 200 (json key total: true); https://ai-news-soumyadeep.vercel.app/api/status -> 200 (json key ingest: true) |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
 | Performance | n/a mobile 80 · desktop – | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json, desktop report – |
 | Accessibility | n/a mobile 100 · desktop – | failing audits (mobile): label-content-name-mismatch |
-| Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · no API configured · internal links: 0/30 dead |
+| Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 2/2 · internal links: 0/30 dead |
 
 Links: 34 discovered, 30 checked, 0 dead.
 
@@ -192,7 +192,7 @@ URL: https://teamos-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (82 ms) |
+| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (37 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
 | Images optimised | PASS 10 images, 0 oversized | formats: image/png; oversized = natural width more than 2.2x displayed width |
 | Animations | PASS 59 animated elements, reduced-motion respected | running animations at 1440x900: 1 default, 0 with prefers-reduced-motion: reduce |
@@ -210,7 +210,7 @@ URL: https://soumyadev-eosin.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (49 ms) |
+| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (47 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
 | Images optimised | FAIL 9 images, 4 oversized | formats: image/svg+xml, image/webp; oversized = natural width more than 2.2x displayed width |
 | Animations | PASS 648 animated elements, reduced-motion respected | running animations at 1440x900: 375 default, 359 with prefers-reduced-motion: reduce |

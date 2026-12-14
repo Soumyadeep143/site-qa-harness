@@ -1,6 +1,6 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T10:59:11.209Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:00:32.762Z · 11 projects · 12 viewports
 
 Built from measurements taken by the QA harness, not from what each project reports about itself.
 
@@ -14,7 +14,7 @@ What this harness cannot measure, and therefore never marks VERIFIED: real authe
 
 What is measurable from outside a project, and what is not:
 
-- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail.
+- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says "none on this URL" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.
 - **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy read from the live response, plus a scan of the served JavaScript for key-shaped strings. Headers are only scored when the document itself returned HTTP 200; an error document is recorded as not measured, never as a header fault. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.
 - **Overflow** — viewports where the document's scrollWidth is not wider than the viewport, out of 12. This is horizontal overflow only; vertical content taller than the viewport is normal on a scrolling page and is never counted as a fault.
 - **Clipped** — viewports where no interactive control crosses the viewport's left or right edge, out of 12.
@@ -40,8 +40,8 @@ Every viewport is judged once per assertion, so a project can be clean on overfl
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | BLOCKED | behind main + measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 80, 80 | BLOCKED | 9f21903 live / fc961a8 main | 8/8 | no verification claim found |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 128, 42 | VERIFIED | cb546fa live / cb546fa main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 39, 60 | VERIFIED | 1e73239 live / 1e73239 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | TESTING | not measured columns | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 25, 33 | VERIFIED | b9bf19c live / b9bf19c main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
-| [TeamOS](https://teamos-soumyadeep.vercel.app) | TESTING | not measured columns | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 63, 2 | VERIFIED | c9d9b23 live / c9d9b23 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 25, 33 | VERIFIED | b9bf19c live / b9bf19c main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
+| [TeamOS](https://teamos-soumyadeep.vercel.app) | VERIFIED | none | declared only | declared only | declared only | none on this URL | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 63, 2 | VERIFIED | c9d9b23 live / c9d9b23 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
 
 ## Measured separately
 
@@ -49,7 +49,7 @@ Not one of the ten tracked projects, measured with the same harness and the same
 
 | Project | Status | Blocker class | P0 | P1 | P2 | API | Security | Overflow | Clipped | Overlaps | Console | Requests | Targets | Responsive | Tests | Tests (claimed) | Deployment | Live build | Docs | Self-report vs measurement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Portfolio](https://soumyadev-eosin.vercel.app) | TESTING | measured faults | not measured | not measured | not measured | not measured | TESTING | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | not measured | VERIFIED | 86779dc live / e46569d main | 4/8 | no verification claim found |
+| [Portfolio](https://soumyadev-eosin.vercel.app) | TESTING | measured faults | not measured | not measured | not measured | none on this URL | TESTING | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | not measured | VERIFIED | 86779dc live / e46569d main | 4/8 | no verification claim found |
 
 ## Account-level blockers
 
@@ -350,7 +350,7 @@ URL https://skillsnap-soumyadeep.vercel.app · repo Soumyadeep143/SkillSnap · s
 
 URL https://ai-news-soumyadeep.vercel.app · repo Soumyadeep143/news_ai · screenshots `reports/2026-12-13T19-05-00/shots/ai-news-dashboard`
 
-- **API** (not measured): no API endpoint configured
+- **API** (VERIFIED): api stories 200, api status 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: yes; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -361,7 +361,7 @@ URL https://ai-news-soumyadeep.vercel.app · repo Soumyadeep143/news_ai · scree
 - **Tests (claimed)** (CLAIMED 25, 33): read from Soumyadeep143/news_ai/TEST_REPORT.md: 25 passed, 3 warnings in 0.63s / 33 passed — 21 layout and workflow tests plus 12 console/failed-request tests / viewport on the coverage ordering. `npx playwright test tests/console.spec.ts --reporter=line` → 12 passed / Backend: `./.venv/bin/python -m pytest -q` -> **56 passed, 5 skipped**. The five skips are the durable-corpus
 - **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed b9bf19c, main b9bf19c)
 - **Docs** (not measured): 8/8 required documents present
-- **Blocker class**: not measured columns; the repository carries a VERIFIED claim of its own
+- **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 36 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 80, LCP 4.0 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json`
 - **Links**: 30 checked, 0 dead
@@ -370,7 +370,7 @@ URL https://ai-news-soumyadeep.vercel.app · repo Soumyadeep143/news_ai · scree
 
 URL https://teamos-soumyadeep.vercel.app · repo Soumyadeep143/TeamOS · screenshots `reports/2026-12-13T19-05-00/shots/teamos`
 
-- **API** (not measured): no API endpoint configured
+- **API** (none on this URL): no API on this URL by design; probed the usual paths
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: yes; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -381,7 +381,7 @@ URL https://teamos-soumyadeep.vercel.app · repo Soumyadeep143/TeamOS · screens
 - **Tests (claimed)** (CLAIMED 63, 2): read from Soumyadeep143/TeamOS/TEST_REPORT.md: 63 passed, 14 warnings in 0.89s / Test Files 2 passed (2) / Tests 16 passed (16) / Test Files 4 passed (4)
 - **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed c9d9b23, main c9d9b23)
 - **Docs** (not measured): 8/8 required documents present
-- **Blocker class**: not measured columns; the repository carries a VERIFIED claim of its own
+- **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 73 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 99, LCP 1.7 s; raw report `reports/2026-12-13T19-05-00/lighthouse/teamos/lighthouse__mobile.json`
 - **Links**: 0 checked, 0 dead
@@ -390,7 +390,7 @@ URL https://teamos-soumyadeep.vercel.app · repo Soumyadeep143/TeamOS · screens
 
 URL https://soumyadev-eosin.vercel.app · repo Soumyadeep143/PORTFOLIO · screenshots `reports/2026-12-13T19-05-00/shots/portfolio`
 
-- **API** (not measured): no API endpoint configured
+- **API** (none on this URL): no API on this URL by design; probed the usual paths
 - **Security** (TESTING): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: no; referrer: no; secrets in bundle: none (7 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports

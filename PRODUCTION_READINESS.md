@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T10:59:11.209Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:00:32.762Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -21,7 +21,7 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 84/– | 94/– | all gates pass on this run |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 91/– | 96/– | all gates pass on this run |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 100/– | 100/– | all gates pass on this run |
-| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | **VERIFIED** | pass | not measured | 12/12 clean | clean | 80/– | 100/– | all gates pass on this run |
+| [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 80/– | 100/– | all gates pass on this run |
 | [TeamOS](https://teamos-soumyadeep.vercel.app) | **VERIFIED** | pass | not measured | 12/12 clean | clean | 99/– | 100/– | all gates pass on this run |
 | [Portfolio](https://soumyadev-eosin.vercel.app) | **TESTING** | pass | not measured | 12/12 clean | clean | 92/– | 93/– | oversized images |
 
@@ -106,7 +106,9 @@ URL https://skillsnap-soumyadeep.vercel.app · screenshots `reports/2026-12-13T1
 URL https://ai-news-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/ai-news-dashboard`
 
 - Reason: all gates pass on this run
-- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 64 ms
+- Endpoint frontend: https://ai-news-soumyadeep.vercel.app -> 200 in 68 ms
+- Endpoint api stories: https://ai-news-soumyadeep.vercel.app/api/stories -> 200 in 2009 ms
+- Endpoint api status: https://ai-news-soumyadeep.vercel.app/api/status -> 200 in 82 ms
 - Internal links: 30 checked, 0 dead
 
 ### TeamOS — VERIFIED
@@ -114,7 +116,7 @@ URL https://ai-news-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-
 URL https://teamos-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/teamos`
 
 - Reason: all gates pass on this run
-- Endpoint frontend: https://teamos-soumyadeep.vercel.app -> 200 in 82 ms
+- Endpoint frontend: https://teamos-soumyadeep.vercel.app -> 200 in 37 ms
 - Internal links: 0 checked, 0 dead
 
 ### Portfolio — TESTING
@@ -122,5 +124,5 @@ URL https://teamos-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-0
 URL https://soumyadev-eosin.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/portfolio`
 
 - Reason: oversized images
-- Endpoint frontend: https://soumyadev-eosin.vercel.app -> 200 in 49 ms
+- Endpoint frontend: https://soumyadev-eosin.vercel.app -> 200 in 47 ms
 - Internal links: 2 checked, 0 dead
