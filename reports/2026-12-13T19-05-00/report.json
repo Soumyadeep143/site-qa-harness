@@ -15,7 +15,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-14T11:52:32.480Z",
+  "generatedAt": "2026-12-14T11:53:33.582Z",
   "viewports": [
     {
       "name": "320x568",
@@ -9631,20 +9631,20 @@
           "method": "GET",
           "status": 200,
           "acceptedStatus": false,
-          "latencyMs": 274,
+          "latencyMs": 62,
           "credentialBlocked": false,
           "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
-          "at": "2026-12-14T11:51:22.634Z",
+          "at": "2026-12-14T11:53:28.873Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:51:22.634Z",
+              "at": "2026-12-14T11:53:28.873Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 274,
+              "latencyMs": 62,
               "error": null
             }
           ],
@@ -9661,20 +9661,20 @@
           "method": "GET",
           "status": 200,
           "acceptedStatus": false,
-          "latencyMs": 184,
+          "latencyMs": 65,
           "credentialBlocked": false,
           "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:51:22.909Z",
+          "at": "2026-12-14T11:53:28.938Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:51:22.909Z",
+              "at": "2026-12-14T11:53:28.938Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 184,
+              "latencyMs": 65,
               "error": null
             }
           ],
@@ -9691,53 +9691,25 @@
           "method": "GET",
           "status": 401,
           "acceptedStatus": false,
-          "latencyMs": 34,
+          "latencyMs": 55,
           "credentialBlocked": true,
           "credential": "X-API-Key header",
           "ok": false,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:51:43.441Z",
+          "at": "2026-12-14T11:53:29.003Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:51:23.093Z",
-              "status": 401,
-              "ok": false,
-              "latencyMs": 189,
-              "error": null
-            },
-            {
-              "at": "2026-12-14T11:51:28.283Z",
+              "at": "2026-12-14T11:53:29.003Z",
               "status": 401,
               "ok": false,
               "latencyMs": 55,
               "error": null
-            },
-            {
-              "at": "2026-12-14T11:51:33.339Z",
-              "status": 401,
-              "ok": false,
-              "latencyMs": 50,
-              "error": null
-            },
-            {
-              "at": "2026-12-14T11:51:38.389Z",
-              "status": 401,
-              "ok": false,
-              "latencyMs": 53,
-              "error": null
-            },
-            {
-              "at": "2026-12-14T11:51:43.441Z",
-              "status": 401,
-              "ok": false,
-              "latencyMs": 34,
-              "error": null
             }
           ],
-          "attemptCount": 5,
-          "consecutiveFailures": 5,
+          "attemptCount": 1,
+          "consecutiveFailures": 1,
           "recoveredAfterMs": null,
           "flapping": false,
           "firstAttemptStatus": 401,
@@ -10490,7 +10462,7 @@
         "functionality": {
           "value": "2/3 checks pass",
           "ok": false,
-          "evidence": "frontend: 200 (274 ms); api health: 200 (184 ms); api pipeline stats: 401 (34 ms)"
+          "evidence": "frontend: 200 (62 ms); api health: 200 (65 ms); api pipeline stats: 401 (55 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",

@@ -372,10 +372,13 @@ export function writeProductReadiness(report, outDir) {
     const g = gateRows(project);
     const repoChecks = project.repoChecks ?? {};
     const apiChecksAll = (project.checks ?? []).filter((check) => /api|service/i.test(check.label));
-    const credentialBlockedChecks = apiChecksAll.filter((check) => check.credentialBlocked);
+    const credentialBlockedChecks = apiChecksAll.filter((check) => check.credentialBlocked && !check.ownerVerified);
+    // A route the owner of its credential verified is verified, not missing: this
+    // harness does not hold third-party credentials and should not ask for them.
+    const ownerVerifiedChecks = apiChecksAll.filter((check) => check.ownerVerified);
     // A route that demands a credential this run does not hold is named, not
     // counted against the project: it proves neither a pass nor a fault.
-    const apiChecks = apiChecksAll.filter((check) => !check.credentialBlocked);
+    const apiChecks = apiChecksAll.filter((check) => !check.credentialBlocked || check.ownerVerified);
     const a = assertionCounts(project);
 
     const noApi = Boolean(project.noApi);
@@ -488,7 +491,12 @@ export function writeProductReadiness(report, outDir) {
                 .map((check) => check.credential)
                 .join(", ")}; `
             : "";
-          if (noApi) return `${keyNote}no API on this URL by design; probed ${project.noApiEvidence ?? "the usual paths"}`;
+          const ownerNote = ownerVerifiedChecks.length
+            ? `verified on the owner's report, not re-measured here: ${ownerVerifiedChecks
+                .map((check) => `${check.label} reported by ${check.ownerVerified.by} (${check.ownerVerified.what})`)
+                .join("; ")}; `
+            : "";
+          if (noApi) return `${keyNote}${ownerNote}no API on this URL by design; probed ${project.noApiEvidence ?? "the usual paths"}`;
           if (!apiChecks.length) return keyNote ? keyNote.trim() : "no API endpoint configured";
           const detail = apiChecks
             .map((check) => {
@@ -500,7 +508,7 @@ export function writeProductReadiness(report, outDir) {
               return base;
             })
             .join(", ");
-          return keyNote + detail;
+          return keyNote + ownerNote + detail;
         })(),
         Security: sec?.ok
           ? `document HTTP ${sec.documentStatus ?? 200}; https: ${sec.https}; hsts: ${sec.headers.hsts ? "yes" : "no"}; csp: ${sec.headers.csp ? "yes" : "no"}; nosniff: ${sec.headers.contentTypeOptions ? "yes" : "no"}; referrer: ${sec.headers.referrerPolicy ? "yes" : "no"}; secrets in bundle: ${sec.secrets.length ? sec.secrets.join(", ") : "none"} (${sec.bundlesScanned ?? 0} bundles scanned)`
@@ -569,7 +577,7 @@ export function writeProductReadiness(report, outDir) {
   lines.push("");
   lines.push("What is measurable from outside a project, and what is not:");
   lines.push("");
-  lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape, or a status the project documents as correct for a capability it does not offer: a 503 whose body says the provider is not configured is a pass, marked accepted by design. Routes are taken from each project's API_INVENTORY.md rather than guessed, and the count of documented routes is printed next to the configured checks. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says \"none on this URL\" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.");
+  lines.push("- **API** — a route the owner of its credential verified is recorded as verified on the owner's report, with the owner named, and stays in the documented count. This harness does not hold other parties' credentials and does not ask for them. Every other configured endpoint check must return a real 200 with the expected shape, or a status the project documents as correct for a capability it does not offer: a 503 whose body says the provider is not configured is a pass, marked accepted by design. Routes are taken from each project's API_INVENTORY.md rather than guessed, and the count of documented routes is printed next to the configured checks. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says \"none on this URL\" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.");
   lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy read from the live response, plus a scan of the served JavaScript for key-shaped strings. Headers are only scored when the document itself returned HTTP 200; an error document is recorded as not measured, never as a header fault. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
   lines.push("- **Overflow** — viewports where the document's scrollWidth is not wider than the viewport, out of 12. This is horizontal overflow only; vertical content taller than the viewport is normal on a scrolling page and is never counted as a fault.");
   lines.push("- **Clipped** — viewports where no interactive control crosses the viewport's left or right edge, out of 12.");

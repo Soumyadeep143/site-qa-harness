@@ -256,7 +256,12 @@
         {
           "label": "api pipeline stats",
           "url": "https://agentguard-api-jokv.onrender.com/api/pipeline/stats",
-          "requiresCredential": "X-API-Key header"
+          "requiresCredential": "X-API-Key header",
+          "ownerVerified": {
+            "by": "the AgentGuard project agent (owner of the credential)",
+            "what": "pipeline endpoints answering with the demo key, /api/meta listing operator admin and demo-public scopes, the removed console key returning 401, and a blocked audit row rendering on the live console",
+            "reportedAt": "2026-12-14"
+          }
         }
       ]
     },

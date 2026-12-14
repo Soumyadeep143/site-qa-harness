@@ -1,6 +1,6 @@
 # Site QA tracker
 
-Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T11:52:32.480Z
+Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T11:53:33.582Z
 
 Every cell is a measurement from this run. A cell that could not be measured says "not measured" rather than guessing. Screenshots are in `shots/`.
 
@@ -146,7 +146,7 @@ URL: https://agentguard-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | FAIL 2/3 checks pass | frontend: 200 (274 ms); api health: 200 (184 ms); api pipeline stats: 401 (34 ms) |
+| Functionality preserved | FAIL 2/3 checks pass | frontend: 200 (62 ms); api health: 200 (65 ms); api pipeline stats: 401 (55 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
 | Images optimised | n/a no images | page renders no <img> elements |
 | Animations | PASS 0 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
