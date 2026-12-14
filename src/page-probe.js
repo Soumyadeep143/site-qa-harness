@@ -30,10 +30,15 @@ export const probe = () => {
     return r.width > 1 && r.height > 1 && s.visibility !== "hidden" && s.display !== "none" && s.opacity !== "0";
   });
 
+  // A control is clipped only when it straddles the viewport edge. A control
+  // parked entirely off-canvas, such as a visually hidden skip link at
+  // left -9999px, is an accessibility pattern, not a layout fault.
   const clipped = interactive
     .filter((el) => {
       const r = el.getBoundingClientRect();
-      return r.right > vw + 2 || r.left < -2;
+      const straddlesRight = r.right > vw + 2 && r.left < vw;
+      const straddlesLeft = r.left < -2 && r.right > 0;
+      return straddlesRight || straddlesLeft;
     })
     .slice(0, 8)
     .map(describe);
