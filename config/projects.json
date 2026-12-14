@@ -88,6 +88,11 @@
         {
           "label": "api health",
           "url": "https://prodintel-analyst.onrender.com/health"
+        },
+        {
+          "label": "api documents",
+          "url": "https://prodintel-analyst.onrender.com/api/documents?limit=5",
+          "expectJsonKey": "total"
         }
       ]
     },
@@ -105,6 +110,15 @@
         {
           "label": "api health",
           "url": "https://asteroid-3d-api.onrender.com/health"
+        },
+        {
+          "label": "api model",
+          "url": "https://asteroid-3d-api.onrender.com/api/model",
+          "expectJsonKey": "loaded"
+        },
+        {
+          "label": "api orbit list",
+          "url": "https://asteroid-3d-api.onrender.com/orbit/list"
         }
       ]
     },
@@ -144,6 +158,16 @@
         {
           "label": "api health",
           "url": "https://langgraph-support-agent.onrender.com/health"
+        },
+        {
+          "label": "api graph",
+          "url": "https://langgraph-support-agent.onrender.com/graph",
+          "expectJsonKey": "nodes"
+        },
+        {
+          "label": "api tickets",
+          "url": "https://langgraph-support-agent.onrender.com/tickets",
+          "expectJsonKey": "tickets"
         }
       ]
     },
@@ -196,6 +220,21 @@
         {
           "label": "api health",
           "url": "https://rag-evidence-api.onrender.com/health"
+        },
+        {
+          "label": "api eval latest",
+          "url": "https://rag-evidence-api.onrender.com/eval/latest",
+          "expectJsonKey": "run"
+        },
+        {
+          "label": "api config",
+          "url": "https://rag-evidence-api.onrender.com/config",
+          "expectJsonKey": "threshold"
+        },
+        {
+          "label": "api corpus",
+          "url": "https://rag-evidence-api.onrender.com/corpus",
+          "expectJsonKey": "documents"
         }
       ]
     },
@@ -213,6 +252,11 @@
         {
           "label": "api health",
           "url": "https://agentguard-api-jokv.onrender.com/health"
+        },
+        {
+          "label": "api pipeline stats",
+          "url": "https://agentguard-api-jokv.onrender.com/api/pipeline/stats",
+          "requiresCredential": "X-API-Key header"
         }
       ]
     },
@@ -235,6 +279,11 @@
           "label": "api evaluation",
           "url": "https://skillsnap-api-wgei.onrender.com/api/evaluation",
           "expectJsonKey": "overall"
+        },
+        {
+          "label": "api sample",
+          "url": "https://skillsnap-api-wgei.onrender.com/api/sample",
+          "expectJsonKey": "id"
         }
       ]
     },

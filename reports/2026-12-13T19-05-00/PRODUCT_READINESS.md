@@ -1,6 +1,6 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T11:46:13.798Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:52:32.474Z · 11 projects · 12 viewports
 
 Built from measurements taken by the QA harness, not from what each project reports about itself.
 
@@ -68,19 +68,19 @@ What this harness can measure of that rule: layout shift, in the CLS column belo
 
 The URL the harness actually loaded in the browser, after redirects, at every viewport. If a project has more than one live alias, this is the one the numbers above describe.
 
-| Project | URL configured | URL loaded |
-| --- | --- | --- |
-| ProdIntel Analyst | https://prodintel-soumyadeep.vercel.app | https://prodintel-soumyadeep.vercel.app/ |
-| Asteroid 3D | https://asteroid-3d.vercel.app | https://asteroid-3d.vercel.app/#orrery |
-| EcoVision | https://ecovision-soumyadeep.vercel.app | https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons |
-| LangGraph Console | https://langgraph-support.vercel.app | https://langgraph-support.vercel.app/ |
-| StaySense | https://staysense-soumyadeep.vercel.app | https://staysense-soumyadeep.vercel.app/ |
-| RAG Evidence Dashboard | https://rag-evidence.vercel.app | https://rag-evidence.vercel.app/ |
-| AgentGuard | https://agentguard-soumyadeep.vercel.app | https://agentguard-soumyadeep.vercel.app/#analyze |
-| SkillSnap | https://skillsnap-soumyadeep.vercel.app | https://skillsnap-soumyadeep.vercel.app/ |
-| AI News Dashboard | https://ai-news-soumyadeep.vercel.app | https://ai-news-soumyadeep.vercel.app/ |
-| TeamOS | https://teamos-soumyadeep.vercel.app | https://teamos-soumyadeep.vercel.app/ |
-| Portfolio | https://soumyadev-eosin.vercel.app | https://soumyadev-eosin.vercel.app/ |
+| Project | URL measured (canonical) | URL loaded | Every domain on the same Vercel project |
+| --- | --- | --- | --- |
+| ProdIntel Analyst | https://prodintel-soumyadeep.vercel.app | https://prodintel-soumyadeep.vercel.app/ | prodintel-soumyadeep.vercel.app, prodintel-analyst.vercel.app |
+| Asteroid 3D | https://asteroid-3d.vercel.app | https://asteroid-3d.vercel.app/#orrery | asteroid-3d.vercel.app, asteroid-orbit-lab.vercel.app |
+| EcoVision | https://ecovision-soumyadeep.vercel.app | https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons | ecovision-soumyadeep.vercel.app, ecovision-pink.vercel.app |
+| LangGraph Console | https://langgraph-support.vercel.app | https://langgraph-support.vercel.app/ | langgraph-support.vercel.app, langgraph-support-agent.vercel.app |
+| StaySense | https://staysense-soumyadeep.vercel.app | https://staysense-soumyadeep.vercel.app/ | staysense-soumyadeep.vercel.app, staysense-ai-wheat.vercel.app |
+| RAG Evidence Dashboard | https://rag-evidence.vercel.app | https://rag-evidence.vercel.app/ | rag-evidence.vercel.app |
+| AgentGuard | https://agentguard-soumyadeep.vercel.app | https://agentguard-soumyadeep.vercel.app/#analyze | agentguard-soumyadeep.vercel.app, agentguard-console-brown.vercel.app |
+| SkillSnap | https://skillsnap-soumyadeep.vercel.app | https://skillsnap-soumyadeep.vercel.app/ | skillsnap-soumyadeep.vercel.app, skillsnap-orcin.vercel.app |
+| AI News Dashboard | https://ai-news-soumyadeep.vercel.app | https://ai-news-soumyadeep.vercel.app/ | ai-news-soumyadeep.vercel.app, ai-news-dashboard-three.vercel.app |
+| TeamOS | https://teamos-soumyadeep.vercel.app | https://teamos-soumyadeep.vercel.app/ | teamos-soumyadeep.vercel.app, teamos-landing.vercel.app |
+| Portfolio | https://soumyadev-eosin.vercel.app | https://soumyadev-eosin.vercel.app/ | soumyadev-soumyadeep.vercel.app, soumyadev-eosin.vercel.app |
 
 ## Itemised faults
 
@@ -183,7 +183,7 @@ A number measured against a local static server is a local floor, not a producti
 
 URL https://prodintel-soumyadeep.vercel.app · repo Soumyadeep143/ProdIntel-Analyst · screenshots `reports/2026-12-13T19-05-00/shots/prodintel-analyst`
 
-- **API** (VERIFIED): api health 200
+- **API** (VERIFIED): api health 200, api documents 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -197,14 +197,14 @@ URL https://prodintel-soumyadeep.vercel.app · repo Soumyadeep143/ProdIntel-Anal
 - **Blocker class**: measured faults
 - **Rendering**: client-rendered SPA — 187 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 65, LCP 3.2 s; raw report `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json`
-- **Documented API routes**: 1 listed in API_INVENTORY.md (/api/query) against 1 configured endpoint checks
+- **Documented API routes**: 1 listed in API_INVENTORY.md (/api/query) against 2 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### Asteroid 3D
 
 URL https://asteroid-3d.vercel.app · repo Soumyadeep143/asteroid-3d-system · screenshots `reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab`
 
-- **API** (VERIFIED): api health 200
+- **API** (VERIFIED): api health 200, api model 200, api orbit list 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -218,7 +218,7 @@ URL https://asteroid-3d.vercel.app · repo Soumyadeep143/asteroid-3d-system · s
 - **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 134 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 90, LCP 3.5 s; raw report `reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json`
-- **Documented API routes**: 11 listed in API_INVENTORY.md (/health, /api/dataset/summary, /api/asteroids, /api/asteroids/{id}, /api/predict, /api/model, /api/predictions/history, /orbit/list, ...) against 1 configured endpoint checks
+- **Documented API routes**: 11 listed in API_INVENTORY.md (/health, /api/dataset/summary, /api/asteroids, /api/asteroids/{id}, /api/predict, /api/model, /api/predictions/history, /orbit/list, ...) against 3 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### EcoVision
@@ -246,7 +246,7 @@ URL https://ecovision-soumyadeep.vercel.app · repo Soumyadeep143/ECO_VISION · 
 
 URL https://langgraph-support.vercel.app · repo Soumyadeep143/langgraph-support-agent · screenshots `reports/2026-12-13T19-05-00/shots/langgraph-support-agent`
 
-- **API** (VERIFIED): api health 200
+- **API** (VERIFIED): api health 200, api graph 200, api tickets 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: yes; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -260,7 +260,7 @@ URL https://langgraph-support.vercel.app · repo Soumyadeep143/langgraph-support
 - **Blocker class**: none
 - **Rendering**: client-rendered SPA — 58 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 97, LCP 2.1 s; raw report `reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json`
-- **Documented API routes**: 10 listed in API_INVENTORY.md (/health, /graph, /tools, /tickets, /tickets/{thread_id}, /tickets/{thread_id}/approval, /tickets/{thread_id}/escalate, /auth/login, ...) against 1 configured endpoint checks
+- **Documented API routes**: 10 listed in API_INVENTORY.md (/health, /graph, /tools, /tickets, /tickets/{thread_id}, /tickets/{thread_id}/approval, /tickets/{thread_id}/escalate, /auth/login, ...) against 3 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### StaySense
@@ -288,7 +288,7 @@ URL https://staysense-soumyadeep.vercel.app · repo Soumyadeep143/STAY_SENSE_AI 
 
 URL https://rag-evidence.vercel.app · repo Soumyadeep143/rag-evidence-dashboard · screenshots `reports/2026-12-13T19-05-00/shots/rag-evidence`
 
-- **API** (VERIFIED): api health 200
+- **API** (VERIFIED): api health 200, api eval latest 200, api config 200, api corpus 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -302,14 +302,14 @@ URL https://rag-evidence.vercel.app · repo Soumyadeep143/rag-evidence-dashboard
 - **Blocker class**: measured faults
 - **Rendering**: client-rendered SPA — 28 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 87, LCP 2.9 s; raw report `reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json`
-- **Documented API routes**: 23 listed in API_INVENTORY.md (/ask, /eval/latest, /eval/run, /corpus, /health, /openai/v1/chat/completions, /config, /collections, ...) against 1 configured endpoint checks
+- **Documented API routes**: 23 listed in API_INVENTORY.md (/ask, /eval/latest, /eval/run, /corpus, /health, /openai/v1/chat/completions, /config, /collections, ...) against 4 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### AgentGuard
 
 URL https://agentguard-soumyadeep.vercel.app · repo Soumyadeep143/agentguard-guardrails · screenshots `reports/2026-12-13T19-05-00/shots/agentguard`
 
-- **API** (VERIFIED): api health 200
+- **API** (VERIFIED): 1 documented route(s) not verified because they require X-API-Key header; api health 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -323,14 +323,14 @@ URL https://agentguard-soumyadeep.vercel.app · repo Soumyadeep143/agentguard-gu
 - **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 86 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 91, LCP 2.7 s; raw report `reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json`
-- **Documented API routes**: 21 listed in API_INVENTORY.md (/api/guard/analyze, /api/pipeline/run, /api/pipeline/stats, /api/pipeline/runs, /api/events, /api/events/{id}, /api/events/stats, /api/benchmark, ...) against 1 configured endpoint checks
+- **Documented API routes**: 21 listed in API_INVENTORY.md (/api/guard/analyze, /api/pipeline/run, /api/pipeline/stats, /api/pipeline/runs, /api/events, /api/events/{id}, /api/events/stats, /api/benchmark, ...) against 2 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### SkillSnap
 
 URL https://skillsnap-soumyadeep.vercel.app · repo Soumyadeep143/SkillSnap · screenshots `reports/2026-12-13T19-05-00/shots/skillsnap`
 
-- **API** (VERIFIED): api health 200, api evaluation 200
+- **API** (VERIFIED): api health 200, api evaluation 200, api sample 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: yes; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -344,7 +344,7 @@ URL https://skillsnap-soumyadeep.vercel.app · repo Soumyadeep143/SkillSnap · s
 - **Blocker class**: measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 290 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 100, LCP 1.5 s; raw report `reports/2026-12-13T19-05-00/lighthouse/skillsnap/lighthouse__mobile.json`
-- **Documented API routes**: 6 listed in API_INVENTORY.md (/api/health, /api/lexicon, /api/analyze, /api/evaluation, /api/sample, /api/openapi.json) against 2 configured endpoint checks
+- **Documented API routes**: 6 listed in API_INVENTORY.md (/api/health, /api/lexicon, /api/analyze, /api/evaluation, /api/sample, /api/openapi.json) against 3 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### AI News Dashboard

@@ -168,6 +168,10 @@ async function probeEndpoint(check) {
     // a project that does not offer that capability, so a listed status counts as
     // a pass and is reported as accepted by design.
     const acceptedStatus = (check.acceptStatus ?? []).includes(response.status);
+    // A documented route that demands a credential we do not hold is neither a
+    // pass nor a product fault: it is recorded as unverified with the exact
+    // credential named, and it does not count against the project's API column.
+    const credentialBlocked = Boolean(check.requiresCredential) && (response.status === 401 || response.status === 403);
     return {
       label: check.label,
       url: check.url,
@@ -175,6 +179,8 @@ async function probeEndpoint(check) {
       status: response.status,
       acceptedStatus,
       latencyMs: latency,
+      credentialBlocked,
+      credential: check.requiresCredential ?? null,
       ok: (response.ok || acceptedStatus) && (check.expectJsonKey ? jsonKeyFound === true : true),
       expectJsonKey: check.expectJsonKey ?? null,
       jsonKeyFound,
@@ -208,7 +214,7 @@ export async function checkEndpoints(project) {
     let final = first;
     let consecutiveFailures = first.ok ? 0 : 1;
     let recoveredAfterMs = null;
-    while (!final.ok && attempts.length <= RETRY_ATTEMPTS) {
+    while (!final.ok && !final.credentialBlocked && attempts.length <= RETRY_ATTEMPTS) {
       await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY_MS));
       final = await probeEndpoint(check);
       attempts.push({ at: final.at, status: final.status, ok: final.ok, latencyMs: final.latencyMs, error: final.error ?? null });

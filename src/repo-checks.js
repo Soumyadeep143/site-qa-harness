@@ -283,8 +283,28 @@ export async function readApiInventory(repo) {
   }
 }
 
+// Every domain attached to the same Vercel project, so a row can name the
+// canonical domain instead of whichever alias a sweep happened to use.
+export async function readVercelDomains(project) {
+  const token = process.env.VERCEL_TOKEN;
+  const team = process.env.VERCEL_TEAM || "team_bzeDCv7VV3kHcfhuU9gq8yKQ";
+  if (!token || !project.vercelProject) return { ok: false, reason: "no Vercel project or token" };
+  try {
+    const response = await fetch(`https://api.vercel.com/v9/projects/${encodeURIComponent(project.vercelProject)}/domains?teamId=${team}`, {
+      headers: { Authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!response.ok) return { ok: false, reason: `Vercel API ${response.status}` };
+    const body = await response.json();
+    const domains = (body.domains ?? []).map((entry) => entry.name);
+    return { ok: true, domains, canonical: domains.includes(new URL(project.url).hostname) ? new URL(project.url).hostname : domains[0] ?? null };
+  } catch (error) {
+    return { ok: false, reason: String(error.message).slice(0, 160) };
+  }
+}
+
 export async function runRepoChecks(project) {
-  const [docs, commit, security, claims, render, tests, apiInventory] = await Promise.all([
+  const [docs, commit, security, claims, render, tests, apiInventory, domains] = await Promise.all([
     checkRepoDocs(project.repo),
     checkCommitMatch(project),
     checkSecuritySurface(project.url),
@@ -292,6 +312,7 @@ export async function runRepoChecks(project) {
     checkRenderMode(project.url),
     readTestClaims(project.repo),
     readApiInventory(project.repo),
+    readVercelDomains(project),
   ]);
-  return { docs, commit, security, claims, render, tests, apiInventory };
+  return { docs, commit, security, claims, render, tests, apiInventory, domains };
 }

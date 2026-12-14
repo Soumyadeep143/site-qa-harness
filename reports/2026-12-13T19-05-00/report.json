@@ -15,7 +15,7 @@
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-14T11:46:13.806Z",
+  "generatedAt": "2026-12-14T11:52:32.480Z",
   "viewports": [
     {
       "name": "320x568",
@@ -102,19 +102,23 @@
         {
           "label": "frontend",
           "url": "https://prodintel-soumyadeep.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 75,
+          "acceptedStatus": false,
+          "latencyMs": 63,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:41:47.482Z",
+          "at": "2026-12-14T11:51:04.506Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:41:47.482Z",
+              "at": "2026-12-14T11:51:04.506Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 75,
+              "latencyMs": 63,
               "error": null
             }
           ],
@@ -128,19 +132,53 @@
         {
           "label": "api health",
           "url": "https://prodintel-analyst.onrender.com/health",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 1474,
+          "acceptedStatus": false,
+          "latencyMs": 1588,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:41:47.567Z",
+          "at": "2026-12-14T11:51:04.573Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:41:47.567Z",
+              "at": "2026-12-14T11:51:04.573Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 1474,
+              "latencyMs": 1588,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api documents",
+          "url": "https://prodintel-analyst.onrender.com/api/documents?limit=5",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 684,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "total",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:06.161Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:06.161Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 684,
               "error": null
             }
           ],
@@ -1057,13 +1095,21 @@
           "sample": [
             "/api/query"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "prodintel-soumyadeep.vercel.app",
+            "prodintel-analyst.vercel.app"
+          ],
+          "canonical": "prodintel-soumyadeep.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
-          "value": "2/2 checks pass",
+          "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (75 ms); api health: 200 (1474 ms)"
+          "evidence": "frontend: 200 (63 ms); api health: 200 (1588 ms); api documents: 200 (684 ms)"
         },
         "responsive": {
           "value": "11/12 viewports clean",
@@ -1081,9 +1127,9 @@
           "evidence": "running animations at 1440x900: 1 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
-          "value": "1/1 API checks pass",
+          "value": "2/2 API checks pass",
           "ok": true,
-          "evidence": "https://prodintel-analyst.onrender.com/health -> 200"
+          "evidence": "https://prodintel-analyst.onrender.com/health -> 200; https://prodintel-analyst.onrender.com/api/documents?limit=5 -> 200 (json key total: true)"
         },
         "tests": {
           "value": "not measured",
@@ -1103,7 +1149,7 @@
         "production": {
           "value": "verified",
           "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 2/2 · internal links: 0/0 dead"
         }
       }
     },
@@ -1117,19 +1163,23 @@
         {
           "label": "frontend",
           "url": "https://asteroid-3d.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 65,
+          "acceptedStatus": false,
+          "latencyMs": 48,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
-          "at": "2026-12-14T10:52:58.242Z",
+          "at": "2026-12-14T11:51:06.847Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:52:58.242Z",
+              "at": "2026-12-14T11:51:06.847Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 65,
+              "latencyMs": 48,
               "error": null
             }
           ],
@@ -1143,19 +1193,83 @@
         {
           "label": "api health",
           "url": "https://asteroid-3d-api.onrender.com/health",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 22044,
+          "acceptedStatus": false,
+          "latencyMs": 144,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T10:52:58.309Z",
+          "at": "2026-12-14T11:51:06.896Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:52:58.309Z",
+              "at": "2026-12-14T11:51:06.896Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 22044,
+              "latencyMs": 144,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api model",
+          "url": "https://asteroid-3d-api.onrender.com/api/model",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 62,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "loaded",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:07.040Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:07.040Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 62,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api orbit list",
+          "url": "https://asteroid-3d-api.onrender.com/orbit/list",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 48,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": null,
+          "jsonKeyFound": null,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:07.103Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:07.103Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 48,
               "error": null
             }
           ],
@@ -2449,13 +2563,21 @@
             "/api/predictions/history",
             "/orbit/list"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "asteroid-3d.vercel.app",
+            "asteroid-orbit-lab.vercel.app"
+          ],
+          "canonical": "asteroid-3d.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
-          "value": "2/2 checks pass",
+          "value": "4/4 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (65 ms); api health: 200 (22044 ms)"
+          "evidence": "frontend: 200 (48 ms); api health: 200 (144 ms); api model: 200 (62 ms); api orbit list: 200 (48 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -2473,9 +2595,9 @@
           "evidence": "running animations at 1440x900: 5 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
-          "value": "1/1 API checks pass",
+          "value": "3/3 API checks pass",
           "ok": true,
-          "evidence": "https://asteroid-3d-api.onrender.com/health -> 200"
+          "evidence": "https://asteroid-3d-api.onrender.com/health -> 200; https://asteroid-3d-api.onrender.com/api/model -> 200 (json key loaded: true); https://asteroid-3d-api.onrender.com/orbit/list -> 200"
         },
         "tests": {
           "value": "not measured",
@@ -2495,7 +2617,7 @@
         "production": {
           "value": "verified",
           "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 3/3 · internal links: 0/0 dead"
         }
       }
     },
@@ -2509,19 +2631,23 @@
         {
           "label": "frontend",
           "url": "https://ecovision-soumyadeep.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 63,
+          "acceptedStatus": false,
+          "latencyMs": 81,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:43:18.336Z",
+          "at": "2026-12-14T11:51:07.151Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:43:18.336Z",
+              "at": "2026-12-14T11:51:07.151Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 63,
+              "latencyMs": 81,
               "error": null
             }
           ],
@@ -2535,19 +2661,23 @@
         {
           "label": "api health",
           "url": "https://ecovision-api-kur0.onrender.com/api/health",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 93,
+          "acceptedStatus": false,
+          "latencyMs": 94,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:43:18.403Z",
+          "at": "2026-12-14T11:51:07.234Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:43:18.403Z",
+              "at": "2026-12-14T11:51:07.234Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 93,
+              "latencyMs": 94,
               "error": null
             }
           ],
@@ -2561,19 +2691,23 @@
         {
           "label": "api meta",
           "url": "https://ecovision-api-kur0.onrender.com/api/meta",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 96,
+          "acceptedStatus": false,
+          "latencyMs": 114,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": "countries",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T11:43:18.496Z",
+          "at": "2026-12-14T11:51:07.328Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:43:18.496Z",
+              "at": "2026-12-14T11:51:07.328Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 96,
+              "latencyMs": 114,
               "error": null
             }
           ],
@@ -5494,13 +5628,21 @@
             "/api/ai-summary",
             "/api/live/air-quality"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "ecovision-soumyadeep.vercel.app",
+            "ecovision-pink.vercel.app"
+          ],
+          "canonical": "ecovision-soumyadeep.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
           "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (63 ms); api health: 200 (93 ms); api meta: 200 (96 ms)"
+          "evidence": "frontend: 200 (81 ms); api health: 200 (94 ms); api meta: 200 (114 ms)"
         },
         "responsive": {
           "value": "7/12 viewports clean",
@@ -5554,19 +5696,23 @@
         {
           "label": "frontend",
           "url": "https://langgraph-support.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 41,
+          "acceptedStatus": false,
+          "latencyMs": 52,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T10:53:21.951Z",
+          "at": "2026-12-14T11:51:07.444Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:21.951Z",
+              "at": "2026-12-14T11:51:07.444Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 41,
+              "latencyMs": 52,
               "error": null
             }
           ],
@@ -5580,19 +5726,83 @@
         {
           "label": "api health",
           "url": "https://langgraph-support-agent.onrender.com/health",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 5586,
+          "acceptedStatus": false,
+          "latencyMs": 57,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T10:53:21.992Z",
+          "at": "2026-12-14T11:51:07.497Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:21.992Z",
+              "at": "2026-12-14T11:51:07.497Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 5586,
+              "latencyMs": 57,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api graph",
+          "url": "https://langgraph-support-agent.onrender.com/graph",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 77,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "nodes",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:07.554Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:07.554Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 77,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api tickets",
+          "url": "https://langgraph-support-agent.onrender.com/tickets",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 4993,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "tickets",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:07.633Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:07.633Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 4993,
               "error": null
             }
           ],
@@ -6405,13 +6615,21 @@
             "/tickets/{thread_id}/escalate",
             "/auth/login"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "langgraph-support.vercel.app",
+            "langgraph-support-agent.vercel.app"
+          ],
+          "canonical": "langgraph-support.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
-          "value": "2/2 checks pass",
+          "value": "4/4 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (41 ms); api health: 200 (5586 ms)"
+          "evidence": "frontend: 200 (52 ms); api health: 200 (57 ms); api graph: 200 (77 ms); api tickets: 200 (4993 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -6429,9 +6647,9 @@
           "evidence": "running animations at 1440x900: 4 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
-          "value": "1/1 API checks pass",
+          "value": "3/3 API checks pass",
           "ok": true,
-          "evidence": "https://langgraph-support-agent.onrender.com/health -> 200"
+          "evidence": "https://langgraph-support-agent.onrender.com/health -> 200; https://langgraph-support-agent.onrender.com/graph -> 200 (json key nodes: true); https://langgraph-support-agent.onrender.com/tickets -> 200 (json key tickets: true)"
         },
         "tests": {
           "value": "not measured",
@@ -6451,7 +6669,7 @@
         "production": {
           "value": "verified",
           "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 3/3 · internal links: 0/0 dead"
         }
       }
     },
@@ -6468,18 +6686,20 @@
           "method": "GET",
           "status": 200,
           "acceptedStatus": false,
-          "latencyMs": 136,
+          "latencyMs": 72,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:45:48.896Z",
+          "at": "2026-12-14T11:51:12.627Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:45:48.896Z",
+              "at": "2026-12-14T11:51:12.627Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 136,
+              "latencyMs": 72,
               "error": null
             }
           ],
@@ -6496,18 +6716,20 @@
           "method": "GET",
           "status": 200,
           "acceptedStatus": false,
-          "latencyMs": 194,
+          "latencyMs": 1226,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": "status",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T11:45:49.033Z",
+          "at": "2026-12-14T11:51:12.700Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:45:49.033Z",
+              "at": "2026-12-14T11:51:12.700Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 194,
+              "latencyMs": 1226,
               "error": null
             }
           ],
@@ -6524,18 +6746,20 @@
           "method": "GET",
           "status": 503,
           "acceptedStatus": true,
-          "latencyMs": 138,
+          "latencyMs": 94,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": "code",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T11:45:49.227Z",
+          "at": "2026-12-14T11:51:13.926Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:45:49.227Z",
+              "at": "2026-12-14T11:51:13.926Z",
               "status": 503,
               "ok": true,
-              "latencyMs": 138,
+              "latencyMs": 94,
               "error": null
             }
           ],
@@ -6552,18 +6776,20 @@
           "method": "POST",
           "status": 200,
           "acceptedStatus": false,
-          "latencyMs": 136,
+          "latencyMs": 107,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": "hotels",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T11:45:49.365Z",
+          "at": "2026-12-14T11:51:14.021Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:45:49.365Z",
+              "at": "2026-12-14T11:51:14.021Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 136,
+              "latencyMs": 107,
               "error": null
             }
           ],
@@ -7414,13 +7640,21 @@
             "/api/v1/travel/search/advanced",
             "/api/v1/travel/live/status"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "staysense-soumyadeep.vercel.app",
+            "staysense-ai-wheat.vercel.app"
+          ],
+          "canonical": "staysense-soumyadeep.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
           "value": "4/4 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (136 ms); api health: 200 (194 ms); api live status (503 by design): 503 (138 ms); api search: 200 (136 ms)"
+          "evidence": "frontend: 200 (72 ms); api health: 200 (1226 ms); api live status (503 by design): 503 (94 ms); api search: 200 (107 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -7474,19 +7708,23 @@
         {
           "label": "frontend",
           "url": "https://rag-evidence.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 61,
+          "acceptedStatus": false,
+          "latencyMs": 71,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:04:16.618Z",
+          "at": "2026-12-14T11:51:14.129Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:04:16.618Z",
+              "at": "2026-12-14T11:51:14.129Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 61,
+              "latencyMs": 71,
               "error": null
             }
           ],
@@ -7500,19 +7738,113 @@
         {
           "label": "api health",
           "url": "https://rag-evidence-api.onrender.com/health",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 1750,
+          "acceptedStatus": false,
+          "latencyMs": 1697,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T11:04:16.682Z",
+          "at": "2026-12-14T11:51:14.200Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:04:16.682Z",
+              "at": "2026-12-14T11:51:14.200Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 1750,
+              "latencyMs": 1697,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api eval latest",
+          "url": "https://rag-evidence-api.onrender.com/eval/latest",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 3287,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "run",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:15.897Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:15.897Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 3287,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api config",
+          "url": "https://rag-evidence-api.onrender.com/config",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 1687,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "threshold",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:19.185Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:19.185Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 1687,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api corpus",
+          "url": "https://rag-evidence-api.onrender.com/corpus",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 1759,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "documents",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:20.873Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:20.873Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 1759,
               "error": null
             }
           ],
@@ -9229,13 +9561,20 @@
             "/config",
             "/collections"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "rag-evidence.vercel.app"
+          ],
+          "canonical": "rag-evidence.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
-          "value": "2/2 checks pass",
+          "value": "5/5 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (61 ms); api health: 200 (1750 ms)"
+          "evidence": "frontend: 200 (71 ms); api health: 200 (1697 ms); api eval latest: 200 (3287 ms); api config: 200 (1687 ms); api corpus: 200 (1759 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -9253,9 +9592,9 @@
           "evidence": "running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
-          "value": "1/1 API checks pass",
+          "value": "4/4 API checks pass",
           "ok": true,
-          "evidence": "https://rag-evidence-api.onrender.com/health -> 200"
+          "evidence": "https://rag-evidence-api.onrender.com/health -> 200; https://rag-evidence-api.onrender.com/eval/latest -> 200 (json key run: true); https://rag-evidence-api.onrender.com/config -> 200 (json key threshold: true); https://rag-evidence-api.onrender.com/corpus -> 200 (json key documents: true)"
         },
         "tests": {
           "value": "not measured",
@@ -9275,7 +9614,7 @@
         "production": {
           "value": "verified",
           "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 4/4 · internal links: 0/0 dead"
         }
       }
     },
@@ -9289,19 +9628,23 @@
         {
           "label": "frontend",
           "url": "https://agentguard-soumyadeep.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 100,
+          "acceptedStatus": false,
+          "latencyMs": 274,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width,initial-sc",
-          "at": "2026-12-14T10:53:53.945Z",
+          "at": "2026-12-14T11:51:22.634Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:53.945Z",
+              "at": "2026-12-14T11:51:22.634Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 100,
+              "latencyMs": 274,
               "error": null
             }
           ],
@@ -9315,19 +9658,23 @@
         {
           "label": "api health",
           "url": "https://agentguard-api-jokv.onrender.com/health",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 20091,
+          "acceptedStatus": false,
+          "latencyMs": 184,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T10:53:54.048Z",
+          "at": "2026-12-14T11:51:22.909Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:54.048Z",
+              "at": "2026-12-14T11:51:22.909Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 20091,
+              "latencyMs": 184,
               "error": null
             }
           ],
@@ -9336,6 +9683,64 @@
           "recoveredAfterMs": null,
           "flapping": false,
           "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api pipeline stats",
+          "url": "https://agentguard-api-jokv.onrender.com/api/pipeline/stats",
+          "method": "GET",
+          "status": 401,
+          "acceptedStatus": false,
+          "latencyMs": 34,
+          "credentialBlocked": true,
+          "credential": "X-API-Key header",
+          "ok": false,
+          "expectJsonKey": null,
+          "jsonKeyFound": null,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:43.441Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:23.093Z",
+              "status": 401,
+              "ok": false,
+              "latencyMs": 189,
+              "error": null
+            },
+            {
+              "at": "2026-12-14T11:51:28.283Z",
+              "status": 401,
+              "ok": false,
+              "latencyMs": 55,
+              "error": null
+            },
+            {
+              "at": "2026-12-14T11:51:33.339Z",
+              "status": 401,
+              "ok": false,
+              "latencyMs": 50,
+              "error": null
+            },
+            {
+              "at": "2026-12-14T11:51:38.389Z",
+              "status": 401,
+              "ok": false,
+              "latencyMs": 53,
+              "error": null
+            },
+            {
+              "at": "2026-12-14T11:51:43.441Z",
+              "status": 401,
+              "ok": false,
+              "latencyMs": 34,
+              "error": null
+            }
+          ],
+          "attemptCount": 5,
+          "consecutiveFailures": 5,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 401,
           "firstAttemptError": null
         }
       ],
@@ -10071,13 +10476,21 @@
             "/api/events/stats",
             "/api/benchmark"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "agentguard-soumyadeep.vercel.app",
+            "agentguard-console-brown.vercel.app"
+          ],
+          "canonical": "agentguard-soumyadeep.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
-          "value": "2/2 checks pass",
-          "ok": true,
-          "evidence": "frontend: 200 (100 ms); api health: 200 (20091 ms)"
+          "value": "2/3 checks pass",
+          "ok": false,
+          "evidence": "frontend: 200 (274 ms); api health: 200 (184 ms); api pipeline stats: 401 (34 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -10095,9 +10508,9 @@
           "evidence": "running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
-          "value": "1/1 API checks pass",
-          "ok": true,
-          "evidence": "https://agentguard-api-jokv.onrender.com/health -> 200"
+          "value": "1/2 API checks pass",
+          "ok": false,
+          "evidence": "https://agentguard-api-jokv.onrender.com/health -> 200; https://agentguard-api-jokv.onrender.com/api/pipeline/stats -> 401"
         },
         "tests": {
           "value": "not measured",
@@ -10115,9 +10528,9 @@
           "evidence": "failing audits (mobile): color-contrast"
         },
         "production": {
-          "value": "verified",
-          "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead"
+          "value": "failed",
+          "ok": false,
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/2 · internal links: 0/0 dead"
         }
       }
     },
@@ -10131,19 +10544,23 @@
         {
           "label": "frontend",
           "url": "https://skillsnap-soumyadeep.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 44,
+          "acceptedStatus": false,
+          "latencyMs": 70,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T10:54:18.999Z",
+          "at": "2026-12-14T11:51:43.475Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:54:18.999Z",
+              "at": "2026-12-14T11:51:43.475Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 44,
+              "latencyMs": 70,
               "error": null
             }
           ],
@@ -10157,19 +10574,23 @@
         {
           "label": "api health",
           "url": "https://skillsnap-api-wgei.onrender.com/api/health",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 209,
+          "acceptedStatus": false,
+          "latencyMs": 99,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T10:54:19.044Z",
+          "at": "2026-12-14T11:51:43.546Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:54:19.044Z",
+              "at": "2026-12-14T11:51:43.546Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 209,
+              "latencyMs": 99,
               "error": null
             }
           ],
@@ -10183,19 +10604,53 @@
         {
           "label": "api evaluation",
           "url": "https://skillsnap-api-wgei.onrender.com/api/evaluation",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 88,
+          "acceptedStatus": false,
+          "latencyMs": 90,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": "overall",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T10:54:19.253Z",
+          "at": "2026-12-14T11:51:43.645Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:54:19.253Z",
+              "at": "2026-12-14T11:51:43.645Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 88,
+              "latencyMs": 90,
+              "error": null
+            }
+          ],
+          "attemptCount": 1,
+          "consecutiveFailures": 0,
+          "recoveredAfterMs": null,
+          "flapping": false,
+          "firstAttemptStatus": 200,
+          "firstAttemptError": null
+        },
+        {
+          "label": "api sample",
+          "url": "https://skillsnap-api-wgei.onrender.com/api/sample",
+          "method": "GET",
+          "status": 200,
+          "acceptedStatus": false,
+          "latencyMs": 79,
+          "credentialBlocked": false,
+          "credential": null,
+          "ok": true,
+          "expectJsonKey": "id",
+          "jsonKeyFound": true,
+          "bodySnippet": null,
+          "at": "2026-12-14T11:51:43.736Z",
+          "attempts": [
+            {
+              "at": "2026-12-14T11:51:43.736Z",
+              "status": 200,
+              "ok": true,
+              "latencyMs": 79,
               "error": null
             }
           ],
@@ -11100,13 +11555,21 @@
             "/api/sample",
             "/api/openapi.json"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "skillsnap-soumyadeep.vercel.app",
+            "skillsnap-orcin.vercel.app"
+          ],
+          "canonical": "skillsnap-soumyadeep.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
-          "value": "3/3 checks pass",
+          "value": "4/4 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (44 ms); api health: 200 (209 ms); api evaluation: 200 (88 ms)"
+          "evidence": "frontend: 200 (70 ms); api health: 200 (99 ms); api evaluation: 200 (90 ms); api sample: 200 (79 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -11124,9 +11587,9 @@
           "evidence": "running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce"
         },
         "backend": {
-          "value": "2/2 API checks pass",
+          "value": "3/3 API checks pass",
           "ok": true,
-          "evidence": "https://skillsnap-api-wgei.onrender.com/api/health -> 200; https://skillsnap-api-wgei.onrender.com/api/evaluation -> 200 (json key overall: true)"
+          "evidence": "https://skillsnap-api-wgei.onrender.com/api/health -> 200; https://skillsnap-api-wgei.onrender.com/api/evaluation -> 200 (json key overall: true); https://skillsnap-api-wgei.onrender.com/api/sample -> 200 (json key id: true)"
         },
         "tests": {
           "value": "not measured",
@@ -11146,7 +11609,7 @@
         "production": {
           "value": "verified",
           "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 2/2 · internal links: 0/0 dead"
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 3/3 · internal links: 0/0 dead"
         }
       }
     },
@@ -11160,19 +11623,23 @@
         {
           "label": "frontend",
           "url": "https://ai-news-soumyadeep.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 68,
+          "acceptedStatus": false,
+          "latencyMs": 72,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:00:08.795Z",
+          "at": "2026-12-14T11:51:43.817Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:00:08.795Z",
+              "at": "2026-12-14T11:51:43.817Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 68,
+              "latencyMs": 72,
               "error": null
             }
           ],
@@ -11186,19 +11653,23 @@
         {
           "label": "api stories",
           "url": "https://ai-news-soumyadeep.vercel.app/api/stories",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 2009,
+          "acceptedStatus": false,
+          "latencyMs": 2036,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": "total",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T11:00:08.869Z",
+          "at": "2026-12-14T11:51:43.889Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:00:08.869Z",
+              "at": "2026-12-14T11:51:43.889Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 2009,
+              "latencyMs": 2036,
               "error": null
             }
           ],
@@ -11212,19 +11683,23 @@
         {
           "label": "api status",
           "url": "https://ai-news-soumyadeep.vercel.app/api/status",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 82,
+          "acceptedStatus": false,
+          "latencyMs": 71,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": "ingest",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T11:00:10.885Z",
+          "at": "2026-12-14T11:51:45.931Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:00:10.885Z",
+              "at": "2026-12-14T11:51:45.931Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 82,
+              "latencyMs": 71,
               "error": null
             }
           ],
@@ -12100,13 +12575,21 @@
             "/api/method",
             "/api/eval/clustering"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "ai-news-soumyadeep.vercel.app",
+            "ai-news-dashboard-three.vercel.app"
+          ],
+          "canonical": "ai-news-soumyadeep.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
           "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (68 ms); api stories: 200 (2009 ms); api status: 200 (82 ms)"
+          "evidence": "frontend: 200 (72 ms); api stories: 200 (2036 ms); api status: 200 (71 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -12160,19 +12643,23 @@
         {
           "label": "frontend",
           "url": "https://teamos-soumyadeep.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 37,
+          "acceptedStatus": false,
+          "latencyMs": 58,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T11:00:10.968Z",
+          "at": "2026-12-14T11:51:46.003Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:00:10.968Z",
+              "at": "2026-12-14T11:51:46.003Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 37,
+              "latencyMs": 58,
               "error": null
             }
           ],
@@ -13151,13 +13638,21 @@
             "/workspace/{id}",
             "/workspace/{id}/members"
           ]
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "teamos-soumyadeep.vercel.app",
+            "teamos-landing.vercel.app"
+          ],
+          "canonical": "teamos-soumyadeep.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (37 ms)"
+          "evidence": "frontend: 200 (58 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -13213,19 +13708,23 @@
         {
           "label": "frontend",
           "url": "https://soumyadev-eosin.vercel.app",
+          "method": "GET",
           "status": 200,
-          "latencyMs": 47,
+          "acceptedStatus": false,
+          "latencyMs": 71,
+          "credentialBlocked": false,
+          "credential": null,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!DOCTYPE html><html lang=\"en\" class=\"__variable_37e96b __variable_e8acdf\"><head><meta charSet=\"utf-8\"/><meta name=\"view",
-          "at": "2026-12-14T11:00:11.007Z",
+          "at": "2026-12-14T11:51:46.063Z",
           "attempts": [
             {
-              "at": "2026-12-14T11:00:11.007Z",
+              "at": "2026-12-14T11:51:46.063Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 47,
+              "latencyMs": 71,
               "error": null
             }
           ],
@@ -16429,13 +16928,21 @@
         "apiInventory": {
           "ok": false,
           "reason": "API_INVENTORY.md not readable (HTTP 404)"
+        },
+        "domains": {
+          "ok": true,
+          "domains": [
+            "soumyadev-soumyadeep.vercel.app",
+            "soumyadev-eosin.vercel.app"
+          ],
+          "canonical": "soumyadev-eosin.vercel.app"
         }
       },
       "verdicts": {
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (47 ms)"
+          "evidence": "frontend: 200 (71 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",

@@ -371,7 +371,11 @@ export function writeProductReadiness(report, outDir) {
   const rows = report.projects.map((project) => {
     const g = gateRows(project);
     const repoChecks = project.repoChecks ?? {};
-    const apiChecks = (project.checks ?? []).filter((check) => /api|service/i.test(check.label));
+    const apiChecksAll = (project.checks ?? []).filter((check) => /api|service/i.test(check.label));
+    const credentialBlockedChecks = apiChecksAll.filter((check) => check.credentialBlocked);
+    // A route that demands a credential this run does not hold is named, not
+    // counted against the project: it proves neither a pass nor a fault.
+    const apiChecks = apiChecksAll.filter((check) => !check.credentialBlocked);
     const a = assertionCounts(project);
 
     const noApi = Boolean(project.noApi);
@@ -478,20 +482,26 @@ export function writeProductReadiness(report, outDir) {
         "Live build": deploy?.deployedSha ? `${deploy.deployedSha} live / ${deploy.repoSha} main` : NOT_MEASURED,
       },
       evidence: {
-        API: noApi
-          ? `no API on this URL by design; probed ${project.noApiEvidence ?? "the usual paths"}`
-          : apiChecks.length
-          ? apiChecks
-              .map((c) => {
-                const base = `${c.label} ${c.status ?? c.error ?? "error"}${c.acceptedStatus ? " (accepted by design, documented as not configured)" : ""}`;
-                if (c.attemptCount > 1) {
-                  const sequence = c.attempts.map((attempt) => attempt.status ?? "error").join(" -> ");
-                  return `${base} (${c.attemptCount} attempts, ${sequence}${c.recoveredAfterMs !== null ? `, recovered after ${Math.round(c.recoveredAfterMs / 1000)}s` : ", no recovery"})`;
-                }
-                return base;
-              })
-              .join(", ")
-          : "no API endpoint configured",
+        API: (() => {
+          const keyNote = credentialBlockedChecks.length
+            ? `${credentialBlockedChecks.length} documented route(s) not verified because they require ${credentialBlockedChecks
+                .map((check) => check.credential)
+                .join(", ")}; `
+            : "";
+          if (noApi) return `${keyNote}no API on this URL by design; probed ${project.noApiEvidence ?? "the usual paths"}`;
+          if (!apiChecks.length) return keyNote ? keyNote.trim() : "no API endpoint configured";
+          const detail = apiChecks
+            .map((check) => {
+              const base = `${check.label} ${check.status ?? check.error ?? "error"}${check.acceptedStatus ? " (accepted by design, documented as not configured)" : ""}`;
+              if (check.attemptCount > 1) {
+                const sequence = check.attempts.map((attempt) => attempt.status ?? "error").join(" -> ");
+                return `${base} (${check.attemptCount} attempts, ${sequence}${check.recoveredAfterMs !== null ? `, recovered after ${Math.round(check.recoveredAfterMs / 1000)}s` : ", no recovery"})`;
+              }
+              return base;
+            })
+            .join(", ");
+          return keyNote + detail;
+        })(),
         Security: sec?.ok
           ? `document HTTP ${sec.documentStatus ?? 200}; https: ${sec.https}; hsts: ${sec.headers.hsts ? "yes" : "no"}; csp: ${sec.headers.csp ? "yes" : "no"}; nosniff: ${sec.headers.contentTypeOptions ? "yes" : "no"}; referrer: ${sec.headers.referrerPolicy ? "yes" : "no"}; secrets in bundle: ${sec.secrets.length ? sec.secrets.join(", ") : "none"} (${sec.bundlesScanned ?? 0} bundles scanned)`
           : `${sec?.error ?? "page not reachable"}${sec?.documentStatus ? ` (document HTTP ${sec.documentStatus})` : ""}`,
@@ -628,10 +638,15 @@ export function writeProductReadiness(report, outDir) {
   lines.push("");
   lines.push("The URL the harness actually loaded in the browser, after redirects, at every viewport. If a project has more than one live alias, this is the one the numbers above describe.");
   lines.push("");
-  lines.push("| Project | URL configured | URL loaded |");
-  lines.push("| --- | --- | --- |");
+  lines.push("| Project | URL measured (canonical) | URL loaded | Every domain on the same Vercel project |");
+  lines.push("| --- | --- | --- | --- |");
   for (const row of rows) {
-    lines.push(`| ${row.project.name} | ${row.project.url} | ${row.measuredUrls.length ? row.measuredUrls.join(", ") : "not measured"} |`);
+    const domains = row.project.repoChecks?.domains;
+    lines.push(
+      `| ${row.project.name} | ${row.project.url} | ${row.measuredUrls.length ? row.measuredUrls.join(", ") : "not measured"} | ${
+        domains?.ok ? domains.domains.join(", ") : domains?.reason ?? "not measured"
+      } |`,
+    );
   }
   lines.push("");
   lines.push("## Itemised faults");
