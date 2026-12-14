@@ -1,6 +1,6 @@
 # Site QA tracker
 
-Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T11:43:38.578Z
+Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T11:46:13.806Z
 
 Every cell is a measurement from this run. A cell that could not be measured says "not measured" rather than guessing. Screenshots are in `shots/`.
 
@@ -10,7 +10,7 @@ Every cell is a measurement from this run. A cell that could not be measured say
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 35 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 90 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab) · [json](#asteroid-orbit-lab) |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 7/12 viewports clean ❌ | 6 images, 0 oversized ✅ | 88 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 96 · desktop 86 | mobile 100 · desktop 96 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/ecovision) · [json](#ecovision) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 18 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 97 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/langgraph-support-agent) · [json](#langgraph-support-agent) |
-| [StaySense](https://staysense-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 12/12 viewports clean ✅ | 5 images, 0 oversized ✅ | 8 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 100 · desktop 100 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/staysense-ai) · [json](#staysense-ai) |
+| [StaySense](https://staysense-soumyadeep.vercel.app) | 4/4 checks pass ✅ | 12/12 viewports clean ✅ | 5 images, 0 oversized ✅ | 8 animated elements, reduced-motion respected ✅ | 3/3 API checks pass ✅ | not measured | mobile 100 · desktop 100 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/staysense-ai) · [json](#staysense-ai) |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 87 · desktop – | mobile 94 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/rag-evidence) · [json](#rag-evidence) |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 91 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/agentguard) · [json](#agentguard) |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 12/12 viewports clean ✅ | no images | 6 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 100 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/skillsnap) · [json](#skillsnap) |
@@ -110,15 +110,15 @@ URL: https://staysense-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (62 ms) |
+| Functionality preserved | PASS 4/4 checks pass | frontend: 200 (136 ms); api health: 200 (194 ms); api live status (503 by design): 503 (138 ms); api search: 200 (136 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
 | Images optimised | PASS 5 images, 0 oversized | formats: image/webp, image/svg+xml; oversized = natural width more than 2.2x displayed width |
 | Animations | PASS 8 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
-| Backend verified | n/a not measured | no API endpoint configured for this project |
+| Backend verified | PASS 3/3 API checks pass | https://staysense-soumyadeep.vercel.app/api/v1/travel/health -> 200 (json key status: true); https://staysense-soumyadeep.vercel.app/api/v1/travel/live/status -> 503 (json key code: true); https://staysense-soumyadeep.vercel.app/api/v1/travel/search/advanced -> 200 (json key hotels: true) |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
 | Performance | n/a mobile 100 · desktop 100 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__desktop.json |
 | Accessibility | n/a mobile 100 · desktop 100 | failing audits (mobile): none |
-| Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · no API configured · internal links: 0/0 dead |
+| Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 3/3 · internal links: 0/0 dead |
 
 Links: 0 discovered, 0 checked, 0 dead.
 

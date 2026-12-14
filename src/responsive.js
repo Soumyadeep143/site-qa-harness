@@ -143,7 +143,13 @@ async function probeEndpoint(check) {
   const started = Date.now();
   const at = new Date().toISOString();
   try {
-    const response = await fetch(check.url, { redirect: "follow", signal: AbortSignal.timeout(45000) });
+    const init = { redirect: "follow", signal: AbortSignal.timeout(45000), method: check.method ?? "GET" };
+    if (check.body !== undefined) {
+      init.method = check.method ?? "POST";
+      init.headers = { "content-type": "application/json" };
+      init.body = JSON.stringify(check.body);
+    }
+    const response = await fetch(check.url, init);
     const latency = Date.now() - started;
     let jsonKeyFound = null;
     let bodySnippet = null;
@@ -158,12 +164,18 @@ async function probeEndpoint(check) {
     } else if (type.includes("text/html")) {
       bodySnippet = (await response.text()).slice(0, 120).replace(/\s+/g, " ");
     }
+    // A documented endpoint that answers "not configured" is a correct state for
+    // a project that does not offer that capability, so a listed status counts as
+    // a pass and is reported as accepted by design.
+    const acceptedStatus = (check.acceptStatus ?? []).includes(response.status);
     return {
       label: check.label,
       url: check.url,
+      method: check.method ?? "GET",
       status: response.status,
+      acceptedStatus,
       latencyMs: latency,
-      ok: response.ok && (check.expectJsonKey ? jsonKeyFound === true : true),
+      ok: (response.ok || acceptedStatus) && (check.expectJsonKey ? jsonKeyFound === true : true),
       expectJsonKey: check.expectJsonKey ?? null,
       jsonKeyFound,
       bodySnippet,

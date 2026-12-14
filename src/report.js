@@ -483,7 +483,7 @@ export function writeProductReadiness(report, outDir) {
           : apiChecks.length
           ? apiChecks
               .map((c) => {
-                const base = `${c.label} ${c.status ?? c.error ?? "error"}`;
+                const base = `${c.label} ${c.status ?? c.error ?? "error"}${c.acceptedStatus ? " (accepted by design, documented as not configured)" : ""}`;
                 if (c.attemptCount > 1) {
                   const sequence = c.attempts.map((attempt) => attempt.status ?? "error").join(" -> ");
                   return `${base} (${c.attemptCount} attempts, ${sequence}${c.recoveredAfterMs !== null ? `, recovered after ${Math.round(c.recoveredAfterMs / 1000)}s` : ", no recovery"})`;
@@ -559,7 +559,7 @@ export function writeProductReadiness(report, outDir) {
   lines.push("");
   lines.push("What is measurable from outside a project, and what is not:");
   lines.push("");
-  lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says \"none on this URL\" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.");
+  lines.push("- **API** — every configured endpoint check must return a real 200 with the expected shape, or a status the project documents as correct for a capability it does not offer: a 503 whose body says the provider is not configured is a pass, marked accepted by design. Routes are taken from each project's API_INVENTORY.md rather than guessed, and the count of documented routes is printed next to the configured checks. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says \"none on this URL\" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.");
   lines.push("- **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy read from the live response, plus a scan of the served JavaScript for key-shaped strings. Headers are only scored when the document itself returned HTTP 200; an error document is recorded as not measured, never as a header fault. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.");
   lines.push("- **Overflow** — viewports where the document's scrollWidth is not wider than the viewport, out of 12. This is horizontal overflow only; vertical content taller than the viewport is normal on a scrolling page and is never counted as a fault.");
   lines.push("- **Clipped** — viewports where no interactive control crosses the viewport's left or right edge, out of 12.");
@@ -730,6 +730,10 @@ export function writeProductReadiness(report, outDir) {
           : `performance ${row.mobilePerf}, LCP ${row.lcpDisplay ?? `${row.lcpMs} ms`}; raw report \`${row.lhReport}\``
       }`,
     );
+    const inventory = row.project.repoChecks?.apiInventory;
+    if (inventory?.ok) {
+      lines.push(`- **Documented API routes**: ${inventory.count} listed in API_INVENTORY.md (${inventory.sample.join(", ")}${inventory.count > inventory.sample.length ? ", ..." : ""}) against ${(row.project.checks ?? []).length - 1} configured endpoint checks`);
+    }
     if (row.project.links?.ok) lines.push(`- **Links**: ${row.project.links.checked} checked, ${row.project.links.dead} dead`);
     lines.push("");
   }

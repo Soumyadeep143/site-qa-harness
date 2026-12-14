@@ -267,14 +267,31 @@ export async function readTestClaims(repo) {
   }
 }
 
+// Routes a project documents about itself, counted so a configured check can be
+// seen against what the project says it exposes.
+export async function readApiInventory(repo) {
+  if (!repo) return { ok: false, reason: "no repository mapped" };
+  try {
+    const response = await fetch(`https://raw.githubusercontent.com/${repo}/main/API_INVENTORY.md`, { signal: AbortSignal.timeout(15000) });
+    if (!response.ok) return { ok: false, reason: `API_INVENTORY.md not readable (HTTP ${response.status})` };
+    const text = await response.text();
+    const routes = [...text.matchAll(/\b(?:GET|POST|PUT|PATCH|DELETE)\s+`?(\/[A-Za-z0-9_{}\-\/:.]+)/g)].map((match) => match[1]);
+    const unique = [...new Set(routes)];
+    return { ok: true, count: unique.length, sample: unique.slice(0, 8) };
+  } catch (error) {
+    return { ok: false, reason: String(error.message).slice(0, 160) };
+  }
+}
+
 export async function runRepoChecks(project) {
-  const [docs, commit, security, claims, render, tests] = await Promise.all([
+  const [docs, commit, security, claims, render, tests, apiInventory] = await Promise.all([
     checkRepoDocs(project.repo),
     checkCommitMatch(project),
     checkSecuritySurface(project.url),
     readDeclaredClaims(project.repo),
     checkRenderMode(project.url),
     readTestClaims(project.repo),
+    readApiInventory(project.repo),
   ]);
-  return { docs, commit, security, claims, render, tests };
+  return { docs, commit, security, claims, render, tests, apiInventory };
 }

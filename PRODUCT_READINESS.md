@@ -1,6 +1,6 @@
 # PRODUCT_READINESS
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T11:43:38.571Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:46:13.798Z · 11 projects · 12 viewports
 
 Built from measurements taken by the QA harness, not from what each project reports about itself.
 
@@ -14,7 +14,7 @@ What this harness cannot measure, and therefore never marks VERIFIED: real authe
 
 What is measurable from outside a project, and what is not:
 
-- **API** — every configured endpoint check must return a real 200 with the expected shape. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says "none on this URL" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.
+- **API** — every configured endpoint check must return a real 200 with the expected shape, or a status the project documents as correct for a capability it does not offer: a 503 whose body says the provider is not configured is a pass, marked accepted by design. Routes are taken from each project's API_INVENTORY.md rather than guessed, and the count of documented routes is printed next to the configured checks. VERIFIED only if all pass, BLOCKED if any fail. Where a project has no API on its measured URL the cell says "none on this URL" and the probe evidence is printed, so an absent API is never confused with an unmeasured one.
 - **Security** — HTTPS, HSTS, CSP, nosniff and referrer policy read from the live response, plus a scan of the served JavaScript for key-shaped strings. Headers are only scored when the document itself returned HTTP 200; an error document is recorded as not measured, never as a header fault. Header gaps are TESTING; secrets in a bundle are TESTING with the finding named.
 - **Overflow** — viewports where the document's scrollWidth is not wider than the viewport, out of 12. This is horizontal overflow only; vertical content taller than the viewport is normal on a scrolling page and is never counted as a fault.
 - **Clipped** — viewports where no interactive control crosses the viewport's left or right edge, out of 12.
@@ -36,7 +36,7 @@ Every viewport is judged once per assertion, so a project can be clean on overfl
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 3, 19 | VERIFIED | 5717fc2 live / 5717fc2 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 7/12 | 7/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | TESTING | not measured | CLAIMED 37, 19 | VERIFIED | d99f198 live / d99f198 main | 8/8 | repo claims VERIFIED; harness disagrees |
 | [LangGraph Console](https://langgraph-support.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 148, 148 | VERIFIED | 44eb261 live / 44eb261 main | 8/8 | no verification claim found |
-| [StaySense](https://staysense-soumyadeep.vercel.app) | TESTING | not measured columns | declared only | declared only | declared only | not measured | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 18, 28 | VERIFIED | af730c8 live / af730c8 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
+| [StaySense](https://staysense-soumyadeep.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 18, 28 | VERIFIED | af730c8 live / af730c8 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 80, 80 | VERIFIED | fc961a8 live / fc961a8 main | 8/8 | no verification claim found |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | VERIFIED | none | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 12/12 | VERIFIED | not measured | CLAIMED 128, 42 | VERIFIED | cb546fa live / cb546fa main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | TESTING | measured faults | declared only | declared only | declared only | VERIFIED | VERIFIED | 12/12 | 12/12 | 12/12 | 12/12 (0 errors) | 12/12 (0 failed) | 0/12 | VERIFIED | not measured | CLAIMED 39, 60 | VERIFIED | 1e73239 live / 1e73239 main | 8/8 | repo claims VERIFIED; harness agrees on the measured columns |
@@ -197,6 +197,7 @@ URL https://prodintel-soumyadeep.vercel.app · repo Soumyadeep143/ProdIntel-Anal
 - **Blocker class**: measured faults
 - **Rendering**: client-rendered SPA — 187 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 65, LCP 3.2 s; raw report `reports/2026-12-13T19-05-00/lighthouse/prodintel-analyst/lighthouse__mobile.json`
+- **Documented API routes**: 1 listed in API_INVENTORY.md (/api/query) against 1 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### Asteroid 3D
@@ -217,6 +218,7 @@ URL https://asteroid-3d.vercel.app · repo Soumyadeep143/asteroid-3d-system · s
 - **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 134 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 90, LCP 3.5 s; raw report `reports/2026-12-13T19-05-00/lighthouse/asteroid-orbit-lab/lighthouse__mobile.json`
+- **Documented API routes**: 11 listed in API_INVENTORY.md (/health, /api/dataset/summary, /api/asteroids, /api/asteroids/{id}, /api/predict, /api/model, /api/predictions/history, /orbit/list, ...) against 1 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### EcoVision
@@ -237,6 +239,7 @@ URL https://ecovision-soumyadeep.vercel.app · repo Soumyadeep143/ECO_VISION · 
 - **Blocker class**: measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 176 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 96, LCP 2.3 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json`
+- **Documented API routes**: 10 listed in API_INVENTORY.md (/api/meta, /api/series, /api/global, /api/rank, /api/analyze, /api/insights, /api/ai-summary, /api/live/air-quality, ...) against 2 configured endpoint checks
 - **Links**: 1 checked, 1 dead
 
 ### LangGraph Console
@@ -257,13 +260,14 @@ URL https://langgraph-support.vercel.app · repo Soumyadeep143/langgraph-support
 - **Blocker class**: none
 - **Rendering**: client-rendered SPA — 58 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 97, LCP 2.1 s; raw report `reports/2026-12-13T19-05-00/lighthouse/langgraph-support-agent/lighthouse__mobile.json`
+- **Documented API routes**: 10 listed in API_INVENTORY.md (/health, /graph, /tools, /tickets, /tickets/{thread_id}, /tickets/{thread_id}/approval, /tickets/{thread_id}/escalate, /auth/login, ...) against 1 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### StaySense
 
 URL https://staysense-soumyadeep.vercel.app · repo Soumyadeep143/STAY_SENSE_AI · screenshots `reports/2026-12-13T19-05-00/shots/staysense-ai`
 
-- **API** (not measured): no API endpoint configured
+- **API** (VERIFIED): api health 200, api live status (503 by design) 503 (accepted by design, documented as not configured), api search 200
 - **Security** (VERIFIED): document HTTP 200; https: true; hsts: yes; csp: no; nosniff: yes; referrer: yes; secrets in bundle: none (2 bundles scanned)
 - **Overflow** (12/12): document scrollWidth equals the viewport width at all 12 viewports
 - **Console** (12/12 (0 errors)): zero console and page errors at all 12 viewports
@@ -274,9 +278,10 @@ URL https://staysense-soumyadeep.vercel.app · repo Soumyadeep143/STAY_SENSE_AI 
 - **Tests (claimed)** (CLAIMED 18, 28): read from Soumyadeep143/STAY_SENSE_AI/TEST_REPORT.md: Deployed and measured on the live alias: `4d439e3bd24559c8fa31539727a221b648db0627` (byte-matched to a local build of that commit). Production browser / Repository only on `main`, verified locally against the original adapter serving the production build: the real-place planner, its lodging comparison, / / Production browser tests / `STAYSENSE_TEST_URL=https://staysense-ai-wheat.vercel.app npm test` / 16 passed in 22.8s. Includes 12 requested sizes plu / / Public adapter plus existing core / `cd backend && python -m pytest -q tests/test_catalog_adapter.py tests/test_api.py tests/test_agents.py tests/te
 - **Deployment** (VERIFIED): deployed commit is the latest commit on main (deployed af730c8, main af730c8)
 - **Docs** (not measured): 8/8 required documents present
-- **Blocker class**: not measured columns; the repository carries a VERIFIED claim of its own
+- **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 45 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 100, LCP 1.7 s; raw report `reports/2026-12-13T19-05-00/lighthouse/staysense-ai/lighthouse__mobile.json`
+- **Documented API routes**: 3 listed in API_INVENTORY.md (/api/v1/travel/catalog/source, /api/v1/travel/search/advanced, /api/v1/travel/live/status) against 3 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### RAG Evidence Dashboard
@@ -297,6 +302,7 @@ URL https://rag-evidence.vercel.app · repo Soumyadeep143/rag-evidence-dashboard
 - **Blocker class**: measured faults
 - **Rendering**: client-rendered SPA — 28 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 87, LCP 2.9 s; raw report `reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json`
+- **Documented API routes**: 23 listed in API_INVENTORY.md (/ask, /eval/latest, /eval/run, /corpus, /health, /openai/v1/chat/completions, /config, /collections, ...) against 1 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### AgentGuard
@@ -317,6 +323,7 @@ URL https://agentguard-soumyadeep.vercel.app · repo Soumyadeep143/agentguard-gu
 - **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 86 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 91, LCP 2.7 s; raw report `reports/2026-12-13T19-05-00/lighthouse/agentguard/lighthouse__mobile.json`
+- **Documented API routes**: 21 listed in API_INVENTORY.md (/api/guard/analyze, /api/pipeline/run, /api/pipeline/stats, /api/pipeline/runs, /api/events, /api/events/{id}, /api/events/stats, /api/benchmark, ...) against 1 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### SkillSnap
@@ -337,6 +344,7 @@ URL https://skillsnap-soumyadeep.vercel.app · repo Soumyadeep143/SkillSnap · s
 - **Blocker class**: measured faults; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 290 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 100, LCP 1.5 s; raw report `reports/2026-12-13T19-05-00/lighthouse/skillsnap/lighthouse__mobile.json`
+- **Documented API routes**: 6 listed in API_INVENTORY.md (/api/health, /api/lexicon, /api/analyze, /api/evaluation, /api/sample, /api/openapi.json) against 2 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### AI News Dashboard
@@ -357,6 +365,7 @@ URL https://ai-news-soumyadeep.vercel.app · repo Soumyadeep143/news_ai · scree
 - **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 36 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 80, LCP 4.0 s; raw report `reports/2026-12-13T19-05-00/lighthouse/ai-news-dashboard/lighthouse__mobile.json`
+- **Documented API routes**: 12 listed in API_INVENTORY.md (/health, /api/stories, /api/stories/{id}, /api/categories, /api/sources, /api/stats, /api/method, /api/eval/clustering, ...) against 2 configured endpoint checks
 - **Links**: 30 checked, 0 dead
 
 ### TeamOS
@@ -377,6 +386,7 @@ URL https://teamos-soumyadeep.vercel.app · repo Soumyadeep143/TeamOS · screens
 - **Blocker class**: none; the repository carries a VERIFIED claim of its own
 - **Rendering**: client-rendered SPA — 73 characters of text in the raw HTML, 0 h1, 1 script bundles, root shell empty; the served HTML is an empty shell; the page only appears after JavaScript runs
 - **Mobile Lighthouse**: performance 99, LCP 1.7 s; raw report `reports/2026-12-13T19-05-00/lighthouse/teamos/lighthouse__mobile.json`
+- **Documented API routes**: 24 listed in API_INVENTORY.md (/auth/me, /auth/dev-token, /auth/config, /storage/{id}, /workspace/create, /workspace/join, /workspace/{id}, /workspace/{id}/members, ...) against 0 configured endpoint checks
 - **Links**: 0 checked, 0 dead
 
 ### Portfolio

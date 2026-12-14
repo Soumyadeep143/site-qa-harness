@@ -1,6 +1,6 @@
 # Production readiness
 
-Run 2026-12-13T19-05-00 · generated 2026-12-14T11:43:38.571Z · 11 projects · 12 viewports
+Run 2026-12-13T19-05-00 · generated 2026-12-14T11:46:13.798Z · 11 projects · 12 viewports
 
 Every line below is produced by a measurement in this run. Statuses are one of NOT STARTED, AUDITING, IMPLEMENTING, TESTING, BLOCKED, VERIFIED.
 
@@ -17,7 +17,7 @@ Gates for VERIFIED: page reachable at every viewport with HTTP 200; no horizonta
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 90/96 | 100/100 | all gates pass on this run |
 | [EcoVision](https://ecovision-soumyadeep.vercel.app) | **TESTING** | pass | pass | 7/12 clean | clean | 96/86 | 100/96 | 5/12 viewports with faults (320x568, 360x800, 375x812, 390x844, 430x932) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 97/96 | 100/100 | all gates pass on this run |
-| [StaySense](https://staysense-soumyadeep.vercel.app) | **VERIFIED** | pass | not measured | 12/12 clean | clean | 100/100 | 100/100 | all gates pass on this run |
+| [StaySense](https://staysense-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 100/100 | 100/100 | all gates pass on this run |
 | [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 87/– | 94/– | all gates pass on this run |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 91/– | 96/– | all gates pass on this run |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | **VERIFIED** | pass | pass | 12/12 clean | clean | 100/– | 100/– | all gates pass on this run |
@@ -75,7 +75,10 @@ URL https://langgraph-support.vercel.app · screenshots `reports/2026-12-13T19-0
 URL https://staysense-soumyadeep.vercel.app · screenshots `reports/2026-12-13T19-05-00/shots/staysense-ai`
 
 - Reason: all gates pass on this run
-- Endpoint frontend: https://staysense-soumyadeep.vercel.app -> 200 in 62 ms
+- Endpoint frontend: https://staysense-soumyadeep.vercel.app -> 200 in 136 ms
+- Endpoint api health: https://staysense-soumyadeep.vercel.app/api/v1/travel/health -> 200 in 194 ms
+- Endpoint api live status (503 by design): https://staysense-soumyadeep.vercel.app/api/v1/travel/live/status -> 503 in 138 ms
+- Endpoint api search: https://staysense-soumyadeep.vercel.app/api/v1/travel/search/advanced -> 200 in 136 ms
 - Internal links: 0 checked, 0 dead
 
 ### RAG Evidence Dashboard — VERIFIED

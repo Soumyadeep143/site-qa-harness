@@ -157,6 +157,28 @@
         {
           "label": "frontend",
           "url": "https://staysense-soumyadeep.vercel.app"
+        },
+        {
+          "label": "api health",
+          "url": "https://staysense-soumyadeep.vercel.app/api/v1/travel/health",
+          "expectJsonKey": "status"
+        },
+        {
+          "label": "api live status (503 by design)",
+          "url": "https://staysense-soumyadeep.vercel.app/api/v1/travel/live/status",
+          "acceptStatus": [
+            503
+          ],
+          "expectJsonKey": "code"
+        },
+        {
+          "label": "api search",
+          "url": "https://staysense-soumyadeep.vercel.app/api/v1/travel/search/advanced",
+          "method": "POST",
+          "body": {
+            "city": "Kyoto"
+          },
+          "expectJsonKey": "hotels"
         }
       ]
     },
