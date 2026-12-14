@@ -1,6 +1,6 @@
 # Site QA tracker
 
-Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T11:00:32.768Z
+Run 2026-12-13T19-05-00 · 11 projects · 12 viewports · generated 2026-12-14T11:05:32.696Z
 
 Every cell is a measurement from this run. A cell that could not be measured says "not measured" rather than guessing. Screenshots are in `shots/`.
 
@@ -8,10 +8,10 @@ Every cell is a measurement from this run. A cell that could not be measured say
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [ProdIntel Analyst](https://prodintel-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 11/12 viewports clean ❌ | no images | 35 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 89 · desktop 98 | mobile 96 · desktop 93 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/prodintel-analyst) · [json](#prodintel-analyst) |
 | [Asteroid 3D](https://asteroid-3d.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 35 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 90 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/asteroid-orbit-lab) · [json](#asteroid-orbit-lab) |
-| [EcoVision](https://ecovision-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 12/12 viewports clean ✅ | 1 images, 0 oversized ✅ | 34 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 97 · desktop 86 | mobile 100 · desktop 96 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/ecovision) · [json](#ecovision) |
+| [EcoVision](https://ecovision-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 0/12 viewports clean ❌ | 6 images, 0 oversized ✅ | 89 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 97 · desktop 86 | mobile 100 · desktop 96 | failed ❌ | [shots](reports/2026-12-13T19-05-00/shots/ecovision) · [json](#ecovision) |
 | [LangGraph Console](https://langgraph-support.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 18 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 97 · desktop 96 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/langgraph-support-agent) · [json](#langgraph-support-agent) |
 | [StaySense](https://staysense-soumyadeep.vercel.app) | 1/1 checks pass ✅ | 12/12 viewports clean ✅ | 5 images, 0 oversized ✅ | 8 animated elements, reduced-motion respected ✅ | not measured | not measured | mobile 100 · desktop 100 | mobile 100 · desktop 100 | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/staysense-ai) · [json](#staysense-ai) |
-| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 84 · desktop – | mobile 94 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/rag-evidence) · [json](#rag-evidence) |
+| [RAG Evidence Dashboard](https://rag-evidence.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 87 · desktop – | mobile 94 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/rag-evidence) · [json](#rag-evidence) |
 | [AgentGuard](https://agentguard-soumyadeep.vercel.app) | 2/2 checks pass ✅ | 12/12 viewports clean ✅ | no images | 0 animated elements, reduced-motion respected ✅ | 1/1 API checks pass ✅ | not measured | mobile 91 · desktop – | mobile 96 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/agentguard) · [json](#agentguard) |
 | [SkillSnap](https://skillsnap-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 12/12 viewports clean ✅ | no images | 6 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 100 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/skillsnap) · [json](#skillsnap) |
 | [AI News Dashboard](https://ai-news-soumyadeep.vercel.app) | 3/3 checks pass ✅ | 12/12 viewports clean ✅ | no images | 31 animated elements, reduced-motion respected ✅ | 2/2 API checks pass ✅ | not measured | mobile 80 · desktop – | mobile 100 · desktop – | verified ✅ | [shots](reports/2026-12-13T19-05-00/shots/ai-news-dashboard) · [json](#ai-news-dashboard) |
@@ -66,17 +66,32 @@ URL: https://ecovision-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 3/3 checks pass | frontend: 200 (80 ms); api health: 200 (13109 ms); api meta: 200 (1363 ms) |
-| Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
-| Images optimised | PASS 1 images, 0 oversized | formats: image/webp; oversized = natural width more than 2.2x displayed width |
-| Animations | PASS 34 animated elements, reduced-motion respected | running animations at 1440x900: 12 default, 4 with prefers-reduced-motion: reduce |
+| Functionality preserved | PASS 3/3 checks pass | frontend: 200 (43 ms); api health: 200 (95 ms); api meta: 200 (88 ms) |
+| Responsive | FAIL 0/12 viewports clean | 320x568: overflow 488px, 8 clipped control(s), 1 console error(s); 360x800: overflow 488px, 8 clipped control(s), 1 console error(s); 375x812: overflow 488px, 8 clipped control(s), 1 console error(s); 390x844: overflow 488px, 8 clipped control(s), 1 console error(s); 430x932: overflow 488px, 8 clipped control(s), 1 console error(s); 600x960: 1 console error(s); 768x1024: 1 console error(s); 1024x768: 1 console error(s); 1280x800: 1 console error(s); 1366x768: 1 console error(s); 1440x900: 1 console error(s); 1920x1080: 1 console error(s) |
+| Images optimised | PASS 6 images, 0 oversized | formats: image/webp; oversized = natural width more than 2.2x displayed width |
+| Animations | PASS 89 animated elements, reduced-motion respected | running animations at 1440x900: 11 default, 4 with prefers-reduced-motion: reduce |
 | Backend verified | PASS 2/2 API checks pass | https://ecovision-api-kur0.onrender.com/api/health -> 200; https://ecovision-api-kur0.onrender.com/api/meta -> 200 (json key countries: true) |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
 | Performance | n/a mobile 97 · desktop 86 | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json, desktop report reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__desktop.json |
 | Accessibility | n/a mobile 100 · desktop 96 | failing audits (mobile): none |
-| Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 2/2 · internal links: 0/0 dead |
+| Production verified | FAIL failed | frontend at 1440x900: HTTP 200 · console errors: 1 · API: 2/2 · internal links: 1/1 dead |
 
-Links: 0 discovered, 0 checked, 0 dead.
+Links: 1 discovered, 1 checked, 1 dead (https://ecovision-soumyadeep.vercel.app/api/health 404).
+
+Failing viewports:
+
+- `320x568` — overflow 488px, 8 clipped control(s), 1 console error(s) · screenshot `ecovision/ecovision__320x568.png`
+- `360x800` — overflow 488px, 8 clipped control(s), 1 console error(s) · screenshot `ecovision/ecovision__360x800.png`
+- `375x812` — overflow 488px, 8 clipped control(s), 1 console error(s) · screenshot `ecovision/ecovision__375x812.png`
+- `390x844` — overflow 488px, 8 clipped control(s), 1 console error(s) · screenshot `ecovision/ecovision__390x844.png`
+- `430x932` — overflow 488px, 8 clipped control(s), 1 console error(s) · screenshot `ecovision/ecovision__430x932.png`
+- `600x960` — 1 console error(s) · screenshot `ecovision/ecovision__600x960.png`
+- `768x1024` — 1 console error(s) · screenshot `ecovision/ecovision__768x1024.png`
+- `1024x768` — 1 console error(s) · screenshot `ecovision/ecovision__1024x768.png`
+- `1280x800` — 1 console error(s) · screenshot `ecovision/ecovision__1280x800.png`
+- `1366x768` — 1 console error(s) · screenshot `ecovision/ecovision__1366x768.png`
+- `1440x900` — 1 console error(s) · screenshot `ecovision/ecovision__1440x900.png`
+- `1920x1080` — 1 console error(s) · screenshot `ecovision/ecovision__1920x1080.png`
 
 ### LangGraph Console
 
@@ -102,9 +117,9 @@ URL: https://staysense-soumyadeep.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (71 ms) |
+| Functionality preserved | PASS 1/1 checks pass | frontend: 200 (96 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
-| Images optimised | PASS 5 images, 0 oversized | formats: image/svg+xml, image/webp; oversized = natural width more than 2.2x displayed width |
+| Images optimised | PASS 5 images, 0 oversized | formats: image/webp, image/svg+xml; oversized = natural width more than 2.2x displayed width |
 | Animations | PASS 8 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
 | Backend verified | n/a not measured | no API endpoint configured for this project |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
@@ -120,13 +135,13 @@ URL: https://rag-evidence.vercel.app
 
 | Column | Value | Evidence |
 | --- | --- | --- |
-| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (75 ms); api health: 200 (37736 ms) |
+| Functionality preserved | PASS 2/2 checks pass | frontend: 200 (61 ms); api health: 200 (1750 ms) |
 | Responsive | PASS 12/12 viewports clean | no overflow, clipped controls, overlaps or console errors at any configured viewport |
 | Images optimised | n/a no images | page renders no <img> elements |
 | Animations | PASS 0 animated elements, reduced-motion respected | running animations at 1440x900: 0 default, 0 with prefers-reduced-motion: reduce |
 | Backend verified | PASS 1/1 API checks pass | https://rag-evidence-api.onrender.com/health -> 200 |
 | Tests | n/a not measured | this harness runs from outside the repository and cannot see a project's test suite |
-| Performance | n/a mobile 84 · desktop – | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json, desktop report – |
+| Performance | n/a mobile 87 · desktop – | Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json, desktop report – |
 | Accessibility | n/a mobile 94 · desktop – | failing audits (mobile): color-contrast, td-has-header |
 | Production verified | PASS verified | frontend at 1440x900: HTTP 200 · console errors: 0 · API: 1/1 · internal links: 0/0 dead |
 

@@ -6,16 +6,16 @@
     "atCap": true,
     "countIsLowerBound": true,
     "windowHours": 24,
-    "oldestAt": "2026-12-13T12:56:35.333Z",
-    "nextSlotAt": "2026-12-14T12:56:35.333Z",
+    "oldestAt": "2026-12-13T12:57:30.575Z",
+    "nextSlotAt": "2026-12-14T12:57:30.575Z",
     "pagination": {
       "count": 100,
-      "next": 1797166595333,
-      "prev": 1797229917395
+      "next": 1797166650575,
+      "prev": 1797246152678
     }
   },
   "runId": "2026-12-13T19-05-00",
-  "generatedAt": "2026-12-14T11:00:32.768Z",
+  "generatedAt": "2026-12-14T11:05:32.696Z",
   "viewports": [
     {
       "name": "320x568",
@@ -2716,18 +2716,18 @@
           "label": "frontend",
           "url": "https://ecovision-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 80,
+          "latencyMs": 43,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T10:52:56.964Z",
+          "at": "2026-12-14T11:04:21.196Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:52:56.964Z",
+              "at": "2026-12-14T11:04:21.196Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 80,
+              "latencyMs": 43,
               "error": null
             }
           ],
@@ -2742,18 +2742,18 @@
           "label": "api health",
           "url": "https://ecovision-api-kur0.onrender.com/api/health",
           "status": 200,
-          "latencyMs": 13109,
+          "latencyMs": 95,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T10:52:57.053Z",
+          "at": "2026-12-14T11:04:21.240Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:52:57.053Z",
+              "at": "2026-12-14T11:04:21.240Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 13109,
+              "latencyMs": 95,
               "error": null
             }
           ],
@@ -2768,18 +2768,18 @@
           "label": "api meta",
           "url": "https://ecovision-api-kur0.onrender.com/api/meta",
           "status": 200,
-          "latencyMs": 1363,
+          "latencyMs": 88,
           "ok": true,
           "expectJsonKey": "countries",
           "jsonKeyFound": true,
           "bodySnippet": null,
-          "at": "2026-12-14T10:53:10.162Z",
+          "at": "2026-12-14T11:04:21.335Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:10.162Z",
+              "at": "2026-12-14T11:04:21.335Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 1363,
+              "latencyMs": 88,
               "error": null
             }
           ],
@@ -2792,7 +2792,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/ecovision",
-      "durationMs": 50014,
+      "durationMs": 30646,
       "viewports": [
         {
           "viewport": {
@@ -2804,29 +2804,351 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2473,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2791,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__320x568.png",
           "screenshotOk": true,
-          "scrollWidth": 320,
-          "overflow": false,
-          "wide": [],
-          "clipped": [],
+          "scrollWidth": 488,
+          "overflow": true,
+          "wide": [
+            {
+              "tag": "div",
+              "cls": "reveal card card--map",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3355,
+                "width": 470,
+                "height": 314
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3370,
+                "width": 440,
+                "height": 24
+              }
+            },
+            {
+              "tag": "span",
+              "cls": "badge badge--quiet",
+              "text": "cross-section",
+              "rect": {
+                "left": 380,
+                "right": 473,
+                "top": 3370,
+                "width": 93,
+                "height": 24
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3406,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3406,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "skeleton skeleton--map",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3434,
+                "width": 440,
+                "height": 220
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "reveal card card--rank",
+              "text": "Ranking Same indicator, same year All continents Africa Amer",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3681,
+                "width": 470,
+                "height": 747
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Ranking Same indicator, same year",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3696,
+                "width": 440,
+                "height": 43
+              }
+            }
+          ],
+          "clipped": [
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "1 Singapore 28",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3813,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "2 Qatar 24.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3861,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "3 UAE 23.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3909,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "4 Kuwait 22.2",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3957,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "5 Brunei 21.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 4005,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "6 Malta 21",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 4053,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "7 Belgium 18.1",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 4101,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "8 USA 17.4",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 4149,
+                "width": 440,
+                "height": 44
+              }
+            }
+          ],
           "overlaps": [],
-          "interactiveCount": 15,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1820,
+          "interactiveCount": 59,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 34,
+                "right": 151,
+                "top": 11784,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 252,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 34,
+                "right": 143,
+                "top": 12126,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 252,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12467,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 252,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12809,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 252,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 0,
+                "right": 63,
+                "top": 16399,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 320,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 70,
+                "right": 129,
+                "top": 16399,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 320,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 16456,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -2835,8 +3157,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -2850,29 +3172,351 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2506,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2111,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__360x800.png",
           "screenshotOk": true,
-          "scrollWidth": 360,
-          "overflow": false,
-          "wide": [],
-          "clipped": [],
+          "scrollWidth": 488,
+          "overflow": true,
+          "wide": [
+            {
+              "tag": "div",
+              "cls": "reveal card card--map",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3177,
+                "width": 470,
+                "height": 314
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3192,
+                "width": 440,
+                "height": 24
+              }
+            },
+            {
+              "tag": "span",
+              "cls": "badge badge--quiet",
+              "text": "cross-section",
+              "rect": {
+                "left": 380,
+                "right": 473,
+                "top": 3192,
+                "width": 93,
+                "height": 24
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3228,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3228,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "skeleton skeleton--map",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3256,
+                "width": 440,
+                "height": 220
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "reveal card card--rank",
+              "text": "Ranking Same indicator, same year All continents Africa Amer",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3503,
+                "width": 470,
+                "height": 747
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Ranking Same indicator, same year",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3518,
+                "width": 440,
+                "height": 43
+              }
+            }
+          ],
+          "clipped": [
+            {
+              "tag": "button",
+              "cls": "seg__button",
+              "text": "Highest",
+              "rect": {
+                "left": 327,
+                "right": 400,
+                "top": 3576,
+                "width": 73,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "1 Singapore 28",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3634,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "2 Qatar 24.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3682,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "3 UAE 23.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3730,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "4 Kuwait 22.2",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3778,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "5 Brunei 21.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3826,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "6 Malta 21",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3874,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "7 Belgium 18.1",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3922,
+                "width": 440,
+                "height": 44
+              }
+            }
+          ],
           "overlaps": [],
-          "interactiveCount": 15,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1728,
+          "interactiveCount": 59,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 34,
+                "right": 151,
+                "top": 11385,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 34,
+                "right": 143,
+                "top": 11753,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12101,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12449,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 0,
+                "right": 63,
+                "top": 15856,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 360,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 70,
+                "right": 129,
+                "top": 15856,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 360,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 15913,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -2881,8 +3525,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -2896,29 +3540,351 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2418,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2038,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__375x812.png",
           "screenshotOk": true,
-          "scrollWidth": 375,
-          "overflow": false,
-          "wide": [],
-          "clipped": [],
+          "scrollWidth": 488,
+          "overflow": true,
+          "wide": [
+            {
+              "tag": "div",
+              "cls": "reveal card card--map",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3185,
+                "width": 470,
+                "height": 314
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3200,
+                "width": 440,
+                "height": 24
+              }
+            },
+            {
+              "tag": "span",
+              "cls": "badge badge--quiet",
+              "text": "cross-section",
+              "rect": {
+                "left": 380,
+                "right": 473,
+                "top": 3200,
+                "width": 93,
+                "height": 24
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3236,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3236,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "skeleton skeleton--map",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3264,
+                "width": 440,
+                "height": 220
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "reveal card card--rank",
+              "text": "Ranking Same indicator, same year All continents Africa Amer",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3511,
+                "width": 470,
+                "height": 747
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Ranking Same indicator, same year",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3526,
+                "width": 440,
+                "height": 43
+              }
+            }
+          ],
+          "clipped": [
+            {
+              "tag": "button",
+              "cls": "seg__button",
+              "text": "Highest",
+              "rect": {
+                "left": 327,
+                "right": 400,
+                "top": 3585,
+                "width": 73,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "1 Singapore 28",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3643,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "2 Qatar 24.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3691,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "3 UAE 23.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3739,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "4 Kuwait 22.2",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3787,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "5 Brunei 21.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3835,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "6 Malta 21",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3883,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "7 Belgium 18.1",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3931,
+                "width": 440,
+                "height": 44
+              }
+            }
+          ],
           "overlaps": [],
-          "interactiveCount": 15,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1736,
+          "interactiveCount": 59,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 34,
+                "right": 151,
+                "top": 11360,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 307,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 34,
+                "right": 143,
+                "top": 11738,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 307,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12096,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 307,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12454,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 307,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 0,
+                "right": 63,
+                "top": 15819,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 375,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 70,
+                "right": 129,
+                "top": 15819,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 375,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 15876,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -2927,8 +3893,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -2942,29 +3908,351 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2395,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2040,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__390x844.png",
           "screenshotOk": true,
-          "scrollWidth": 390,
-          "overflow": false,
-          "wide": [],
-          "clipped": [],
+          "scrollWidth": 488,
+          "overflow": true,
+          "wide": [
+            {
+              "tag": "div",
+              "cls": "reveal card card--map",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3081,
+                "width": 470,
+                "height": 314
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3096,
+                "width": 440,
+                "height": 24
+              }
+            },
+            {
+              "tag": "span",
+              "cls": "badge badge--quiet",
+              "text": "cross-section",
+              "rect": {
+                "left": 380,
+                "right": 473,
+                "top": 3096,
+                "width": 93,
+                "height": 24
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3132,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3132,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "skeleton skeleton--map",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3160,
+                "width": 440,
+                "height": 220
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "reveal card card--rank",
+              "text": "Ranking Same indicator, same year All continents Africa Amer",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3407,
+                "width": 470,
+                "height": 747
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Ranking Same indicator, same year",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3422,
+                "width": 440,
+                "height": 43
+              }
+            }
+          ],
+          "clipped": [
+            {
+              "tag": "button",
+              "cls": "seg__button",
+              "text": "Highest",
+              "rect": {
+                "left": 327,
+                "right": 400,
+                "top": 3481,
+                "width": 73,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "1 Singapore 28",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3539,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "2 Qatar 24.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3587,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "3 UAE 23.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3635,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "4 Kuwait 22.2",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3683,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "5 Brunei 21.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3731,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "6 Malta 21",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3779,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "7 Belgium 18.1",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3827,
+                "width": 440,
+                "height": 44
+              }
+            }
+          ],
           "overlaps": [],
-          "interactiveCount": 15,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1671,
+          "interactiveCount": 59,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 34,
+                "right": 151,
+                "top": 11178,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 322,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 34,
+                "right": 143,
+                "top": 11546,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 322,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 11914,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 322,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12282,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 322,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 0,
+                "right": 63,
+                "top": 15504,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 390,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 70,
+                "right": 129,
+                "top": 15504,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 390,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 15562,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -2973,8 +4261,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -2988,29 +4276,351 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2519,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2057,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__430x932.png",
           "screenshotOk": true,
-          "scrollWidth": 430,
-          "overflow": false,
-          "wide": [],
-          "clipped": [],
+          "scrollWidth": 488,
+          "overflow": true,
+          "wide": [
+            {
+              "tag": "div",
+              "cls": "reveal card card--map",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 2930,
+                "width": 470,
+                "height": 314
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Global comparison cross-section",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 2945,
+                "width": 440,
+                "height": 24
+              }
+            },
+            {
+              "tag": "span",
+              "cls": "badge badge--quiet",
+              "text": "cross-section",
+              "rect": {
+                "left": 380,
+                "right": 473,
+                "top": 2945,
+                "width": 93,
+                "height": 24
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 2981,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 2981,
+                "width": 440,
+                "height": 248
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "skeleton skeleton--map",
+              "text": "",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3009,
+                "width": 440,
+                "height": 220
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "reveal card card--rank",
+              "text": "Ranking Same indicator, same year All continents Africa Amer",
+              "rect": {
+                "left": 18,
+                "right": 488,
+                "top": 3256,
+                "width": 470,
+                "height": 747
+              }
+            },
+            {
+              "tag": "div",
+              "cls": "card__head",
+              "text": "Ranking Same indicator, same year",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3271,
+                "width": 440,
+                "height": 43
+              }
+            }
+          ],
+          "clipped": [
+            {
+              "tag": "button",
+              "cls": "seg__button",
+              "text": "Lowest",
+              "rect": {
+                "left": 400,
+                "right": 469,
+                "top": 3330,
+                "width": 69,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "1 Singapore 28",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3388,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "2 Qatar 24.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3436,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "3 UAE 23.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3484,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "4 Kuwait 22.2",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3532,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "5 Brunei 21.5",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3580,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "6 Malta 21",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3628,
+                "width": 440,
+                "height": 44
+              }
+            },
+            {
+              "tag": "button",
+              "cls": "rank-row",
+              "text": "7 Belgium 18.1",
+              "rect": {
+                "left": 33,
+                "right": 473,
+                "top": 3676,
+                "width": 440,
+                "height": 44
+              }
+            }
+          ],
           "overlaps": [],
-          "interactiveCount": 15,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1581,
+          "interactiveCount": 59,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 34,
+                "right": 151,
+                "top": 10968,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 362,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 34,
+                "right": 143,
+                "top": 11363,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 362,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 11757,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 362,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 12152,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 362,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 0,
+                "right": 63,
+                "top": 15091,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 430,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 70,
+                "right": 129,
+                "top": 15091,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 430,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 15148,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3019,8 +4629,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -3034,8 +4644,8 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2680,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2175,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__600x960.png",
           "screenshotOk": true,
           "scrollWidth": 600,
@@ -3043,20 +4653,148 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 16,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1495,
+          "interactiveCount": 60,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 34,
+                "right": 151,
+                "top": 10543,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 244,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 322,
+                "right": 431,
+                "top": 10543,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 244,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 34,
+                "right": 108,
+                "top": 10879,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 244,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 322,
+                "right": 396,
+                "top": 10879,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 244,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 0,
+                "right": 63,
+                "top": 13257,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 600,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 70,
+                "right": 129,
+                "top": 13257,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 600,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 13314,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3065,8 +4803,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -3080,8 +4818,8 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2579,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2807,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__768x1024.png",
           "screenshotOk": true,
           "scrollWidth": 768,
@@ -3089,20 +4827,148 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 16,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1222,
+          "interactiveCount": 60,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 40,
+                "right": 157,
+                "top": 8903,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 321,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 407,
+                "right": 516,
+                "top": 8903,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 321,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 40,
+                "right": 114,
+                "top": 9272,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 321,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 407,
+                "right": 481,
+                "top": 9272,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 321,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 393,
+                "right": 456,
+                "top": 11262,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 375,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 463,
+                "right": 522,
+                "top": 11262,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 375,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 11339,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3111,8 +4977,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -3126,8 +4992,8 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2764,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2359,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1024x768.png",
           "screenshotOk": true,
           "scrollWidth": 1024,
@@ -3135,20 +5001,148 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 16,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1100,
+          "interactiveCount": 65,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 498,
+                "right": 615,
+                "top": 6954,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 212,
+                "height": 20
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 760,
+                "right": 869,
+                "top": 6957,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 212,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 498,
+                "right": 572,
+                "top": 7278,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 212,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 760,
+                "right": 834,
+                "top": 7278,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 212,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 521,
+                "right": 584,
+                "top": 9283,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 503,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 591,
+                "right": 650,
+                "top": 9283,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 503,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 9360,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3157,8 +5151,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -3172,8 +5166,8 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2955,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2293,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1280x800.png",
           "screenshotOk": true,
           "scrollWidth": 1280,
@@ -3181,20 +5175,148 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 23,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1029,
+          "interactiveCount": 72,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 615,
+                "right": 732,
+                "top": 6922,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 281,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 947,
+                "right": 1056,
+                "top": 6922,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 281,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 615,
+                "right": 689,
+                "top": 7289,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 281,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 947,
+                "right": 1021,
+                "top": 7286,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 281,
+                "height": 20
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 974,
+                "right": 1037,
+                "top": 9035,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 307,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 1044,
+                "right": 1103,
+                "top": 9035,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 307,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 9190,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3203,8 +5325,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -3218,8 +5340,8 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3188,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2299,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1366x768.png",
           "screenshotOk": true,
           "scrollWidth": 1366,
@@ -3227,20 +5349,148 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 23,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1029,
+          "interactiveCount": 72,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 657,
+                "right": 774,
+                "top": 6902,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 20
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 999,
+                "right": 1108,
+                "top": 6906,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 657,
+                "right": 731,
+                "top": 7260,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 999,
+                "right": 1073,
+                "top": 7260,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 292,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 1038,
+                "right": 1101,
+                "top": 8958,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 328,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 1108,
+                "right": 1167,
+                "top": 8958,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 328,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 9093,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3249,8 +5499,8 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         },
@@ -3264,8 +5514,8 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 3472,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2858,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1440x900.png",
           "screenshotOk": true,
           "scrollWidth": 1440,
@@ -3273,20 +5523,148 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 23,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1029,
+          "interactiveCount": 72,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 695,
+                "right": 812,
+                "top": 6906,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 286,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 1030,
+                "right": 1139,
+                "top": 6906,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 286,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 695,
+                "right": 769,
+                "top": 7275,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 286,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 1030,
+                "right": 1104,
+                "top": 7272,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 286,
+                "height": 20
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 1094,
+                "right": 1157,
+                "top": 9001,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 347,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 1164,
+                "right": 1223,
+                "top": 9001,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 347,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 9137,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3295,10 +5673,10 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": {
-              "animationsDefault": 12,
+              "animationsDefault": 11,
               "animationsReduced": 4,
               "respected": true
             }
@@ -3314,8 +5692,8 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2711,
-          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/",
+          "durationMs": 2536,
+          "measuredUrl": "https://ecovision-soumyadeep.vercel.app/?country=India&indicator=co2_pcap_cons&start=1998&end=2018&compare=India%2CChina&compare_indicator=co2_pcap_cons",
           "screenshot": "ecovision/ecovision__1920x1080.png",
           "screenshotOk": true,
           "scrollWidth": 1920,
@@ -3323,20 +5701,148 @@
           "wide": [],
           "clipped": [],
           "overlaps": [],
-          "interactiveCount": 23,
-          "smallTargetCount": 0,
-          "smallTargets": [],
-          "documentHeight": 1080,
+          "interactiveCount": 72,
+          "smallTargetCount": 6,
+          "smallTargets": [
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Shipon Karmakar · CC0",
+              "rect": {
+                "left": 929,
+                "right": 1046,
+                "top": 6945,
+                "width": 117,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 324,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Bernard Spragg · CC0",
+              "rect": {
+                "left": 1302,
+                "right": 1411,
+                "top": 6945,
+                "width": 109,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 324,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 929,
+                "right": 1003,
+                "top": 7320,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 324,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Rawpixel · CC0",
+              "rect": {
+                "left": 1302,
+                "right": 1376,
+                "top": 7320,
+                "width": 74,
+                "height": 14
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 324,
+                "height": 17
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "Repository",
+              "rect": {
+                "left": 1454,
+                "right": 1517,
+                "top": 8965,
+                "width": 63,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 467,
+                "height": 19
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "API health",
+              "rect": {
+                "left": 1524,
+                "right": 1583,
+                "top": 8965,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 467,
+                "height": 19
+              }
+            }
+          ],
+          "documentHeight": 9061,
           "h1": [
             "Two decades of environmental signal, read country by country."
           ],
           "title": "EcoVision — environmental intelligence for 219 countries",
-          "consoleErrors": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 502 ()"
+          ],
           "pageErrors": [],
           "failedRequests": [],
-          "badResponses": [],
+          "badResponses": [
+            {
+              "url": "https://ecovision-api-kur0.onrender.com/api/live/air-quality?country=India",
+              "status": 502
+            }
+          ],
           "images": {
-            "count": 1,
+            "count": 6,
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
@@ -3345,19 +5851,31 @@
             "bytes": 30544
           },
           "animations": {
-            "running": 12,
-            "animatedElements": 34,
+            "running": 11,
+            "animatedElements": 89,
             "reducedMotion": null
           }
         }
       ],
       "links": {
         "ok": true,
-        "discovered": 0,
-        "checked": 0,
-        "dead": 0,
-        "deadLinks": [],
-        "links": []
+        "discovered": 1,
+        "checked": 1,
+        "dead": 1,
+        "deadLinks": [
+          {
+            "url": "https://ecovision-soumyadeep.vercel.app/api/health",
+            "status": 404,
+            "ok": false
+          }
+        ],
+        "links": [
+          {
+            "url": "https://ecovision-soumyadeep.vercel.app/api/health",
+            "status": 404,
+            "ok": false
+          }
+        ]
       },
       "lighthouse": [
         {
@@ -3466,7 +5984,7 @@
               "id": "largest-contentful-paint",
               "score": 0.93,
               "display": "2.3 s",
-              "numericValue": 2292.5395,
+              "numericValue": 2283.9815000000003,
               "title": "Largest Contentful Paint"
             },
             {
@@ -3478,23 +5996,23 @@
             },
             {
               "id": "total-blocking-time",
-              "score": 0.99,
-              "display": "80 ms",
-              "numericValue": 75.5,
+              "score": 1,
+              "display": "50 ms",
+              "numericValue": 46.246999999999844,
               "title": "Total Blocking Time"
             },
             {
               "id": "first-contentful-paint",
               "score": 0.89,
               "display": "1.8 s",
-              "numericValue": 1837.9044999999999,
+              "numericValue": 1829.4634999999998,
               "title": "First Contentful Paint"
             },
             {
               "id": "speed-index",
               "score": 1,
               "display": "1.8 s",
-              "numericValue": 1837.9044999999999,
+              "numericValue": 1829.4634999999998,
               "title": "Speed Index"
             }
           ],
@@ -3530,7 +6048,7 @@
           ],
           "a11yFailures": [],
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/ecovision/lighthouse__mobile.json",
-          "durationMs": 10840,
+          "durationMs": 11474,
           "lighthouseVersion": "12.8.2"
         }
       ],
@@ -3553,21 +6071,14 @@
           "total": 8
         },
         "commit": {
-          "status": "mismatch",
+          "status": "match",
           "docsOnly": false,
-          "unreleasedFiles": [
-            "ROADMAP.md",
-            "SECURITY_REVIEW.md",
-            "docs/qa/ecovision-1366x768.png",
-            "docs/qa/ecovision-390x844.png",
-            "docs/qa/ecovision-workflow-desktop.png",
-            "docs/qa/map-zoom-live.png"
-          ],
-          "unreleasedCount": 9,
-          "deployedSha": "5ade3be",
+          "unreleasedFiles": [],
+          "unreleasedCount": 0,
+          "deployedSha": "3433e01",
           "repoSha": "3433e01",
-          "deployedAt": "2026-12-14T05:32:31.393Z",
-          "reason": "deployed build is behind main"
+          "deployedAt": "2026-12-14T11:02:09.421Z",
+          "reason": "deployed commit is the latest commit on main"
         },
         "security": {
           "ok": true,
@@ -3625,22 +6136,22 @@
         "functionality": {
           "value": "3/3 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (80 ms); api health: 200 (13109 ms); api meta: 200 (1363 ms)"
+          "evidence": "frontend: 200 (43 ms); api health: 200 (95 ms); api meta: 200 (88 ms)"
         },
         "responsive": {
-          "value": "12/12 viewports clean",
-          "ok": true,
-          "evidence": "no overflow, clipped controls, overlaps or console errors at any configured viewport"
+          "value": "0/12 viewports clean",
+          "ok": false,
+          "evidence": "320x568: overflow 488px, 8 clipped control(s), 1 console error(s); 360x800: overflow 488px, 8 clipped control(s), 1 console error(s); 375x812: overflow 488px, 8 clipped control(s), 1 console error(s); 390x844: overflow 488px, 8 clipped control(s), 1 console error(s); 430x932: overflow 488px, 8 clipped control(s), 1 console error(s); 600x960: 1 console error(s); 768x1024: 1 console error(s); 1024x768: 1 console error(s); 1280x800: 1 console error(s); 1366x768: 1 console error(s); 1440x900: 1 console error(s); 1920x1080: 1 console error(s)"
         },
         "images": {
-          "value": "1 images, 0 oversized",
+          "value": "6 images, 0 oversized",
           "ok": true,
           "evidence": "formats: image/webp; oversized = natural width more than 2.2x displayed width"
         },
         "animations": {
-          "value": "34 animated elements, reduced-motion respected",
+          "value": "89 animated elements, reduced-motion respected",
           "ok": true,
-          "evidence": "running animations at 1440x900: 12 default, 4 with prefers-reduced-motion: reduce"
+          "evidence": "running animations at 1440x900: 11 default, 4 with prefers-reduced-motion: reduce"
         },
         "backend": {
           "value": "2/2 API checks pass",
@@ -3663,9 +6174,9 @@
           "evidence": "failing audits (mobile): none"
         },
         "production": {
-          "value": "verified",
-          "ok": true,
-          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 0 · API: 2/2 · internal links: 0/0 dead"
+          "value": "failed",
+          "ok": false,
+          "evidence": "frontend at 1440x900: HTTP 200 · console errors: 1 · API: 2/2 · internal links: 1/1 dead"
         }
       }
     },
@@ -4577,18 +7088,18 @@
           "label": "frontend",
           "url": "https://staysense-soumyadeep.vercel.app",
           "status": 200,
-          "latencyMs": 71,
+          "latencyMs": 96,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T10:53:55.344Z",
+          "at": "2026-12-14T11:03:30.155Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:55.344Z",
+              "at": "2026-12-14T11:03:30.155Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 71,
+              "latencyMs": 96,
               "error": null
             }
           ],
@@ -4601,7 +7112,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/staysense-ai",
-      "durationMs": 24395,
+      "durationMs": 23528,
       "viewports": [
         {
           "viewport": {
@@ -4613,7 +7124,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1821,
+          "durationMs": 1718,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__320x568.png",
           "screenshotOk": true,
@@ -4623,47 +7134,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 9,
+          "smallTargetCount": 6,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1471,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1780,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 2108,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -4671,11 +7143,18 @@
               "rect": {
                 "left": 32,
                 "right": 181,
-                "top": 2438,
+                "top": 2415,
                 "width": 149,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 272,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4684,11 +7163,18 @@
               "rect": {
                 "left": 193,
                 "right": 252,
-                "top": 2438,
+                "top": 2415,
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 272,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4697,11 +7183,18 @@
               "rect": {
                 "left": 32,
                 "right": 156,
-                "top": 2479,
+                "top": 2456,
                 "width": 124,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 272,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4710,11 +7203,18 @@
               "rect": {
                 "left": 168,
                 "right": 227,
-                "top": 2479,
+                "top": 2456,
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 272,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4723,14 +7223,41 @@
               "rect": {
                 "left": 32,
                 "right": 182,
-                "top": 2521,
+                "top": 2498,
                 "width": 150,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 272,
+                "height": 41
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 194,
+                "right": 253,
+                "top": 2498,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 272,
+                "height": 41
+              }
             }
           ],
-          "documentHeight": 2448,
+          "documentHeight": 2425,
           "h1": [
             "Find your\nkind of stay."
           ],
@@ -4744,8 +7271,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/svg+xml",
-              "image/webp"
+              "image/webp",
+              "image/svg+xml"
             ],
             "bytes": 100336
           },
@@ -4765,7 +7292,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1858,
+          "durationMs": 1710,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__360x800.png",
           "screenshotOk": true,
@@ -4775,47 +7302,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 9,
+          "smallTargetCount": 6,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1378,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1709,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 2041,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -4827,7 +7315,14 @@
                 "width": 149,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 312,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4840,7 +7335,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 312,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4853,7 +7355,14 @@
                 "width": 124,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 312,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4866,7 +7375,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 312,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4879,7 +7395,34 @@
                 "width": 150,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 312,
+                "height": 41
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 194,
+                "right": 253,
+                "top": 2433,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 312,
+                "height": 41
+              }
             }
           ],
           "documentHeight": 2360,
@@ -4917,7 +7460,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1876,
+          "durationMs": 1732,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__375x812.png",
           "screenshotOk": true,
@@ -4927,47 +7470,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 9,
+          "smallTargetCount": 6,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1409,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1749,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 2089,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -4979,7 +7483,14 @@
                 "width": 149,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 327,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -4992,7 +7503,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 327,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5005,7 +7523,14 @@
                 "width": 124,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 327,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5018,7 +7543,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 327,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5031,7 +7563,34 @@
                 "width": 150,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 327,
+                "height": 41
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 194,
+                "right": 253,
+                "top": 2480,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 327,
+                "height": 41
+              }
             }
           ],
           "documentHeight": 2408,
@@ -5069,7 +7628,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1781,
+          "durationMs": 1738,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__390x844.png",
           "screenshotOk": true,
@@ -5079,47 +7638,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 9,
+          "smallTargetCount": 6,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1427,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1775,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 2124,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -5131,7 +7651,14 @@
                 "width": 149,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 342,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5144,7 +7671,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 342,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5157,7 +7691,14 @@
                 "width": 124,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 342,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5170,7 +7711,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 342,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5183,7 +7731,34 @@
                 "width": 150,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 342,
+                "height": 41
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 194,
+                "right": 253,
+                "top": 2516,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 342,
+                "height": 41
+              }
             }
           ],
           "documentHeight": 2443,
@@ -5221,7 +7796,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1811,
+          "durationMs": 1763,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__430x932.png",
           "screenshotOk": true,
@@ -5231,47 +7806,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 9,
+          "smallTargetCount": 6,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1476,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1847,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 2218,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -5283,7 +7819,14 @@
                 "width": 149,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 382,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5296,7 +7839,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 382,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5309,7 +7859,14 @@
                 "width": 124,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 382,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5322,7 +7879,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 382,
+                "height": 41
+              }
             },
             {
               "tag": "a",
@@ -5335,7 +7899,34 @@
                 "width": 150,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 382,
+                "height": 41
+              }
+            },
+            {
+              "tag": "a",
+              "cls": "",
+              "text": "",
+              "rect": {
+                "left": 194,
+                "right": 253,
+                "top": 2610,
+                "width": 59,
+                "height": 15
+              },
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 382,
+                "height": 41
+              }
             }
           ],
           "documentHeight": 2537,
@@ -5352,8 +7943,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/webp",
-              "image/svg+xml"
+              "image/svg+xml",
+              "image/webp"
             ],
             "bytes": 100336
           },
@@ -5373,7 +7964,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1868,
+          "durationMs": 1822,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__600x960.png",
           "screenshotOk": true,
@@ -5383,47 +7974,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 19,
-          "smallTargetCount": 6,
+          "smallTargetCount": 3,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1545,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 1993,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 33,
-                "right": 45,
-                "top": 2441,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -5435,7 +7987,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 145
+              }
             },
             {
               "tag": "a",
@@ -5448,7 +8007,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             },
             {
               "tag": "a",
@@ -5461,7 +8027,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             }
           ],
           "documentHeight": 2683,
@@ -5499,7 +8072,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1878,
+          "durationMs": 1765,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__768x1024.png",
           "screenshotOk": true,
@@ -5509,47 +8082,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 6,
+          "smallTargetCount": 3,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 43,
-                "right": 55,
-                "top": 1449,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 286,
-                "right": 298,
-                "top": 1449,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 530,
-                "right": 542,
-                "top": 1449,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -5561,7 +8095,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 145
+              }
             },
             {
               "tag": "a",
@@ -5574,7 +8115,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             },
             {
               "tag": "a",
@@ -5587,7 +8135,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             }
           ],
           "documentHeight": 1692,
@@ -5625,7 +8180,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1805,
+          "durationMs": 1778,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1024x768.png",
           "screenshotOk": true,
@@ -5635,47 +8190,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 6,
+          "smallTargetCount": 3,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 43,
-                "right": 55,
-                "top": 1063,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 373,
-                "right": 385,
-                "top": 1063,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 702,
-                "right": 714,
-                "top": 1063,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -5687,7 +8203,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 145
+              }
             },
             {
               "tag": "a",
@@ -5700,7 +8223,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             },
             {
               "tag": "a",
@@ -5713,7 +8243,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             }
           ],
           "documentHeight": 1284,
@@ -5751,7 +8288,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1773,
+          "durationMs": 1770,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1280x800.png",
           "screenshotOk": true,
@@ -5761,47 +8298,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 6,
+          "smallTargetCount": 3,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 43,
-                "right": 55,
-                "top": 1167,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 459,
-                "right": 471,
-                "top": 1167,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 875,
-                "right": 887,
-                "top": 1167,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -5813,7 +8311,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 145
+              }
             },
             {
               "tag": "a",
@@ -5826,7 +8331,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             },
             {
               "tag": "a",
@@ -5839,7 +8351,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             }
           ],
           "documentHeight": 1388,
@@ -5856,8 +8375,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/svg+xml",
-              "image/webp"
+              "image/webp",
+              "image/svg+xml"
             ],
             "bytes": 220290
           },
@@ -5877,7 +8396,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1811,
+          "durationMs": 1814,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1366x768.png",
           "screenshotOk": true,
@@ -5887,47 +8406,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 6,
+          "smallTargetCount": 3,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 76,
-                "right": 88,
-                "top": 1182,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 499,
-                "right": 511,
-                "top": 1182,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 921,
-                "right": 933,
-                "top": 1182,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -5939,7 +8419,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 145
+              }
             },
             {
               "tag": "a",
@@ -5952,7 +8439,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             },
             {
               "tag": "a",
@@ -5965,7 +8459,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             }
           ],
           "documentHeight": 1404,
@@ -5982,8 +8483,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/svg+xml",
-              "image/webp"
+              "image/webp",
+              "image/svg+xml"
             ],
             "bytes": 220290
           },
@@ -6003,7 +8504,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2206,
+          "durationMs": 2197,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1440x900.png",
           "screenshotOk": true,
@@ -6013,47 +8514,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 6,
+          "smallTargetCount": 3,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 113,
-                "right": 125,
-                "top": 1193,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 536,
-                "right": 548,
-                "top": 1193,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 958,
-                "right": 970,
-                "top": 1193,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -6065,7 +8527,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 145
+              }
             },
             {
               "tag": "a",
@@ -6078,7 +8547,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             },
             {
               "tag": "a",
@@ -6091,7 +8567,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             }
           ],
           "documentHeight": 1414,
@@ -6133,7 +8616,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1842,
+          "durationMs": 1888,
           "measuredUrl": "https://staysense-soumyadeep.vercel.app/",
           "screenshot": "staysense-ai/staysense-ai__1920x1080.png",
           "screenshotOk": true,
@@ -6143,47 +8626,8 @@
           "clipped": [],
           "overlaps": [],
           "interactiveCount": 21,
-          "smallTargetCount": 6,
+          "smallTargetCount": 3,
           "smallTargets": [
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Bangkok",
-              "rect": {
-                "left": 353,
-                "right": 365,
-                "top": 1207,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Kyoto",
-              "rect": {
-                "left": 776,
-                "right": 788,
-                "top": 1207,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
-            {
-              "tag": "button",
-              "cls": "stretched",
-              "text": "Explore Singapore",
-              "rect": {
-                "left": 1198,
-                "right": 1210,
-                "top": 1207,
-                "width": 12,
-                "height": 2
-              },
-              "inlineText": false
-            },
             {
               "tag": "a",
               "cls": "",
@@ -6195,7 +8639,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 145
+              }
             },
             {
               "tag": "a",
@@ -6208,7 +8659,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             },
             {
               "tag": "a",
@@ -6221,7 +8679,14 @@
                 "width": 59,
                 "height": 15
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 83,
+                "height": 124
+              }
             }
           ],
           "documentHeight": 1429,
@@ -6238,8 +8703,8 @@
             "oversized": 0,
             "oversizedSample": [],
             "formats": [
-              "image/webp",
-              "image/svg+xml"
+              "image/svg+xml",
+              "image/webp"
             ],
             "bytes": 220290
           },
@@ -6509,7 +8974,7 @@
         "functionality": {
           "value": "1/1 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (71 ms)"
+          "evidence": "frontend: 200 (96 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -6519,7 +8984,7 @@
         "images": {
           "value": "5 images, 0 oversized",
           "ok": true,
-          "evidence": "formats: image/svg+xml, image/webp; oversized = natural width more than 2.2x displayed width"
+          "evidence": "formats: image/webp, image/svg+xml; oversized = natural width more than 2.2x displayed width"
         },
         "animations": {
           "value": "8 animated elements, reduced-motion respected",
@@ -6564,18 +9029,18 @@
           "label": "frontend",
           "url": "https://rag-evidence.vercel.app",
           "status": 200,
-          "latencyMs": 75,
+          "latencyMs": 61,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\" /> <meta name=\"viewport\" content=\"width=device-w",
-          "at": "2026-12-14T10:53:56.164Z",
+          "at": "2026-12-14T11:04:16.618Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:56.164Z",
+              "at": "2026-12-14T11:04:16.618Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 75,
+              "latencyMs": 61,
               "error": null
             }
           ],
@@ -6590,18 +9055,18 @@
           "label": "api health",
           "url": "https://rag-evidence-api.onrender.com/health",
           "status": 200,
-          "latencyMs": 37736,
+          "latencyMs": 1750,
           "ok": true,
           "expectJsonKey": null,
           "jsonKeyFound": null,
           "bodySnippet": null,
-          "at": "2026-12-14T10:53:56.239Z",
+          "at": "2026-12-14T11:04:16.682Z",
           "attempts": [
             {
-              "at": "2026-12-14T10:53:56.239Z",
+              "at": "2026-12-14T11:04:16.682Z",
               "status": 200,
               "ok": true,
-              "latencyMs": 37736,
+              "latencyMs": 1750,
               "error": null
             }
           ],
@@ -6614,7 +9079,7 @@
         }
       ],
       "shotsDir": "reports/2026-12-13T19-05-00/shots/rag-evidence",
-      "durationMs": 62913,
+      "durationMs": 27672,
       "viewports": [
         {
           "viewport": {
@@ -6626,7 +9091,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1965,
+          "durationMs": 2237,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__320x568.png",
           "screenshotOk": true,
@@ -6649,7 +9114,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 250,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -6662,7 +9134,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 250,
+                "height": 220
+              }
             },
             {
               "tag": "input",
@@ -6675,7 +9154,14 @@
                 "width": 250,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 250,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -6688,7 +9174,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 250,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 4929,
@@ -6723,7 +9216,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1991,
+          "durationMs": 1775,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__360x800.png",
           "screenshotOk": true,
@@ -6746,7 +9239,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 290,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -6759,7 +9259,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 290,
+                "height": 220
+              }
             },
             {
               "tag": "input",
@@ -6772,7 +9279,14 @@
                 "width": 290,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 290,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -6785,7 +9299,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 186,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 4638,
@@ -6820,7 +9341,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1775,
+          "durationMs": 1739,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__375x812.png",
           "screenshotOk": true,
@@ -6843,7 +9364,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 305,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -6856,7 +9384,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 305,
+                "height": 220
+              }
             },
             {
               "tag": "input",
@@ -6869,7 +9404,14 @@
                 "width": 305,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 305,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -6882,7 +9424,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 201,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 4602,
@@ -6917,7 +9466,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1856,
+          "durationMs": 1783,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__390x844.png",
           "screenshotOk": true,
@@ -6940,7 +9489,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 320,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -6953,7 +9509,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 320,
+                "height": 220
+              }
             },
             {
               "tag": "input",
@@ -6966,7 +9529,14 @@
                 "width": 320,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 320,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -6979,7 +9549,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 216,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 4521,
@@ -7014,7 +9591,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1793,
+          "durationMs": 2077,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__430x932.png",
           "screenshotOk": true,
@@ -7037,7 +9614,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 360,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7050,7 +9634,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 360,
+                "height": 220
+              }
             },
             {
               "tag": "input",
@@ -7063,7 +9654,14 @@
                 "width": 360,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 360,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7076,7 +9674,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 256,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 4341,
@@ -7111,7 +9716,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1873,
+          "durationMs": 1887,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__600x960.png",
           "screenshotOk": true,
@@ -7134,7 +9739,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 530,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7147,7 +9759,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 530,
+                "height": 220
+              }
             },
             {
               "tag": "input",
@@ -7160,7 +9779,14 @@
                 "width": 530,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 530,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7173,7 +9799,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 426,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 3646,
@@ -7208,7 +9841,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1832,
+          "durationMs": 1895,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__768x1024.png",
           "screenshotOk": true,
@@ -7231,7 +9864,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 678,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7244,7 +9884,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 469,
+                "height": 23
+              }
             },
             {
               "tag": "input",
@@ -7257,7 +9904,14 @@
                 "width": 678,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 678,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7270,7 +9924,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 219,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 2971,
@@ -7305,7 +9966,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1834,
+          "durationMs": 2105,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1024x768.png",
           "screenshotOk": true,
@@ -7328,7 +9989,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 934,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7341,7 +10009,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 725,
+                "height": 23
+              }
             },
             {
               "tag": "input",
@@ -7354,7 +10029,14 @@
                 "width": 934,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 934,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7367,7 +10049,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 270,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 2731,
@@ -7402,7 +10091,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1941,
+          "durationMs": 2160,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1280x800.png",
           "screenshotOk": true,
@@ -7425,7 +10114,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7438,7 +10134,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 781,
+                "height": 23
+              }
             },
             {
               "tag": "input",
@@ -7451,7 +10154,14 @@
                 "width": 990,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7464,7 +10174,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 289,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 2691,
@@ -7499,7 +10216,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1828,
+          "durationMs": 1820,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1366x768.png",
           "screenshotOk": true,
@@ -7522,7 +10239,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7535,7 +10259,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 781,
+                "height": 23
+              }
             },
             {
               "tag": "input",
@@ -7548,7 +10279,14 @@
                 "width": 990,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7561,7 +10299,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 289,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 2691,
@@ -7596,7 +10341,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 2464,
+          "durationMs": 2317,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1440x900.png",
           "screenshotOk": true,
@@ -7619,7 +10364,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7632,7 +10384,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 781,
+                "height": 23
+              }
             },
             {
               "tag": "input",
@@ -7645,7 +10404,14 @@
                 "width": 990,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7658,7 +10424,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 289,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 2691,
@@ -7697,7 +10470,7 @@
           "status": 200,
           "navigationError": null,
           "probeError": null,
-          "durationMs": 1846,
+          "durationMs": 2073,
           "measuredUrl": "https://rag-evidence.vercel.app/",
           "screenshot": "rag-evidence/rag-evidence__1920x1080.png",
           "screenshotOk": true,
@@ -7720,7 +10493,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 19
+              }
             },
             {
               "tag": "input",
@@ -7733,7 +10513,14 @@
                 "width": 185,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 781,
+                "height": 23
+              }
             },
             {
               "tag": "input",
@@ -7746,7 +10533,14 @@
                 "width": 990,
                 "height": 21
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 990,
+                "height": 42
+              }
             },
             {
               "tag": "input",
@@ -7759,7 +10553,14 @@
                 "width": 13,
                 "height": 13
               },
-              "inlineText": false
+              "inlineText": false,
+              "positioned": false,
+              "overlayPseudo": false,
+              "overlayCoversParent": false,
+              "parentSize": {
+                "width": 289,
+                "height": 40
+              }
             }
           ],
           "documentHeight": 2691,
@@ -7798,7 +10599,7 @@
           "variant": "mobile",
           "ok": true,
           "scores": {
-            "performance": 84,
+            "performance": 87,
             "accessibility": 94,
             "best-practices": 96,
             "seo": 100
@@ -7806,9 +10607,9 @@
           "metrics": [
             {
               "id": "largest-contentful-paint",
-              "score": 0.72,
-              "display": "3.2 s",
-              "numericValue": 3196.1085,
+              "score": 0.79,
+              "display": "2.9 s",
+              "numericValue": 2948.223,
               "title": "Largest Contentful Paint"
             },
             {
@@ -7821,22 +10622,22 @@
             {
               "id": "total-blocking-time",
               "score": 1,
-              "display": "10 ms",
-              "numericValue": 10.5,
+              "display": "0 ms",
+              "numericValue": 0,
               "title": "Total Blocking Time"
             },
             {
               "id": "first-contentful-paint",
-              "score": 0.43,
-              "display": "3.2 s",
-              "numericValue": 3196.1085,
+              "score": 0.51,
+              "display": "2.9 s",
+              "numericValue": 2948.223,
               "title": "First Contentful Paint"
             },
             {
               "id": "speed-index",
-              "score": 0.92,
-              "display": "3.2 s",
-              "numericValue": 3196.1085,
+              "score": 0.94,
+              "display": "2.9 s",
+              "numericValue": 2948.223,
               "title": "Speed Index"
             }
           ],
@@ -7883,7 +10684,7 @@
             }
           ],
           "reportPath": "reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json",
-          "durationMs": 11151,
+          "durationMs": 10543,
           "lighthouseVersion": "12.8.2"
         }
       ],
@@ -7906,19 +10707,14 @@
           "total": 8
         },
         "commit": {
-          "status": "mismatch",
+          "status": "match",
           "docsOnly": false,
-          "unreleasedFiles": [
-            "app/main.py",
-            "frontend/src/App.jsx",
-            "tests/test_api.py",
-            "tests/test_corpus_lifecycle.py"
-          ],
-          "unreleasedCount": 4,
-          "deployedSha": "9f21903",
+          "unreleasedFiles": [],
+          "unreleasedCount": 0,
+          "deployedSha": "fc961a8",
           "repoSha": "fc961a8",
-          "deployedAt": "2026-12-14T04:36:59.425Z",
-          "reason": "deployed build is behind main"
+          "deployedAt": "2026-12-14T11:02:11.785Z",
+          "reason": "deployed commit is the latest commit on main"
         },
         "security": {
           "ok": true,
@@ -7979,7 +10775,7 @@
         "functionality": {
           "value": "2/2 checks pass",
           "ok": true,
-          "evidence": "frontend: 200 (75 ms); api health: 200 (37736 ms)"
+          "evidence": "frontend: 200 (61 ms); api health: 200 (1750 ms)"
         },
         "responsive": {
           "value": "12/12 viewports clean",
@@ -8007,7 +10803,7 @@
           "evidence": "this harness runs from outside the repository and cannot see a project's test suite"
         },
         "performance": {
-          "value": "mobile 84 · desktop –",
+          "value": "mobile 87 · desktop –",
           "ok": null,
           "evidence": "Lighthouse 12.8.2; mobile report reports/2026-12-13T19-05-00/lighthouse/rag-evidence/lighthouse__mobile.json, desktop report –"
         },

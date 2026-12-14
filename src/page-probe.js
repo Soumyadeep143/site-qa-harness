@@ -93,14 +93,38 @@ export const probe = () => {
       const r = el.getBoundingClientRect();
       return r.width < 24 || r.height < 24;
     })
-    .map((el) => ({ ...describe(el), inlineText: isInlineTextLink(el) }));
-  const smallTargets = undersized.filter((item) => !item.inlineText).slice(0, 8);
+    .map((el) => {
+      // For an absolutely positioned overlay the real click target may be the
+      // box behind it, so record the parent's size next to the control's own.
+      const parent = el.parentElement?.getBoundingClientRect();
+      const style = getComputedStyle(el);
+      // A stretched-link button keeps a small own box and paints its hit area
+      // with an absolutely positioned pseudo-element over the card. If that
+      // overlay is present and the parent is big enough, the effective target is
+      // the parent, and counting the small own box would measure the technique.
+      const after = getComputedStyle(el, "::after");
+      const hasOverlayPseudo =
+        (after.position === "absolute" || after.position === "fixed") &&
+        after.content !== "none" &&
+        after.content !== "normal";
+      const parentBigEnough = Boolean(parent && parent.width >= 24 && parent.height >= 24);
+      return {
+        ...describe(el),
+        inlineText: isInlineTextLink(el),
+        positioned: style.position === "absolute" || style.position === "fixed",
+        overlayPseudo: hasOverlayPseudo,
+        overlayCoversParent: hasOverlayPseudo && parentBigEnough,
+        parentSize: parent ? { width: Math.round(parent.width), height: Math.round(parent.height) } : null,
+      };
+    });
+  const smallTargets = undersized.filter((item) => !item.inlineText && !item.overlayCoversParent).slice(0, 8);
 
   return {
     viewport: { width: vw, height: vh },
     smallTargets,
-    smallTargetCount: undersized.filter((item) => !item.inlineText).length,
+    smallTargetCount: undersized.filter((item) => !item.inlineText && !item.overlayCoversParent).length,
     smallTargetsInlineExempt: undersized.filter((item) => item.inlineText).length,
+    smallTargetsOverlayExempt: undersized.filter((item) => item.overlayCoversParent).length,
     scrollWidth: Math.max(docW, bodyW),
     overflow: Math.max(docW, bodyW) > vw + 1,
     wide,
